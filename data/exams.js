@@ -1068,7 +1068,7 @@ window.CNXHKH_EXAMS = [
     "question": "Tiên đề, nền tảng cho sự biến đổi theo chiều hướng tích cực của cơ cấu xã hội ở nước ta hiện nay là gì?",
     "options": {
      "A": "Tăng trưởng kinh tế với phát triển văn hóa, đảm bảo tiến bộ, công bằng xã hội và bảo vệ tài nguyên môi trường",
-     "B": "Đẩy mạnh chuyển chịch cơ cấu thành phân kinh tế, nâng cao năng suất, chất lượng, hiệu quả lao động",
+     "B": "Đẩy mạnh chuyển dịch cơ cấu thành phần kinh tế, nâng cao năng suất, chất lượng, hiệu quả lao động",
      "C": "Đẩy mạnh quá trình công nghiệp hóa, hiện đại hóa đất nước, tạo nền tảng xây dựng cơ sở vật chất – kỹ thuật",
      "D": "Phát triển nguồn nhân lực chất lượng cao thích ứng với cuộc cách mạng công nghiệp lần thứ tư"
     },
@@ -1639,13 +1639,13 @@ window.CNXHKH_EXAMS = [
     "num": 21,
     "question": "Những đặc điểm chính trị - xã hội của giai cấp công nhân:",
     "options": {
-     "A": "Tiên phong, triệt để các mạng nhất; không có tư liệu sản xuất, làm thuê kíếm sống",
-     "B": "Tiên phong, triệt để các mạng nhất; bị bóc lột giá trị thặng dư, đoàn kết nội bộ",
-     "C": "Tiên phong, triệt để các mạng nhất; ý thức tổ chức, kỷ luật cao; mang bản chất quốc tế",
-     "D": "Tiên phong, triệt để các mạng nhất; gần với nền đại công nghiệp, ý thức tổ chức, kỷ luật cao"
+     "A": "Tiên phong, triệt để cách mạng nhất; không có tư liệu sản xuất, làm thuê kiếm sống",
+     "B": "Tiên phong, triệt để cách mạng nhất; bị bóc lột giá trị thặng dư, đoàn kết nội bộ",
+     "C": "Tiên phong, triệt để cách mạng nhất; ý thức tổ chức, kỷ luật cao; mang bản chất quốc tế",
+     "D": "Tiên phong, triệt để cách mạng nhất; gắn với nền đại công nghiệp, ý thức tổ chức, kỷ luật cao"
     },
     "answer": "C",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án C (“Tiên phong, triệt để các mạng nhất; ý thức tổ chức, kỷ luật cao; mang bản chất quốc tế”) là đáp án phù hợp nhất.",
+    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án C (“Tiên phong, triệt để cách mạng nhất; ý thức tổ chức, kỷ luật cao; mang bản chất quốc tế”) là đáp án phù hợp nhất.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf; CNXHKH_CuoiKi_HK203.pdf (Câu 21, tr. 4)",
     "status": "ref",
     "note": ""
@@ -1653,7 +1653,7 @@ window.CNXHKH_EXAMS = [
    {
     "id": "hk203_13h_q22",
     "num": 22,
-    "question": "Tác phẩm nào của Ăngghen từ lập trường dân chủ các mạng sang lập trường cộng sản chủ nghĩa",
+    "question": "Tác phẩm nào của Ăngghen từ lập trường dân chủ cách mạng sang lập trường cộng sản chủ nghĩa",
     "options": {
      "A": "Tuyên ngôn của Đảng và Lược khảo phê phán khoa kinh tế - chính trị",
      "B": "Tuyên ngôn của Đảng và Góp phần phê phán triết học pháp quyền của Hêghen",

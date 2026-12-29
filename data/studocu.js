@@ -17,10 +17,10 @@ window.CNXHKH_STUDOCU = [
      "A": "(1) Lực lượng sản xuất (2) Đóng góp",
      "B": "(1) Sản phẩm xã hội (2) Nhu cầu",
      "C": "(1) Nguồn lực (2) Hiệu quả công việc",
-     "D": "(1) Tư liệu sản xuất (2) Lao động Câu 9: Quá độ từ chủ nghĩa tư bản lên chủ nghĩa cộng sản trải qua những hình thức nào? A. Trực tiếp và gián tiếp B. Tiệm tiến và đột biến C. Trực tiếp và đột biến D. Tiệm tiến và gián tiếp"
+     "D": "(1) Tư liệu sản xuất (2) Lao động"
     },
     "answer": "D",
-    "explanation": "Đáp án tham khảo từ Studocu: phương án D (“(1) Tư liệu sản xuất (2) Lao động Câu 9: Quá độ từ chủ nghĩa tư bản lên chủ nghĩa cộng sản trải qua những hình thức nào? A. Trực tiếp và gián tiếp B. Tiệm tiến và đột biến C. Trực tiếp và đột biến D. Tiệm tiến và gián tiếp”).",
+    "explanation": "Đáp án tham khảo từ Studocu: phương án D (“(1) Tư liệu sản xuất (2) Lao động",
     "source": "Studocu · CNXHKH 2020–2021 (150 câu ôn tập, tr. 14)",
     "status": "ref",
     "note": "Nguồn Studocu — đáp án chỉ mang tính tham khảo.",
@@ -112,7 +112,7 @@ window.CNXHKH_STUDOCU = [
     "options": {
      "A": "Thấy rõ tính khoa học trong quan điểm và cách thứ c giải quyết vấn đề dân tộc, tôn giáo của chủ nghĩa Mác – Lênin, của ĐCS Việ t Nam; từ đó xác định trách nhiệm của bản thân góp phần tuyên truyền và thự c hiện chủ trương, chính sách, pháp luật về dân tộc, tôn giáo của Đảng và nhà nước",
      "B": "Rèn luyện tư duy và năng lực vận dụng những nội dung đã học để phân tích, giải thích những vấn đề trong thực tiễn một cách khách quan, có cơ sở khoa học",
-     "C": "Nắm được quan điểm cơ bản của CN Mác – Lênin về v ấn đề dân tộc, tôn giáo; MQH dân tộc và tôn giáo, nội dung chính sách dân tộc tôn giáo của Đảng và nhà nước Việt Nam, tầm quan trọng của nó đối với sự nghiệp cách mạng toàn dân duwois sự lãnh đạo của ĐCS Việt Nam",
+     "C": "Nắm được quan điểm cơ bản của CN Mác – Lênin về vấn đề dân tộc, tôn giáo; MQH dân tộc và tôn giáo, nội dung chính sách dân tộc tôn giáo của Đảng và nhà nước Việt Nam, tầm quan trọng của nó đối với sự nghiệp cách mạng toàn dân dưới sự lãnh đạo của ĐCS Việt Nam",
      "D": "Tất cả câu trả lời đều đúng"
     },
     "answer": "B",
@@ -161,10 +161,10 @@ window.CNXHKH_STUDOCU = [
      "A": "Nhu cầu và lợi ích chính trị",
      "B": "Nhu cầu và lợi ích xã hội",
      "C": "Nhu cầu và lợi ích văn hóa",
-     "D": "Nhu cầu và lợi ích kinh tế Câu 20: Hiện nay ở Việt Nam, tầng lớp xã hội đặc biệt được Đảng ta chủ trương xây dựng thành một đội ngũ vững mạnh là: A. Trí thức B. Công nhân C. Doanh nhân D. Thanh niên"
+     "D": "Nhu cầu và lợi ích kinh tế"
     },
     "answer": "D",
-    "explanation": "Đáp án tham khảo từ Studocu: phương án D (“Nhu cầu và lợi ích kinh tế Câu 20: Hiện nay ở Việt Nam, tầng lớp xã hội đặc biệt được Đảng ta chủ trương xây dựng thành một đội ngũ vững mạnh là: A. Trí thức B. Công nhân C. Doanh nhân D. Thanh niên”).",
+    "explanation": "Đáp án tham khảo từ Studocu: phương án D (“Nhu cầu và lợi ích kinh tế",
     "source": "Studocu · CNXHKH 2020–2021 (150 câu ôn tập, tr. 32)",
     "status": "ref",
     "note": "Nguồn Studocu — đáp án chỉ mang tính tham khảo.",
@@ -177,7 +177,7 @@ window.CNXHKH_STUDOCU = [
      "A": "Một nguyên tắc - nguyên tắc dân chủ",
      "B": "Một hình thức hay hình thái nhà nước, là chính thể dân chủ hay chế độ dân chủ.",
      "C": "Sản phẩm và là thành quả của quá trình đấu tranh giai cấp",
-     "D": "Không có câu trả lới đúng"
+     "D": "Không có câu trả lời đúng"
     },
     "answer": "B",
     "explanation": "Đáp án tham khảo từ Studocu: phương án B (“Một hình thức hay hình thái nhà nước, là chính thể dân chủ hay chế độ dân chủ.”).",
@@ -209,10 +209,10 @@ window.CNXHKH_STUDOCU = [
      "A": "Mọi quyền lực thuộc về nhân dân, dân là chủ và dân làm chủ",
      "B": "Dân chủ và pháp luật nằm trong sự thống nhất biện chứng",
      "C": "Được thực hiện bằng nhà nước pháp quyền xã hội chủ nghĩa đặt dưới sự lãnh đạo của Đảng Cộng sản",
-     "D": "Tất cả đều đúng Câu 8: Xét về bản chất chính trị, đâu là nền dân chủ vừa có bản chất giai cấp công nhân, vừa có tính nhân dân rộng rãi, tính dân tộc sâu sắc? A. Dân chủ chủ nô B. Dân chủ tư sản C. Dân chủ xã hội chủ nghĩa D. Cả 3 nền dân chủ"
+     "D": "Tất cả đều đúng"
     },
     "answer": "D",
-    "explanation": "Đáp án tham khảo từ Studocu: phương án D (“Tất cả đều đúng Câu 8: Xét về bản chất chính trị, đâu là nền dân chủ vừa có bản chất giai cấp công nhân, vừa có tính nhân dân rộng rãi, tính dân tộc sâu sắc? A. Dân chủ chủ nô B. Dân chủ tư sản C. Dân chủ xã hội chủ nghĩa D. Cả 3 nền dân chủ”).",
+    "explanation": "Đáp án tham khảo từ Studocu: phương án D (“Tất cả đều đúng",
     "source": "Studocu · CNXHKH 2020–2021 (150 câu ôn tập, tr. 20)",
     "status": "ref",
     "note": "Nguồn Studocu — đáp án chỉ mang tính tham khảo.",
@@ -225,10 +225,10 @@ window.CNXHKH_STUDOCU = [
      "A": "Liên minh công, nông",
      "B": "Liên minh công, nông và trí thức",
      "C": "Liên minh công, tầng lớp lao động",
-     "D": "Không có câu trả lời đúng Câu 11: Nội dung chính trị của liên minh giai cấp, tầng lớp trong thời kỳ quá độ lên chủ nghĩa xã hội ở Việt Nam thể hiện việc giữ vững lậ p trường chính trị - tư tưởng của giai cấp nào? A. Giai cấp công nhân B. Giai cấp nông dân C. Giai cấp tư sản D. Tất cả đều đúng"
+     "D": "Không có câu trả lời đúng"
     },
     "answer": "D",
-    "explanation": "Đáp án tham khảo từ Studocu: phương án D (“Không có câu trả lời đúng Câu 11: Nội dung chính trị của liên minh giai cấp, tầng lớp trong thời kỳ quá độ lên chủ nghĩa xã hội ở Việt Nam thể hiện việc giữ vững lậ p trường chính trị - tư tưởng của giai cấp nào? A. Giai cấp công nhân B. Giai cấp nông dân C. Giai cấp tư sản D. Tất cả đều đúng”).",
+    "explanation": "Đáp án tham khảo từ Studocu: phương án D (“Không có câu trả lời đúng",
     "source": "Studocu · CNXHKH 2020–2021 (150 câu ôn tập, tr. 30)",
     "status": "ref",
     "note": "Nguồn Studocu — đáp án chỉ mang tính tham khảo.",
@@ -241,10 +241,10 @@ window.CNXHKH_STUDOCU = [
      "A": "Dân chủ nguyên thủy",
      "B": "Dân chủ chủ nô",
      "C": "Dân chủ tư sản",
-     "D": "Dân chủ xã hội chủ nghĩa Câu 10: Nội dung chủ yếu và mục đích cuối cùng của nhà nước xã hội chủ nghĩa là gì? A. Trấn áp phần tử chống đối bảo vệ nhà nước xã hội chủ ngĩa B. Cải tạo xã hội cũ, xây dựng thành công xã hội mới C. Bảo đảm cho việc thực thi quyền làm chủ của người dân D. Thể chế hóa và tổ chức thực hiện những yêu cầu dân chủ chân chính của nhân dân"
+     "D": "Dân chủ xã hội chủ nghĩa"
     },
     "answer": "D",
-    "explanation": "Đáp án tham khảo từ Studocu: phương án D (“Dân chủ xã hội chủ nghĩa Câu 10: Nội dung chủ yếu và mục đích cuối cùng của nhà nước xã hội chủ nghĩa là gì? A. Trấn áp phần tử chống đối bảo vệ nhà nước xã hội chủ ngĩa B. Cải tạo xã hội cũ, xây dựng thành công xã hội mới C. Bảo đảm cho việc thực thi quyền làm chủ của người dân D. Thể chế hóa và tổ chức thực hiện những yêu cầu dân chủ chân chính của nhân dân”).",
+    "explanation": "Đáp án tham khảo từ Studocu: phương án D (“Dân chủ xã hội chủ nghĩa",
     "source": "Studocu · CNXHKH 2020–2021 (150 câu ôn tập, tr. 21)",
     "status": "ref",
     "note": "Nguồn Studocu — đáp án chỉ mang tính tham khảo.",
@@ -268,15 +268,15 @@ window.CNXHKH_STUDOCU = [
    },
    {
     "id": "studocu1_q3",
-    "question": "Ba phát kiến vĩ đại của C.Mác và Ph.Ănghen?",
+    "question": "Ba phát kiến vĩ đại của C.Mác và Ph.Ăngghen?",
     "options": {
      "A": "Chủ nghĩa duy vật, Chủ nghĩa duy vật lịch sử, Học thuyết về giá trị thặng dư",
      "B": "Chủ nghĩa duy vật lịch sử, Chủ nghĩa duy tâm biện chứng, Học thuyết về giá trị thặng dư",
      "C": "Học thuyết giá trị thặng dư, Chủ nghĩa duy vật lịch sử, Phép biện chứng duy tâm",
-     "D": "Chủ nghĩa duy vật lịch sử, Học thuyết về giá trị thặng dư, Học thuyết về sứ mệnh lịch sử toàn thế giới của giai cấp công nhân Câu 6: C.Mác và Ph.Ănghen đã kế thừa gì ở V.Ph.Hêghen và L.Phoiơbắc để sáng lập chủ nghĩa duy vật biện chứng? A. Phép biện chứng của V.Ph.Hêghen và quan điểm duy vật của L.Phoiơbắc B. Phép biện chứng và quan điểm siêu hình C. Phép biện chứng duy vật của V.Ph.Hêghen và quan điểm siêu hình của L.Phoiơbắc D. Phép biện chứng duy tâm của V.Ph.Hêghen và quan điểm duy vật của L.Phoiơbắc"
+     "D": "Chủ nghĩa duy vật lịch sử, Học thuyết về giá trị thặng dư, Học thuyết về sứ mệnh lịch sử toàn thế giới của giai cấp công nhân"
     },
     "answer": "D",
-    "explanation": "Đáp án tham khảo từ Studocu: phương án D (“Chủ nghĩa duy vật lịch sử, Học thuyết về giá trị thặng dư, Học thuyết về sứ mệnh lịch sử toàn thế giới của giai cấp công nhân Câu 6: C.Mác và Ph.Ănghen đã kế thừa gì ở V.Ph.Hêghen và L.Phoiơbắc để sáng lập chủ nghĩa duy vật biện chứng? A. Phép biện chứng của V.Ph.Hêghen và quan điểm duy vật của L.Phoiơbắc B. Phép biện chứng và quan điểm siêu hình C. Phép biện chứng duy vật của V.Ph.Hêghen và quan điểm siêu hình của L.Phoiơbắc D. Phép biện chứng duy tâm của V.Ph.Hêghen và quan điểm duy vật của L.Phoiơbắc”).",
+    "explanation": "Đáp án tham khảo từ Studocu: phương án D (“Chủ nghĩa duy vật lịch sử, Học thuyết về giá trị thặng dư, Học thuyết về sứ mệnh lịch sử toàn thế giới của giai cấp công nhân",
     "source": "Studocu · CNXHKH 2020–2021 (150 câu ôn tập, tr. 3)",
     "status": "ref",
     "note": "Nguồn Studocu — đáp án chỉ mang tính tham khảo.",
@@ -428,7 +428,7 @@ window.CNXHKH_STUDOCU = [
    },
    {
     "id": "studocu1_q5",
-    "question": "Phát kiến vĩ đại của C.Mác và Ph. Ănghen – “Chủ nghĩa duy vật lịch sử” là sự khẳng định về điều gì?",
+    "question": "Phát kiến vĩ đại của C.Mác và Ph. Ăngghen – “Chủ nghĩa duy vật lịch sử” là sự khẳng định về điều gì?",
     "options": {
      "A": "Về phương diện kinh tế sự diệt vong không tránh khỏi của chủ nghĩa tư bản và sự ra đời tất yếu của chủ nghĩa xã hội",
      "B": "Về phương diện triết học sự sụp đổ của chủ nghĩa tư bản và sự thắng lợi của chủ nghĩa xã hội đều tất yếu như nhau",
@@ -449,10 +449,10 @@ window.CNXHKH_STUDOCU = [
      "A": "Nâng cao trình độ chuyên môn",
      "B": "Học tập và nghiên cứu",
      "C": "Rèn luyện tay nghề",
-     "D": "Tri thức hóa Câu 20: Phạm trù nào được coi là phạm trù trung tâm, nguyên lý xuất phát của Chủ nghĩa xã hội khoa học? A. Giai cấp công nhân B. Chuyên chính vô sản C. Sứ mệnh lịch sử của giai cấp công nhân D. Xã hội chủ nghĩa"
+     "D": "Tri thức hóa"
     },
     "answer": "D",
-    "explanation": "Đáp án tham khảo từ Studocu: phương án D (“Tri thức hóa Câu 20: Phạm trù nào được coi là phạm trù trung tâm, nguyên lý xuất phát của Chủ nghĩa xã hội khoa học? A. Giai cấp công nhân B. Chuyên chính vô sản C. Sứ mệnh lịch sử của giai cấp công nhân D. Xã hội chủ nghĩa”).",
+    "explanation": "Đáp án tham khảo từ Studocu: phương án D (“Tri thức hóa",
     "source": "Studocu · CNXHKH 2020–2021 (150 câu ôn tập, tr. 11)",
     "status": "ref",
     "note": "Nguồn Studocu — đáp án chỉ mang tính tham khảo.",
@@ -465,7 +465,7 @@ window.CNXHKH_STUDOCU = [
      "A": "Giai cấp công nhân",
      "B": "Giai cấp nông dân",
      "C": "Đội ngũ trí thức",
-     "D": "Đội ngũ doanh nhân Câu 13: Theo quan điểm của chủ nghĩa Mác – Lênin, Cơ cấu xã hội – giai cấp biến đổi phức tạp, đa dạng, làm xuất hiện các tầng lớp xã hội mới nào? A. Giai cấp công nhân, giai cấp nông dân, giai cấp tư sản và tầng lớp trí thức B. Tầng lớp doanh nhân, tiểu chủ, tầng lớp những người giàu có và trung lưu trong xã hội… C. Giai cấp nông dân, tầng lớp doanh nhân, tiểu chủ, tầng lớp những người giàu có và trung lưu trong xã hội D. Tất cả đều đúng"
+     "D": "Đội ngũ doanh nhân"
     },
     "answer": "A",
     "explanation": "Đáp án tham khảo từ Studocu: phương án A (“Giai cấp công nhân”).",
@@ -513,7 +513,7 @@ window.CNXHKH_STUDOCU = [
      "A": "Bộ “Tư bản”",
      "B": "Tình cảnh nước Anh",
      "C": "Lược khảo khoa Kinh tế - Chính trị",
-     "D": "Góp phần phê phán triết học Pháp Quyền của Heghen – Lời nói đầu (1844) Câu 12: Trong tác phẩm nào Ph.Ăngghen đã khái quát nhiệm vụ của chủ nghĩa xã hội khoa học về thực hiện sự nghiệp giải phóng thế giới, sự thể hiện về mặt lý luận của phong trào công nhân? A. Trong lời nói đầu viết cho tác phẩm “Đấu tranh giai cấp ở Pháp từ 1848-1850” B. Chủ nghĩa xã hội từ không tưởng đến khoa học C. Lược khảo khoa Kinh tế - Chính trị D. Chống Đuyrinh"
+     "D": "Góp phần phê phán triết học Pháp Quyền của Heghen – Lời nói đầu (1844)"
     },
     "answer": "A",
     "explanation": "Đáp án tham khảo từ Studocu: phương án A (“Bộ “Tư bản””).",
@@ -560,11 +560,11 @@ window.CNXHKH_STUDOCU = [
     "options": {
      "A": "Thấy rõ tính khoa học trong quan điểm và cách thứ c giải quyết vấn đề dân tộc, tôn giáo của chủ nghĩa Mác – Lênin, của ĐCS Việ t Nam; từ đó xác định trách nhiệm của bản thân góp phần tuyên truyền và thự c hiện chủ trương, chính sách, pháp luật về dân tộc, tôn giáo của Đảng và nhà nước",
      "B": "Rèn luyện tư duy và năng lực vận dụng những nội dung đã học để phân tích, giải thích những vấn đề trong thực tiễn một c ách khách quan, có cơ sở khoa học",
-     "C": "Nắm được quan điểm cơ bản của CN Mác – Lênin về vấn đề dân tộc, tôn giáo; MQH dân tộc và tôn giáo, nội dung chính sách dân tộc tôn giáo của Đảng và nhà nước Việt Nam, tầm quan trọng của nó đối với sự nghi ệp cách mạng toàn dân duwois sự lãnh đạo của ĐCS Việt Nam",
+     "C": "Nắm được quan điểm cơ bản của CN Mác – Lênin về vấn đề dân tộc, tôn giáo; MQH dân tộc và tôn giáo, nội dung chính sách dân tộc tôn giáo của Đảng và nhà nước Việt Nam, tầm quan trọng của nó đối với sự nghi ệp cách mạng toàn dân dưới sự lãnh đạo của ĐCS Việt Nam",
      "D": "Tất cả câu trả lời đều đúng"
     },
     "answer": "C",
-    "explanation": "Đáp án tham khảo từ Studocu: phương án C (“Nắm được quan điểm cơ bản của CN Mác – Lênin về vấn đề dân tộc, tôn giáo; MQH dân tộc và tôn giáo, nội dung chính sách dân tộc tôn giáo của Đảng và nhà nước Việt Nam, tầm quan trọng của nó đối với sự nghi ệp cách mạng toàn dân duwois sự lãnh đạo của ĐCS Việt Nam”).",
+    "explanation": "Đáp án tham khảo từ Studocu: phương án C (“Nắm được quan điểm cơ bản của CN Mác – Lênin về vấn đề dân tộc, tôn giáo; MQH dân tộc và tôn giáo, nội dung chính sách dân tộc tôn giáo của Đảng và nhà nước Việt Nam, tầm quan trọng của nó đối với sự nghi ệp cách mạng toàn dân dưới sự lãnh đạo của ĐCS Việt Nam”).",
     "source": "Studocu · CNXHKH 2020–2021 (150 câu ôn tập, tr. 38)",
     "status": "ref",
     "note": "Nguồn Studocu — đáp án chỉ mang tính tham khảo.",
@@ -588,7 +588,7 @@ window.CNXHKH_STUDOCU = [
    },
    {
     "id": "studocu1_q6",
-    "question": "Phát kiến vĩ đại của C.Mác và Ph.Ănghen – “Học thuyết về sứ mệnh lịch sử toàn thế giới của giai cấp công nhân” là sự khẳng định về điều gì?",
+    "question": "Phát kiến vĩ đại của C.Mác và Ph.Ăngghen – “Học thuyết về sứ mệnh lịch sử toàn thế giới của giai cấp công nhân” là sự khẳng định về điều gì?",
     "options": {
      "A": "Về phương diện kinh tế sự diệt vong không tránh khỏi của chủ nghĩa tư bản và sự ra đời tất yếu của chủ nghĩa xã hội",
      "B": "Về phương diện triết học sự sụp đổ của chủ nghĩa tư bản và sự thắng lợi của chủ nghĩa xã hội đều tất yếu như nhau",
@@ -625,10 +625,10 @@ window.CNXHKH_STUDOCU = [
      "A": "Sự ràng buộc của các mối quan hệ về trách nhiệm, nghĩa vụ giữa vợ và chồng; cha mẹ và con cái",
      "B": "Sự hy sinh lợi ích cá nhân cho lợi ích gia đình, các mối quan hệ hòa hợp tình cảm giữa chồng và vợ; cha mẹ và con cái",
      "C": "Sự đảm bảo hạnh phúc cá nhân, sinh hoạt tự do, chính đáng của mỗi thành viên gia đình trong cuộc sống chung.",
-     "D": "Tất cả đều đúng Câu 21: Gia đình là một cộng đồng người đặc biệt, được hình thành, duy trì và củng cố chủ yếu dựa trên cơ sở nào? A. Quan hệ hôn nhân B. Quan hệ nuôi dưỡng, cùng với những quy định về quyền và nghĩa vụ của các thành viên trong gia đình C. Quan hệ huyết thống D. Tất cả đều đúng TRẮC NGHIỆM E-LEARNING"
+     "D": "Tất cả đều đúng"
     },
     "answer": "D",
-    "explanation": "Đáp án tham khảo từ Studocu: phương án D (“Tất cả đều đúng Câu 21: Gia đình là một cộng đồng người đặc biệt, được hình thành, duy trì và củng cố chủ yếu dựa trên cơ sở nào? A. Quan hệ hôn nhân B. Quan hệ nuôi dưỡng, cùng với những quy định về quyền và nghĩa vụ của các thành viên trong gia đình C. Quan hệ huyết thống D. Tất cả đều đúng TRẮC NGHIỆM E-LEARNING”).",
+    "explanation": "Đáp án tham khảo từ Studocu: phương án D (“Tất cả đều đúng",
     "source": "Studocu · CNXHKH 2020–2021 (150 câu ôn tập, tr. 45)",
     "status": "ref",
     "note": "Nguồn Studocu — đáp án chỉ mang tính tham khảo.",
@@ -641,7 +641,7 @@ window.CNXHKH_STUDOCU = [
      "A": "Các dân tộc đoàn kết đấu tranh, giành và giữ vững nền độc lập của tổ quốc, xây dựng xã hội mới – xã hội xã hội chủ nghĩa, để c ác dân tộc đều được phát triển tự do, đầy đủ và được hạnh phúc ấm no",
      "B": "Giữ gìn sự thống nhất Tổ quốc xây dựng xã hội mớ i – xã hội xã hội chủ nghĩa, để các dân tộc đều được phát triển tự do, đầy đủ và được hạnh phúc ấm no",
      "C": "Xây dựng xã hội mới – xã hội xã hội chủ nghĩa để các dân tộc đều được phát triển tự do, đầy đủ và được hạnh phúc ấm no",
-     "D": "Phải từng bước giảm, tiến tới xóa bỏ khoảng cách phát triển giữa các dân tộc về kinh tế, văn hóa, xã hội Câu 21: Đâu là mục tiêu về tư tưởng khi học tập và nghiên cứu về vấn đề dân tộc và tôn giáo trong thời kỳ quá độ lên CNXH? A. Thấy rõ tính khoa học trong quan điểm và cách thức giải quyết vấn đề dân tộc, tôn giáo của chủ nghĩa Mác – Lênin, của ĐCS Việt Nam; từ đó xác định trách nhiệm của bản thân góp phần tuyên truyền và thực hiện chủ trương, chính sách, pháp luật về dân tộc, tôn giáo của Đảng và nhà nước B. Rèn luyện tư duy và năng lực vận dụng những nội dung đã học để phân tích, giải thích những vấn đề trong thực tiễn một c ách khách quan, có cơ sở khoa học C. Nắm được quan điểm cơ bản của CN Mác – Lênin về v ấn đề dân tộc, tôn giáo; MQH dân tộc và tôn giáo, nội dung chính sách dân tộc, tôn giáo của Đảng và nhà nước Việt Nam, tầm quan trọng của nó đố i với sự nghiệp cách mạng toàn dân dưới sự lãnh đạo của ĐCS Việt Nam D. Tất cả câu trả lời đều đúng"
+     "D": "Phải từng bước giảm, tiến tới xóa bỏ khoảng cách phát triển giữa các dân tộc về kinh tế, văn hóa, xã hội"
     },
     "answer": "A",
     "explanation": "Đáp án tham khảo từ Studocu: phương án A (“Các dân tộc đoàn kết đấu tranh, giành và giữ vững nền độc lập của tổ quốc, xây dựng xã hội mới – xã hội xã hội chủ nghĩa, để c ác dân tộc đều được phát triển tự do, đầy đủ và được hạnh phúc ấm no”).",
@@ -717,7 +717,7 @@ window.CNXHKH_STUDOCU = [
      "A": "Phương thức lao động của giai cấp công nhân",
      "B": "Địa vị của giai cấp công nhân",
      "C": "Vai trò của giai cấp công nhân",
-     "D": "Trình độ của giai cấp công nhân Câu 4: Trong Tuyên ngôn của Đảng cộng sản, C.Mác và Ph.Ăngghen khẳng định, cơ sở chính trị - xã hội của Đảng cộng sản là: A. Giai cấp nông dân B. Giai cấp công nhân C. Trí thức D. Nhân dân lao động"
+     "D": "Trình độ của giai cấp công nhân"
     },
     "answer": "A",
     "explanation": "Đáp án tham khảo từ Studocu: phương án A (“Phương thức lao động của giai cấp công nhân”).",
@@ -749,10 +749,10 @@ window.CNXHKH_STUDOCU = [
      "A": "Chủ nghĩa duy vật lịch sử",
      "B": "Học thuyết giá trị thặng dư",
      "C": "Sứ mệnh lịch sử của giai cấp công nhân",
-     "D": "Tất cả đều đúng Câu 8: Những đặc điểm chủ yếu của giai cấp công nhân Việt Nam: A. Ra đời trước giai cấp tư sản vào đầu thế kỷ XX B. Trực tiếp đối kháng với tư bản thực dân Pháp C. Gắn bó mật thiết với các tầng lớp nhân dân trong xã hội D. Tất cả đều đúng Câu 9: Theo V.I.Lênin, trong nền sản xuất tư bản chủ nghĩa, giai cấp công nhân hiện đại chỉ có thể sống với điều kiện là kiếm đượ c việc làm, và chỉ kiếm được việc làm, nếu lao động của họ: A. Làm tăng thêm tư bản B. Nuôi sống được bản thân và gia đình C. Có ích cho xã hội D. Không ảnh hưởng đến giai cấp tư sản"
+     "D": "Tất cả đều đúng"
     },
     "answer": "D",
-    "explanation": "Đáp án tham khảo từ Studocu: phương án D (“Tất cả đều đúng Câu 8: Những đặc điểm chủ yếu của giai cấp công nhân Việt Nam: A. Ra đời trước giai cấp tư sản vào đầu thế kỷ XX B. Trực tiếp đối kháng với tư bản thực dân Pháp C. Gắn bó mật thiết với các tầng lớp nhân dân trong xã hội D. Tất cả đều đúng Câu 9: Theo V.I.Lênin, trong nền sản xuất tư bản chủ nghĩa, giai cấp công nhân hiện đại chỉ có thể sống với điều kiện là kiếm đượ c việc làm, và chỉ kiếm được việc làm, nếu lao động của họ: A. Làm tăng thêm tư bản B. Nuôi sống được bản thân và gia đình C. Có ích cho xã hội D. Không ảnh hưởng đến giai cấp tư sản”).",
+    "explanation": "Đáp án tham khảo từ Studocu: phương án D (“Tất cả đều đúng",
     "source": "Studocu · CNXHKH 2020–2021 (150 câu ôn tập, tr. 9)",
     "status": "ref",
     "note": "Nguồn Studocu — đáp án chỉ mang tính tham khảo.",
@@ -765,7 +765,7 @@ window.CNXHKH_STUDOCU = [
      "A": "Tỷ lệ sinh thấp, nhu cầu phải có con trai tăng",
      "B": "Giảm mức sinh của phụ nữ, giảm số con mong muốn và giảm nhu cầu nhất thiết phải có con trai của các cặp vợ chồng",
      "C": "Phải có con, càng đông con càng tốt và nhất thiết phải có con trai nối dõi",
-     "D": "Không có câu trả lới đúng"
+     "D": "Không có câu trả lời đúng"
     },
     "answer": "B",
     "explanation": "Đáp án tham khảo từ Studocu: phương án B (“Giảm mức sinh của phụ nữ, giảm số con mong muốn và giảm nhu cầu nhất thiết phải có con trai của các cặp vợ chồng”).",
@@ -781,10 +781,10 @@ window.CNXHKH_STUDOCU = [
      "A": "Gia đình ấm no, hòa thuận, tiến bộ, khỏe mạnh và hạnh phúc; thực hiện tốt nghĩa vụ công dân",
      "B": "Thực hiện kế hoạch hóa gia đình",
      "C": "Đoàn kết tương trợ trong cộng đồng dân cư",
-     "D": "Tất cả đều đúng Câu 13: Quan điểm sau đây của ai: “Nhiều gia đình cộng lại mới thành xã hội, xã hội tốt thì gia đình càng tốt, gia đình tốt thì xã hội mới tốt. Hạt nhân của xã hội chính là gia đình” ? A. Ph. Ăngghen B. C. Mác C. V.I. Lênin D. Hồ Chí Minh Câu 14: Quan điểm sau đây của ai: “ Nếu không giải phóng phụ nữ là xây dựng chủ nghĩa xã hội chỉ một nửa” ? A. Ph. Ăngghen B. C. Mác C. V.I. Lênin D. Hồ Chí Minh Câu 15: Quan điểm sau đây của ai: “Nếu nghĩa vụ của vợ và chồng là phải yêu thương nhau thì nghĩa vụ của những kẻ yêu nhau há chẳng phải là kết hôn với nhau và không được kết hôn với người khác” ? A. Ph. Ăngghen B. C. Mác C. V.I. Lênin D. C. Mác và Ph. Ăngghen"
+     "D": "Tất cả đều đúng"
     },
     "answer": "D",
-    "explanation": "Đáp án tham khảo từ Studocu: phương án D (“Tất cả đều đúng Câu 13: Quan điểm sau đây của ai: “Nhiều gia đình cộng lại mới thành xã hội, xã hội tốt thì gia đình càng tốt, gia đình tốt thì xã hội mới tốt. Hạt nhân của xã hội chính là gia đình” ? A. Ph. Ăngghen B. C. Mác C. V.I. Lênin D. Hồ Chí Minh Câu 14: Quan điểm sau đây của ai: “ Nếu không giải phóng phụ nữ là xây dựng chủ nghĩa xã hội chỉ một nửa” ? A. Ph. Ăngghen B. C. Mác C. V.I. Lênin D. Hồ Chí Minh Câu 15: Quan điểm sau đây của ai: “Nếu nghĩa vụ của vợ và chồng là phải yêu thương nhau thì nghĩa vụ của những kẻ yêu nhau há chẳng phải là kết hôn với nhau và không được kết hôn với người khác” ? A. Ph. Ăngghen B. C. Mác C. V.I. Lênin D. C. Mác và Ph. Ăngghen”).",
+    "explanation": "Đáp án tham khảo từ Studocu: phương án D (“Tất cả đều đúng",
     "source": "Studocu · CNXHKH 2020–2021 (150 câu ôn tập, tr. 43)",
     "status": "ref",
     "note": "Nguồn Studocu — đáp án chỉ mang tính tham khảo.",
@@ -813,10 +813,10 @@ window.CNXHKH_STUDOCU = [
      "A": "Vì nó thể hiện sự tôn trọng trong tình yêu, trách nhiệm giữa nam và nữ, trách nhiệm của cá nhân đối với gia đình, xã hội và ngược lại",
      "B": "Vì đây là biện pháp ngăn chặn những cá nhân lợi dụng quyền tự do kết hôn, tự do ly hôn để thỏa mãn những nhu cầu không chính đáng",
      "C": "Vì nó là cơ sở để bảo vệ hạnh phúc cá nhân và gia đình",
-     "D": "Tất cả đều đúng Câu 4: Sự biến đổi của gia đình Việt Nam trong thời kỳ quá độ lên chủ nghĩa xã hội thể hiện như thế nào? A. Biến đổi quy mô, kết cấu của gia đình B. Biến đổi trong thực hiện các chức năng của gia đình C. Biến đổi trong các mối quan hệ gia đình D. Tất cả đều đúng Câu 5: Chế độ xã hội nào để củng cố, duy trì chế độ bóc lột, với quan hệ gia trưởng, độc đoán, chuyên quyền đã có những quy định khắt khe đối với phụ nữ? A. Xã hội chiếm hữu nô lệ B. Xã hội phong kiến C. Xã hội tư bản chủ nghĩa D. Xã hội xã hội chủ nghĩa"
+     "D": "Tất cả đều đúng"
     },
     "answer": "D",
-    "explanation": "Đáp án tham khảo từ Studocu: phương án D (“Tất cả đều đúng Câu 4: Sự biến đổi của gia đình Việt Nam trong thời kỳ quá độ lên chủ nghĩa xã hội thể hiện như thế nào? A. Biến đổi quy mô, kết cấu của gia đình B. Biến đổi trong thực hiện các chức năng của gia đình C. Biến đổi trong các mối quan hệ gia đình D. Tất cả đều đúng Câu 5: Chế độ xã hội nào để củng cố, duy trì chế độ bóc lột, với quan hệ gia trưởng, độc đoán, chuyên quyền đã có những quy định khắt khe đối với phụ nữ? A. Xã hội chiếm hữu nô lệ B. Xã hội phong kiến C. Xã hội tư bản chủ nghĩa D. Xã hội xã hội chủ nghĩa”).",
+    "explanation": "Đáp án tham khảo từ Studocu: phương án D (“Tất cả đều đúng",
     "source": "Studocu · CNXHKH 2020–2021 (150 câu ôn tập, tr. 42)",
     "status": "ref",
     "note": "Nguồn Studocu — đáp án chỉ mang tính tham khảo.",
@@ -828,11 +828,11 @@ window.CNXHKH_STUDOCU = [
     "options": {
      "A": "Kinh tế nhà nước; kinh tế hợp tác; kinh tế tư bản nhà nước; kinh tế cá thể tiểu chủ; kinh tế tư bản tư nhân",
      "B": "Kinh tế nhà nước; kinh tế hợp tác; kinh tế tư bản nhà nước; kinh tế cá thể tiểu chủ; kinh tế tư bản tư nhân; kinh tế có vốn đầu tư nước ngoài",
-     "C": "Kinh tế nhà nước; kinh tế tập thể, hợp tác xã; kinh tế tư nhân và kinh tế có vốn dầu tư nước ngoài.",
+     "C": "Kinh tế nhà nước; kinh tế tập thể, hợp tác xã; kinh tế tư nhân và kinh tế có vốn đầu tư nước ngoài.",
      "D": "Kinh tế nhà nước; kinh tế tập thể; kinh tế tư nhân và kinh tế có vốn đầu tư nước ngoài"
     },
     "answer": "C",
-    "explanation": "Đáp án tham khảo từ Studocu: phương án C (“Kinh tế nhà nước; kinh tế tập thể, hợp tác xã; kinh tế tư nhân và kinh tế có vốn dầu tư nước ngoài.”).",
+    "explanation": "Đáp án tham khảo từ Studocu: phương án C (“Kinh tế nhà nước; kinh tế tập thể, hợp tác xã; kinh tế tư nhân và kinh tế có vốn đầu tư nước ngoài.”).",
     "source": "Studocu · CNXHKH 2020–2021 (150 câu ôn tập, tr. 19)",
     "status": "ref",
     "note": "Nguồn Studocu — đáp án chỉ mang tính tham khảo.",
@@ -925,10 +925,10 @@ window.CNXHKH_STUDOCU = [
      "A": "Sự phát triển của bản thân giai cấp công nhân cả về số lượng và chất lượng",
      "B": "Đảng Cộng sản",
      "C": "Sự liên minh giai cấp giữa giai cấp công nhân với giai cấp nông dân và các tầng lớp lao động khác do giai cấp công nhân thông qua đội tiên phong của nó là Đảng Cộng sản lãnh đạo",
-     "D": "Tất cả đều đúng Câu 22: Sứ mệnh lịch sử của giai cấp công nhân sở dĩ được thực hiện được là bởi… A. Giai cấp công nhân là một giai cấp cách mạng; đại diện cho lực lượng sản xuất hiện đại, phương thức sản xuất tiên tiến B. Giai cấp công nhân đại diện cho lực lượng sản xuất hiện đại, phương thức sản xuất tiên tiến C. Giai cấp công nhân là giai cấp nghèo khổ, không có tài sản D. Không có câu trả lời đúng"
+     "D": "Tất cả đều đúng"
     },
     "answer": "D",
-    "explanation": "Đáp án tham khảo từ Studocu: phương án D (“Tất cả đều đúng Câu 22: Sứ mệnh lịch sử của giai cấp công nhân sở dĩ được thực hiện được là bởi… A. Giai cấp công nhân là một giai cấp cách mạng; đại diện cho lực lượng sản xuất hiện đại, phương thức sản xuất tiên tiến B. Giai cấp công nhân đại diện cho lực lượng sản xuất hiện đại, phương thức sản xuất tiên tiến C. Giai cấp công nhân là giai cấp nghèo khổ, không có tài sản D. Không có câu trả lời đúng”).",
+    "explanation": "Đáp án tham khảo từ Studocu: phương án D (“Tất cả đều đúng",
     "source": "Studocu · CNXHKH 2020–2021 (150 câu ôn tập, tr. 11)",
     "status": "ref",
     "note": "Nguồn Studocu — đáp án chỉ mang tính tham khảo.",
@@ -941,10 +941,10 @@ window.CNXHKH_STUDOCU = [
      "A": "Giai cấp nông dân và giai cấp tư sản",
      "B": "Tầng lớp trí thức và tầng lớp tiểu chủ",
      "C": "Tầng lớp trí thức và tầng lớp doanh nhân",
-     "D": "Giai cấp nông dân và các tầng lớp nhân dân lao động Câu 6: Chọn cụm từ thích hợp vào chỗ trống (1) để được luận điểm đúng: Theo V.I.Lênin: “Nếu không liên minh với…(1)…thì không thể có được chính quyền của giai cấp vô sản, không thể nghĩ được đến việc duy trì chính quyền đó... Nguyên tắc cao nhất của chuyên chính là duy trì khố i liên minh giữa giai cấp vô sản và nông dân để giai cấp vô sản có thể giữ được vai trò lãnh đạo và chính quyền nhà nước”. A. Trí thức B. Nông dân C. Tư sản D. Tiểu thương"
+     "D": "Giai cấp nông dân và các tầng lớp nhân dân lao động"
     },
     "answer": "D",
-    "explanation": "Đáp án tham khảo từ Studocu: phương án D (“Giai cấp nông dân và các tầng lớp nhân dân lao động Câu 6: Chọn cụm từ thích hợp vào chỗ trống (1) để được luận điểm đúng: Theo V.I.Lênin: “Nếu không liên minh với…(1)…thì không thể có được chính quyền của giai cấp vô sản, không thể nghĩ được đến việc duy trì chính quyền đó... Nguyên tắc cao nhất của chuyên chính là duy trì khố i liên minh giữa giai cấp vô sản và nông dân để giai cấp vô sản có thể giữ được vai trò lãnh đạo và chính quyền nhà nước”. A. Trí thức B. Nông dân C. Tư sản D. Tiểu thương”).",
+    "explanation": "Đáp án tham khảo từ Studocu: phương án D (“Giai cấp nông dân và các tầng lớp nhân dân lao động",
     "source": "Studocu · CNXHKH 2020–2021 (150 câu ôn tập, tr. 29)",
     "status": "ref",
     "note": "Nguồn Studocu — đáp án chỉ mang tính tham khảo.",
@@ -1021,10 +1021,10 @@ window.CNXHKH_STUDOCU = [
      "A": "Học thuyết tiến hóa",
      "B": "Định luật bảo toàn và chuyển hóa năng lượng",
      "C": "Học thuyết tế bào",
-     "D": "Tất cả đều đúng Câu 2: Trong khoa học xã hội những thành tựu nào đã làm tiền đề lý luận cho sự ra đời của Chủ nghĩa duy vật biện chứng và Chủ nghĩa duy vật lịch sử? A. Triết học cổ điển Đức B. Kinh tế chính trị học cổ điển Anh C. Chủ nghĩa không tưởng phê phán Anh, Pháp D. Tất cả đều đúng Câu 3: Với C.Mác từ cuối năm 1843 đến 4/1844, thông qua tác phẩm “Góp phần phê phán triết học Pháp Quyền của Heghen – Lời nói đ ầu (1844)” đã thể hiện rõ sự chuyển biến? A. Từ thế giới quan duy vật sang thế giới quan duy tâm B. Từ lập trường dân chủ sang lập trường cộng sản chủ nghĩa C. Từ thế giới quan duy tâm sang thế giới quan duy vật. Từ lập trường dân chủ cách mạng sang lập trường cộng sản chủ nghĩa D. Tất cả đều đúng"
+     "D": "Tất cả đều đúng"
     },
     "answer": "D",
-    "explanation": "Đáp án tham khảo từ Studocu: phương án D (“Tất cả đều đúng Câu 2: Trong khoa học xã hội những thành tựu nào đã làm tiền đề lý luận cho sự ra đời của Chủ nghĩa duy vật biện chứng và Chủ nghĩa duy vật lịch sử? A. Triết học cổ điển Đức B. Kinh tế chính trị học cổ điển Anh C. Chủ nghĩa không tưởng phê phán Anh, Pháp D. Tất cả đều đúng Câu 3: Với C.Mác từ cuối năm 1843 đến 4/1844, thông qua tác phẩm “Góp phần phê phán triết học Pháp Quyền của Heghen – Lời nói đ ầu (1844)” đã thể hiện rõ sự chuyển biến? A. Từ thế giới quan duy vật sang thế giới quan duy tâm B. Từ lập trường dân chủ sang lập trường cộng sản chủ nghĩa C. Từ thế giới quan duy tâm sang thế giới quan duy vật. Từ lập trường dân chủ cách mạng sang lập trường cộng sản chủ nghĩa D. Tất cả đều đúng”).",
+    "explanation": "Đáp án tham khảo từ Studocu: phương án D (“Tất cả đều đúng",
     "source": "Studocu · CNXHKH 2020–2021 (150 câu ôn tập, tr. 3)",
     "status": "ref",
     "note": "Nguồn Studocu — đáp án chỉ mang tính tham khảo.",
@@ -1229,10 +1229,10 @@ window.CNXHKH_STUDOCU = [
      "A": "Mọi quyền lực thuộc về nhân dân, dân là chủ và dân làm chủ",
      "B": "Dân chủ và pháp luật nằm trong sự thống nhất biện chứng",
      "C": "Được thực hiện bằng nhà nước pháp quyền xã hội chủ nghĩa đặt dưới sự lãnh đạo của Đảng Cộng sản",
-     "D": "Tất cả đều đúng Câu 14: Sự khác biệt của nhà nước pháp quyền xã hội chủ nghĩa ở Việt Nam so với các nhà nước pháp quyền khác là gì? A. Mang bản chất giai cấp công nhân, phục vụ lợi ích cho nhân dân B. Nhà nước là công cụ chủ yếu để Đảng Cộng sản Việt Nam định hướng đi lên chủ nghĩa xã hội C. Mang bản chất giai cấp nông dân, phục vụ lợi ích cho nhân dân D. Mang bản chất giai cấp công nhân, phục vụ lợi ích cho nhân dân; Nhà nước là công cụ chủ yếu để Đảng Cộng sản Việt Nam định hướng đi lên chủ nghĩa xã hội Câu 15: Nhà nước xã hội chủ nghĩa là kiểu nhà nước mới, có bản chất khác với bản chất của các kiểu nhà nước bóc lột trong lịch sử. Tính ưu việt về mặt bản chất của nhà nước xã hội chủ nghĩa được thể hiện như thế nào? A. Nhà nước xã hội chủ nghĩa mang bản chất của giai cấp công nhân, giai cấp có lợi ích phù hợp với lợi ích chung của quần chúng nhân dân lao động B. Bản chất của nhà nước xã hội chủ nghĩa chịu sự qu y định của cơ sở kinh tế của xã hội xã hội chủ nghĩa, đó là chế độ sở hữu xã hội về tư liệu sản xuất chủ yếu C. Nhà nước xã hội chủ nghĩa được xây dựng trên nền t ảng tinh thần là lý luận của chủ nghĩa Mác – Lênin và những giá trị văn hóa t iên tiến, tiến bộ của nhân loại, đồng thời mang những bản sắc riêng của dân tộc D. Tất cả đều đúng Câu 16: Xét về chính trị, tính ưu việt về mặt bản chất của nhà nước xã hội chủ nghĩa được thể hiện như thế nào? A. Là sự thống trị của thiểu số đối với tất cả các giai cấp, tầng lớp nhân dân lao động trong xã hội nhằm bảo vệ và duy trì địa vị của mình B. Là sự thống trị của đa số đối với thiểu số giai cấp bóc lột nhằm giải phóng giai cấp mình và giải phóng tất cả các tầng lớp nhân dân lao động khác trong xã hội C. Nhà nước xã hội chủ nghĩa mang bản chất của giai cấp công nhân, giai cấp có lợi ích phù hợp với lợi ích chung của quần chúng nhân dân lao động D. Là sự thống trị của đa số đối với thiểu số"
+     "D": "Tất cả đều đúng"
     },
     "answer": "D",
-    "explanation": "Đáp án tham khảo từ Studocu: phương án D (“Tất cả đều đúng Câu 14: Sự khác biệt của nhà nước pháp quyền xã hội chủ nghĩa ở Việt Nam so với các nhà nước pháp quyền khác là gì? A. Mang bản chất giai cấp công nhân, phục vụ lợi ích cho nhân dân B. Nhà nước là công cụ chủ yếu để Đảng Cộng sản Việt Nam định hướng đi lên chủ nghĩa xã hội C. Mang bản chất giai cấp nông dân, phục vụ lợi ích cho nhân dân D. Mang bản chất giai cấp công nhân, phục vụ lợi ích cho nhân dân; Nhà nước là công cụ chủ yếu để Đảng Cộng sản Việt Nam định hướng đi lên chủ nghĩa xã hội Câu 15: Nhà nước xã hội chủ nghĩa là kiểu nhà nước mới, có bản chất khác với bản chất của các kiểu nhà nước bóc lột trong lịch sử. Tính ưu việt về mặt bản chất của nhà nước xã hội chủ nghĩa được thể hiện như thế nào? A. Nhà nước xã hội chủ nghĩa mang bản chất của giai cấp công nhân, giai cấp có lợi ích phù hợp với lợi ích chung của quần chúng nhân dân lao động B. Bản chất của nhà nước xã hội chủ nghĩa chịu sự qu y định của cơ sở kinh tế của xã hội xã hội chủ nghĩa, đó là chế độ sở hữu xã hội về tư liệu sản xuất chủ yếu C. Nhà nước xã hội chủ nghĩa được xây dựng trên nền t ảng tinh thần là lý luận của chủ nghĩa Mác – Lênin và những giá trị văn hóa t iên tiến, tiến bộ của nhân loại, đồng thời mang những bản sắc riêng của dân tộc D. Tất cả đều đúng Câu 16: Xét về chính trị, tính ưu việt về mặt bản chất của nhà nước xã hội chủ nghĩa được thể hiện như thế nào? A. Là sự thống trị của thiểu số đối với tất cả các giai cấp, tầng lớp nhân dân lao động trong xã hội nhằm bảo vệ và duy trì địa vị của mình B. Là sự thống trị của đa số đối với thiểu số giai cấp bóc lột nhằm giải phóng giai cấp mình và giải phóng tất cả các tầng lớp nhân dân lao động khác trong xã hội C. Nhà nước xã hội chủ nghĩa mang bản chất của giai cấp công nhân, giai cấp có lợi ích phù hợp với lợi ích chung của quần chúng nhân dân lao động D. Là sự thống trị của đa số đối với thiểu số”).",
+    "explanation": "Đáp án tham khảo từ Studocu: phương án D (“Tất cả đều đúng",
     "source": "Studocu · CNXHKH 2020–2021 (150 câu ôn tập, tr. 21)",
     "status": "ref",
     "note": "Nguồn Studocu — đáp án chỉ mang tính tham khảo.",
@@ -1261,10 +1261,10 @@ window.CNXHKH_STUDOCU = [
      "A": "Cộng đồng về ngôn ngữ",
      "B": "Cộng đồng về văn hóa",
      "C": "Cộng đồng về kinh tế",
-     "D": "Ý thức tự giác tộc người Câu 6: Nghiên cứu vấn đề dân tộc, V.I.Lênin phát hi ện ra hai xu hướng khách quan trong sự phát triển quan hệ dân tộc. Vậy xu hướng nào thể hiện rõ nét trong phong trào đấu tranh giành độc lập dân tộc của các dân tộc thuộc địa và phụ thuộc muốn thoát khỏi sự áp bức, bóc lột của các nước thực dân, đế quốc? A. Cộng đồng dân cư muốn tách ra để hình thành cộng đồng dân tộc độc lập B. Các dân tộc trong từng quốc gia, thậm chí các dân tộc ở nhiều quốc gia muốn liên hiệp lại với nhau C. Đấu tranh để thoát khỏi sự kỳ thị dân tộc, phân biệt chủng tộc D. Đấu tranh để thoát khỏi tình trạng bị đồng hóa cưỡng bức của các dân tộc nhỏ dưới ách áp bức của các nước tư bản chủ nghĩa"
+     "D": "Ý thức tự giác tộc người"
     },
     "answer": "D",
-    "explanation": "Đáp án tham khảo từ Studocu: phương án D (“Ý thức tự giác tộc người Câu 6: Nghiên cứu vấn đề dân tộc, V.I.Lênin phát hi ện ra hai xu hướng khách quan trong sự phát triển quan hệ dân tộc. Vậy xu hướng nào thể hiện rõ nét trong phong trào đấu tranh giành độc lập dân tộc của các dân tộc thuộc địa và phụ thuộc muốn thoát khỏi sự áp bức, bóc lột của các nước thực dân, đế quốc? A. Cộng đồng dân cư muốn tách ra để hình thành cộng đồng dân tộc độc lập B. Các dân tộc trong từng quốc gia, thậm chí các dân tộc ở nhiều quốc gia muốn liên hiệp lại với nhau C. Đấu tranh để thoát khỏi sự kỳ thị dân tộc, phân biệt chủng tộc D. Đấu tranh để thoát khỏi tình trạng bị đồng hóa cưỡng bức của các dân tộc nhỏ dưới ách áp bức của các nước tư bản chủ nghĩa”).",
+    "explanation": "Đáp án tham khảo từ Studocu: phương án D (“Ý thức tự giác tộc người",
     "source": "Studocu · CNXHKH 2020–2021 (150 câu ôn tập, tr. 33)",
     "status": "ref",
     "note": "Nguồn Studocu — đáp án chỉ mang tính tham khảo.",
@@ -1369,10 +1369,10 @@ window.CNXHKH_STUDOCU = [
      "A": "Cộng đồng dân cư",
      "B": "Cộng đồng dân tộc",
      "C": "Cộng đồng nghề nghiệp",
-     "D": "Cộng đồng người Câu 2: Cơ cấu xã hội nào có vị trí quan trọng hàng đầu, chi phối các loại hình cơ cấu xã hội khác? A. Cơ cấu xã hội - dân cư B. Cơ cấu xã hội - nghề nghiệp C. Cơ cấu xã hội - giai cấp D. Cơ cấu xã hội - tôn giáo"
+     "D": "Cộng đồng người"
     },
     "answer": "D",
-    "explanation": "Đáp án tham khảo từ Studocu: phương án D (“Cộng đồng người Câu 2: Cơ cấu xã hội nào có vị trí quan trọng hàng đầu, chi phối các loại hình cơ cấu xã hội khác? A. Cơ cấu xã hội - dân cư B. Cơ cấu xã hội - nghề nghiệp C. Cơ cấu xã hội - giai cấp D. Cơ cấu xã hội - tôn giáo”).",
+    "explanation": "Đáp án tham khảo từ Studocu: phương án D (“Cộng đồng người",
     "source": "Studocu · CNXHKH 2020–2021 (150 câu ôn tập, tr. 28)",
     "status": "ref",
     "note": "Nguồn Studocu — đáp án chỉ mang tính tham khảo.",
@@ -1449,7 +1449,7 @@ window.CNXHKH_STUDOCU = [
      "A": "Bộ “Tư bản”",
      "B": "Tình cảnh nước Anh",
      "C": "Lược khảo khoa Kinh tế - Chính trị",
-     "D": "Chống Đuyrinh Câu 14: Trong Tác phẩm nào V.I.Lênin đã nhận xét về sự tiên đoán thiên tài của Xanhximông, Phuriê và Ô-oen về rất nhiều chân lý mà ngà y nay chúng ta đang chứng minh sự đúng đắn của chúng một cách khoa học? A. Làm gì? B. Thà ít mà tốt C. Sự phát triển tư bản ở Nga D. Chống Đuyrinh"
+     "D": "Chống Đuyrinh"
     },
     "answer": "B",
     "explanation": "Đáp án tham khảo từ Studocu: phương án B (“Tình cảnh nước Anh”).",
@@ -1641,10 +1641,10 @@ window.CNXHKH_STUDOCU = [
      "A": "Chủ nghĩa xã hội và chủ nghĩa cộng sản",
      "B": "Thời kỳ quá độ, chủ nghĩa xã hội và chủ nghĩa cộng sản",
      "C": "Giai đoạn đầu và chủ nghĩa xã hội",
-     "D": "Giai đoạn thấp và giai đoạn cao Câu 3: Theo V. I. Lênin: “cần phải có thời kỳ quá đ ộ khá lâu dài từ chủ nghĩa tư bản lên chủ nghĩa xã hội” đối với những nước: A. Đã trở thành chủ nghĩa tư bản phát triển B. Chưa trải qua chủ nghĩa tư bản phát triển C. Bị chiến tranh tàn phá nặng nề D. Là thuộc địa của chủ nghĩa đế quốc"
+     "D": "Giai đoạn thấp và giai đoạn cao"
     },
     "answer": "D",
-    "explanation": "Đáp án tham khảo từ Studocu: phương án D (“Giai đoạn thấp và giai đoạn cao Câu 3: Theo V. I. Lênin: “cần phải có thời kỳ quá đ ộ khá lâu dài từ chủ nghĩa tư bản lên chủ nghĩa xã hội” đối với những nước: A. Đã trở thành chủ nghĩa tư bản phát triển B. Chưa trải qua chủ nghĩa tư bản phát triển C. Bị chiến tranh tàn phá nặng nề D. Là thuộc địa của chủ nghĩa đế quốc”).",
+    "explanation": "Đáp án tham khảo từ Studocu: phương án D (“Giai đoạn thấp và giai đoạn cao",
     "source": "Studocu · CNXHKH 2020–2021 (150 câu ôn tập, tr. 13)",
     "status": "ref",
     "note": "Nguồn Studocu — đáp án chỉ mang tính tham khảo.",
@@ -1656,7 +1656,7 @@ window.CNXHKH_STUDOCU = [
     "options": {
      "A": "Đã trở thành chủ nghĩa tư bản phát triển",
      "B": "Bị chiến tranh tàn phá nặng nề",
-     "C": "Là thuộc địa chủ chủ nghĩa đế quốc",
+     "C": "Là thuộc địa của chủ nghĩa đế quốc",
      "D": "Chưa trải qua chủ nghĩa tư bản phát triển 3. Thêm cụm từ thích hợp vào chỗ trống của câu sau để được câu hoàn chỉnh: “về phương diện kinh tế của chủ nghĩa xã hội: Mục tiêu cao nhất của chủ nghĩa xã hội là ...(1)... trên cơ sở điều kiện kinh tế - xã hội phát triển, mà xét đến cùng là trình độ phát triển cao của ...(2)...”. A. (1) Giải phóng xã hội (2) Lực lượng sản xuất B. (1) Phát triển lực lượng sản xuất (2) Khoa học công nghệ C. (1) Giải phóng con người (2) Lực lượng sản xuất D. (1) Phát triển con người (2) Quan hệ sản xuất"
     },
     "answer": "D",
@@ -1833,7 +1833,7 @@ window.CNXHKH_STUDOCU = [
      "A": "Trong lời nói đầu viết cho tác phẩm “Đấu tranh giai cấp ở Pháp từ 1848-1850”",
      "B": "Góp phần phê phán triết học Pháp Quyền của Heghen – Lời nói đầu (1844)",
      "C": "Lược khảo khoa Kinh tế - Chính trị",
-     "D": "Chống Đuyrinh Câu 16: Khi đánh giá về chủ nghĩa Mác, ai là người đã chỉ rõ: “Học thuyết của Mác là học thuyết vạn năng vì nó là học thuyết chính xác”? A. V.I.Lênin B. Ph.Ăngghen C. C.Mác D. Plekhanov"
+     "D": "Chống Đuyrinh"
     },
     "answer": "A",
     "explanation": "Đáp án tham khảo từ Studocu: phương án A (“Trong lời nói đầu viết cho tác phẩm “Đấu tranh giai cấp ở Pháp từ 1848-1850””).",
@@ -1849,10 +1849,10 @@ window.CNXHKH_STUDOCU = [
      "A": "Họ chung sức hợp tác phát triển kinh tế, xóa đói giảm nghèo, tăng cường đồng thuận xã hội",
      "B": "Họ chung sức cải tạo và xây dựng xã hội mới trên lĩnh vực kinh tế của đời sống xã hội",
      "C": "Họ có cùng mục tiêu phát triển kinh tế, xây dựng chủ nghĩa xã hội, chủ nghĩa cộng sản",
-     "D": "Họ chung sức cải tạo xã hội cũ và xây dựng xã hội mới trên mọi lĩnh vực của đời sống xã hội Câu 16: Xét dưới góc độ chính trị, trong một chế độ xã hội nhất định để tập hợp lực lượng trong cuộc đấu tranh giai cấp của các giai cấp có lợi ích đối lập nhau đặt ra nhu cầu tất yếu khách quan mỗi giai cấp đứng ở vị trí trung tâm đều phải: A. Liên minh với các giai cấp, tầng lớp xã hội khác mang lại lợi ích cho mình B. Liên minh với các giai cấp, tầng lớp xã hội khác có những lợi ích phù hợp với mình để thực hiện nhu cầu và lợi ích chung của mình C. Liên minh với các giai cấp, tầng lớp xã hội khác có những lợi ích đối lập với mình D. Liên minh với các giai cấp, tầng lớp xã hội khác luôn ủng hộ những hoạt động của mình"
+     "D": "Họ chung sức cải tạo xã hội cũ và xây dựng xã hội mới trên mọi lĩnh vực của đời sống xã hội"
     },
     "answer": "D",
-    "explanation": "Đáp án tham khảo từ Studocu: phương án D (“Họ chung sức cải tạo xã hội cũ và xây dựng xã hội mới trên mọi lĩnh vực của đời sống xã hội Câu 16: Xét dưới góc độ chính trị, trong một chế độ xã hội nhất định để tập hợp lực lượng trong cuộc đấu tranh giai cấp của các giai cấp có lợi ích đối lập nhau đặt ra nhu cầu tất yếu khách quan mỗi giai cấp đứng ở vị trí trung tâm đều phải: A. Liên minh với các giai cấp, tầng lớp xã hội khác mang lại lợi ích cho mình B. Liên minh với các giai cấp, tầng lớp xã hội khác có những lợi ích phù hợp với mình để thực hiện nhu cầu và lợi ích chung của mình C. Liên minh với các giai cấp, tầng lớp xã hội khác có những lợi ích đối lập với mình D. Liên minh với các giai cấp, tầng lớp xã hội khác luôn ủng hộ những hoạt động của mình”).",
+    "explanation": "Đáp án tham khảo từ Studocu: phương án D (“Họ chung sức cải tạo xã hội cũ và xây dựng xã hội mới trên mọi lĩnh vực của đời sống xã hội",
     "source": "Studocu · CNXHKH 2020–2021 (150 câu ôn tập, tr. 31)",
     "status": "ref",
     "note": "Nguồn Studocu — đáp án chỉ mang tính tham khảo.",
@@ -1897,10 +1897,10 @@ window.CNXHKH_STUDOCU = [
      "A": "R.Ô-oen",
      "B": "Ph.Ăngghen",
      "C": "V.I.Lênin",
-     "D": "C.Mác và Ph.Ăngghen Câu 13: Thêm cụm từ thích hợp vào chỗ trống để hoàn thành luận điểm của V.I.Lênin:“Điểm chủ yếu trong học thuyết của Mác là ở chỗ nó làm sáng rõ vai trò lịch sử thế giới của.. là người xây dựng chủ nghĩa xã hội”. A. Giai cấp nông dân B. Giai cấp vô sản C. Nhân dân lao động D. Quần chúng nhân dân"
+     "D": "C.Mác và Ph.Ăngghen"
     },
     "answer": "D",
-    "explanation": "Đáp án tham khảo từ Studocu: phương án D (“C.Mác và Ph.Ăngghen Câu 13: Thêm cụm từ thích hợp vào chỗ trống để hoàn thành luận điểm của V.I.Lênin:“Điểm chủ yếu trong học thuyết của Mác là ở chỗ nó làm sáng rõ vai trò lịch sử thế giới của.. là người xây dựng chủ nghĩa xã hội”. A. Giai cấp nông dân B. Giai cấp vô sản C. Nhân dân lao động D. Quần chúng nhân dân”).",
+    "explanation": "Đáp án tham khảo từ Studocu: phương án D (“C.Mác và Ph.Ăngghen",
     "source": "Studocu · CNXHKH 2020–2021 (150 câu ôn tập, tr. 10)",
     "status": "ref",
     "note": "Nguồn Studocu — đáp án chỉ mang tính tham khảo.",
@@ -1940,7 +1940,7 @@ window.CNXHKH_STUDOCU = [
    },
    {
     "id": "studocu1_q4",
-    "question": "Phát kiến vĩ đại của C.Mác và Ph.Ănghen – “H ọc thuyết về giá trị thặng dư” là sự khẳng định về điều gì?",
+    "question": "Phát kiến vĩ đại của C.Mác và Ph.Ăngghen – “Học thuyết về giá trị thặng dư” là sự khẳng định về điều gì?",
     "options": {
      "A": "Về phương diện kinh tế sự diệt vong không tránh khỏi của chủ nghĩa tư bản và sự ra đời tất yếu của chủ nghĩa xã hội",
      "B": "Về phương diện triết học sự sụp đổ của CNTB và sự thắng lợi của CNXH đều tất yếu như nhau",
@@ -2121,10 +2121,10 @@ window.CNXHKH_STUDOCU = [
      "A": "Chức năng xây dựng và đối nội, đối ngoại",
      "B": "Chức năng giai cấp và chức năng xã hội",
      "C": "Chức năng chính trị, kinh tế, văn hóa, xã hội",
-     "D": "Chức năng đối nội và Chức năng đối ngoại Câu 3: Căn cứ vào lĩnh vực tác động của quyền lực nhà nước, chức năng của nhà nước xã hội chủ nghĩa được chia thành: A. Chức năng giai cấp và chức năng xã hội B. Chức năng đối nội và Chức năng đối ngoại C. Chức năng xây dựng và đối nội, đối ngoại D. Chức năng chính trị, kinh tế, văn hóa, xã hội Câu 4: Căn cứ vào tính chất của quyền lực nhà nước, chức năng của nhà nước xã hội chủ nghĩa được chia thành: A. Chức năng đối nội và Chức năng đối ngoại B. Chức năng xây dựng và đối nội, đối ngoại C. Chức năng giai cấp và chức năng xã hội D. Chức năng chính trị, kinh tế, văn hóa, xã hội"
+     "D": "Chức năng đối nội và Chức năng đối ngoại"
     },
     "answer": "D",
-    "explanation": "Đáp án tham khảo từ Studocu: phương án D (“Chức năng đối nội và Chức năng đối ngoại Câu 3: Căn cứ vào lĩnh vực tác động của quyền lực nhà nước, chức năng của nhà nước xã hội chủ nghĩa được chia thành: A. Chức năng giai cấp và chức năng xã hội B. Chức năng đối nội và Chức năng đối ngoại C. Chức năng xây dựng và đối nội, đối ngoại D. Chức năng chính trị, kinh tế, văn hóa, xã hội Câu 4: Căn cứ vào tính chất của quyền lực nhà nước, chức năng của nhà nước xã hội chủ nghĩa được chia thành: A. Chức năng đối nội và Chức năng đối ngoại B. Chức năng xây dựng và đối nội, đối ngoại C. Chức năng giai cấp và chức năng xã hội D. Chức năng chính trị, kinh tế, văn hóa, xã hội”).",
+    "explanation": "Đáp án tham khảo từ Studocu: phương án D (“Chức năng đối nội và Chức năng đối ngoại",
     "source": "Studocu · CNXHKH 2020–2021 (150 câu ôn tập, tr. 19)",
     "status": "ref",
     "note": "Nguồn Studocu — đáp án chỉ mang tính tham khảo.",
@@ -2960,7 +2960,7 @@ window.CNXHKH_STUDOCU = [
     "options": {
      "A": "Thực hiện phân phối theo lao động , hiện đại hóa đất nước.",
      "B": "Không ngừng nâng cao năng suất lao động, cải thiện đời sống nhân dân.",
-     "C": "Đạp tan nhà nước của giai cấp bóc lột; xây dựng CNXH.",
+     "C": "Đập tan nhà nước của giai cấp bóc lột; xây dựng CNXH.",
      "D": "Xây dựng và hoàn thiện nền kinh tế thị trường"
     },
     "answer": "B",
@@ -3150,13 +3150,13 @@ window.CNXHKH_STUDOCU = [
     "id": "studocu2_q15",
     "question": "Giai cấp công nhân là:",
     "options": {
-     "A": "Tập đoàn xã hội ổn định; Hình thành và phát triển cùng với nền công nghiêp.; Là lực lượng sản xuất cơ bản, tiên tiến, với tính xã hội hóa ngày càng cao.",
+     "A": "Tập đoàn xã hội ổn định; Hình thành và phát triển cùng với nền công nghiệp; Là lực lượng sản xuất cơ bản, tiên tiến, với tính xã hội hóa ngày càng cao.",
      "B": "Tập đoàn xã hội ổn định; Hình thành và phát triển cùng với nền sản xuất; Là lực lượng sản xuất hiện đại, chủ yếu; Với tính kỷ luật ngày càng cao.",
      "C": "Là tập đoàn xã hội ổn định; Hình thành và phát triển cùng với người lao động; Là lực lượng sản xuất quyết định, với tính tự giác ngày càng cao.",
      "D": "Là tập đoàn xã hội ổn định; Hình thành và phát triển cùng với trình độ kỹ thuật; Là lực lượng sản xuất hiện đại, với tính cách mạng ngày càng cao."
     },
     "answer": "A",
-    "explanation": "Đáp án tham khảo từ Studocu: phương án A (“Tập đoàn xã hội ổn định; Hình thành và phát triển cùng với nền công nghiêp.; Là lực lượng sản xuất cơ bản, tiên tiến, với tính xã hội hóa ngày càng cao.”).",
+    "explanation": "Đáp án tham khảo từ Studocu: phương án A (“Tập đoàn xã hội ổn định; Hình thành và phát triển cùng với nền công nghiệp; Là lực lượng sản xuất cơ bản, tiên tiến, với tính xã hội hóa ngày càng cao.”).",
     "source": "Studocu · Trắc Nghiệm CNXH – Ôn Tập Chi Tiết (tr. 5)",
     "status": "ref",
     "note": "Nguồn Studocu — đáp án chỉ mang tính tham khảo.",
@@ -3214,13 +3214,13 @@ window.CNXHKH_STUDOCU = [
     "id": "studocu2_q11",
     "question": "Lần đầu tiên sự kiện xã hội đã chứng minh tính hiện thực của CNXHKH trong lịch sử:",
     "options": {
-     "A": "Cuộc các mạng tháng Mười Nga 1917",
+     "A": "Cuộc Cách mạng Tháng Mười Nga 1917",
      "B": "Công xã Pari",
      "C": "Cách mạng tháng tám 1945 ở Việt Nam.",
      "D": "Chiến tranh thế giới lần thứ II."
     },
     "answer": "A",
-    "explanation": "Đáp án tham khảo từ Studocu: phương án A (“Cuộc các mạng tháng Mười Nga 1917”).",
+    "explanation": "Đáp án tham khảo từ Studocu: phương án A (“Cuộc Cách mạng Tháng Mười Nga 1917”).",
     "source": "Studocu · Trắc Nghiệm CNXH – Ôn Tập Chi Tiết (tr. 4)",
     "status": "ref",
     "note": "Nguồn Studocu — đáp án chỉ mang tính tham khảo.",
@@ -3295,7 +3295,7 @@ window.CNXHKH_STUDOCU = [
     "question": "Tôn giáo hình thành là do:",
     "options": {
      "A": "Sự yếu kém của trình độ phát triển lực lượng sản xuất, sự bầ",
-     "B": "Nhận thức của con người về tự nhiên, xã hội và bản thân mình còn hạnchế",
+     "B": "Nhận thức của con người về tự nhiên, xã hội và bản thân mình còn hạn chế",
      "C": "Sự sợ hãi của con người trước những sức mạnh của tự nhiên và xã hội tạo cho con người một “tâm thế khuất phục”",
      "D": "Các phương án trên đều"
     },
@@ -3800,7 +3800,7 @@ window.CNXHKH_STUDOCU = [
    },
    {
     "id": "studocu2_q100",
-    "question": "Sự tồn tại tôn giáo trong chủ nghĩa xã hội là bởỉ các nguyên nhân về:",
+    "question": "Sự tồn tại tôn giáo trong chủ nghĩa xã hội là bởi các nguyên nhân về:",
     "options": {
      "A": "Nhận thức; kinh tế; tâm lý; chính trị-xã hội; văn hóa",
      "B": "Tập quán; mê tín dị đoan; kinh tế; văn hóa; giao lưu quốc tế",
