@@ -98,7 +98,7 @@ window.CNXHKH_EXAMS = [
      "A": "tư tưởng chính trị",
      "B": "ý thức giai cấp",
      "C": "đoàn kết dân tộc",
-     "D": "trình độ chuyen môn"
+     "D": "trình độ chuyên môn"
     },
     "answer": "B",
     "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án B (“ý thức giai cấp”) là đáp án phù hợp nhất.",
@@ -333,7 +333,7 @@ window.CNXHKH_EXAMS = [
    {
     "id": "hk211_7h_q21",
     "num": 21,
-    "question": "Điền từ thích hợp vào chố trộng: “giai cấp công nhân có mối quan hệ ____ với giai cấp nông dân và tầng lớp lao động khác”",
+    "question": "Điền từ thích hợp vào chỗ trống: “giai cấp công nhân có mối quan hệ ____ với giai cấp nông dân và tầng lớp lao động khác”",
     "options": {
      "A": "gần gũi",
      "B": "gắn bó",
@@ -399,13 +399,13 @@ window.CNXHKH_EXAMS = [
     "num": 25,
     "question": "Nhu cầu, lợi ích chính trị cơ bản của liên minh giai cấp, tầng lớp trong thời kỳ quá độ lên chủ nghĩa xã hội của nước ta là:",
     "options": {
-     "A": "Đời sống của nhân dân được bảm bảo",
+     "A": "Đời sống của nhân dân được đảm bảo",
      "B": "Lợi ích của các giai cấp, tầng lớp trong xã hội",
      "C": "Độc lập dân tộc và chủ nghĩa xã hội",
      "D": "Hợp tác và cùng có lợi"
     },
     "answer": "A",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án A (“Đời sống của nhân dân được bảm bảo”) là đáp án phù hợp nhất.",
+    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án A (“Đời sống của nhân dân được đảm bảo”) là đáp án phù hợp nhất.",
     "source": "CNXHKH_CuoiKi_HK211_7h.pdf; Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 25, tr. 25)",
     "status": "ref",
     "note": ""
@@ -445,7 +445,7 @@ window.CNXHKH_EXAMS = [
    {
     "id": "hk211_7h_q28",
     "num": 28,
-    "question": "Câu nói: “Tất cả mọi tôn giáo chẳng qua chỉ là sự phản ánh hư ảo – vào trong đầu óc của con người – của những lực lượng bên ngoài chi phối cuộc sống hàng ngày của họ” của Angghen để nhấn mạnh:",
+    "question": "Câu nói: “Tất cả mọi tôn giáo chẳng qua chỉ là sự phản ánh hư ảo – vào trong đầu óc của con người – của những lực lượng bên ngoài chi phối cuộc sống hàng ngày của họ” của Ăngghen để nhấn mạnh:",
     "options": {
      "A": "Nguồn gốc của tôn giáo",
      "B": "Thế giới quan của tôn giáo",
@@ -877,7 +877,7 @@ window.CNXHKH_EXAMS = [
     "options": {
      "A": "Liên minh giữa nông dân và tư sản",
      "B": "Liên minh công – nông – tư sản",
-     "C": "Liên minh công – trí trức – tư sản",
+     "C": "Liên minh công – trí thức – tư sản",
      "D": "Liên minh công – nông – trí thức"
     },
     "answer": "B",
@@ -1913,7 +1913,7 @@ window.CNXHKH_EXAMS = [
     "options": {
      "A": "Nâng cao trình độ văn hóa cho đồng bào dân tộc thiểu số",
      "B": "Xóa bỏ dần sự chênh lệch về mọi mặt giữa các dân tộc",
-     "C": "Ưu tiên giúp đỡ tư liệu sinh hoạt cho đòng bào dân tộc thiểu số",
+     "C": "Ưu tiên giúp đỡ tư liệu sinh hoạt cho đồng bào dân tộc thiểu số",
      "D": "Kiên quyết chống biểu hiện kỳ thị dân tộc"
     },
     "answer": "D",
@@ -2637,7 +2637,7 @@ window.CNXHKH_EXAMS = [
    {
     "id": "hk203_ktl_q2",
     "num": 2,
-    "question": "Tính tất yếu, nguyên nhân khách quan và những điều kiện để thay thế hình thái kinh tế xã hội chủ nghĩa cộng dản được thể hiện rõ trong các học thuyết của:",
+    "question": "Tính tất yếu, nguyên nhân khách quan và những điều kiện để thay thế hình thái kinh tế xã hội chủ nghĩa cộng sản được thể hiện rõ trong các học thuyết của:",
     "options": {
      "A": "Triết học Mác Lênin và Kinh tế chính trị Mác – Lênin",
      "B": "Triết học Mác Lênin và Chủ nghĩa xã hội khoa học",
@@ -3153,7 +3153,7 @@ window.CNXHKH_EXAMS = [
     "options": {
      "A": "Chủ nghĩa Mác về vấn đề dân tộc, thực tiễn phong trào cách mạng trên thế giới",
      "B": "Chủ nghĩa Mác về mối quan hệ giữa dân tộc với giai cấp; kinh nghiệm của phong trào cách mạng thế giới và thực tiễn cách mạng Nga",
-     "C": "Lý luận của chủ nghica Mác – Lênin và thực tiễn cách mạng Tháng 10 Nga",
+     "C": "Lý luận của chủ nghĩa Mác – Lênin và thực tiễn cách mạng Tháng 10 Nga",
      "D": "Lý luận của chủ nghĩa Mác-Lênin, phong trào giải phóng dân tộc trên thế giới và thực tiễn cách mạng Tháng 10 Nga"
     },
     "answer": "D",

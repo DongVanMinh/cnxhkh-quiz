@@ -60,7 +60,7 @@ window.CNXHKH_STUDOCU = [
    },
    {
     "id": "studocu1_q14",
-    "question": "Phương pháp nghiên cứu nào được xem là phươ ng pháp có tính đặc thù của Chủ nghĩa xã hội khoa học?",
+    "question": "Phương pháp nghiên cứu nào được xem là phương pháp có tính đặc thù của Chủ nghĩa xã hội khoa học?",
     "options": {
      "A": "Phương pháp luận chung nhất là Chủ nghĩa duy vật biện chứng và Chủ nghĩa duy vật lịch sử",
      "B": "Phương pháp kết hợp lôgic dựa trên các điều kiện kinh tế - xã hội cụ thể",
@@ -76,7 +76,7 @@ window.CNXHKH_STUDOCU = [
    },
    {
     "id": "studocu1_q101",
-    "question": "Nghiên cứu vấn đề dân tộc, V.I.Lênin phát hiện ra ha i xu hướng khách quan trong sự phát triển quan hệ dân tộc. Vậy xu hướng nào th ể hiện do sự phát triển của lực lượng sản xuất, của khoa học và công nghệ, của giao lưu kinh tế và văn hoá trong xã hội tư bản chủ nghĩa đã làm xuất h iện nhu cầu xóa bỏ hàng rào ngăn cách giữa các dân tộc, thúc đẩy các dân tộc xích lại gần nhau?",
+    "question": "Nghiên cứu vấn đề dân tộc, V.I.Lênin phát hiện ra ha i xu hướng khách quan trong sự phát triển quan hệ dân tộc. Vậy xu hướng nào thể hiện do sự phát triển của lực lượng sản xuất, của khoa học và công nghệ, của giao lưu kinh tế và văn hoá trong xã hội tư bản chủ nghĩa đã làm xuất hiện nhu cầu xóa bỏ hàng rào ngăn cách giữa các dân tộc, thúc đẩy các dân tộc xích lại gần nhau?",
     "options": {
      "A": "Cộng đồng dân cư muốn tách ra để hình thành cộng đồng dân tộc độc lập",
      "B": "Các dân tộc trong từng quốc gia, thậm chí các dân tộc ở nhiều quốc gia muốn liên hiệp lại với nhau",
@@ -110,7 +110,7 @@ window.CNXHKH_STUDOCU = [
     "id": "studocu1_q111",
     "question": "Đâu là mục tiêu về kỹ năng khi học tập và nghiên cứu về vấn đề dân tộc và tôn giáo trong thời kỳ quá độ lên CNXH?",
     "options": {
-     "A": "Thấy rõ tính khoa học trong quan điểm và cách thứ c giải quyết vấn đề dân tộc, tôn giáo của chủ nghĩa Mác – Lênin, của ĐCS Việ t Nam; từ đó xác định trách nhiệm của bản thân góp phần tuyên truyền và thự c hiện chủ trương, chính sách, pháp luật về dân tộc, tôn giáo của Đảng và nhà nước",
+     "A": "Thấy rõ tính khoa học trong quan điểm và cách thứ c giải quyết vấn đề dân tộc, tôn giáo của chủ nghĩa Mác – Lênin, của ĐCS Việt Nam; từ đó xác định trách nhiệm của bản thân góp phần tuyên truyền và thực hiện chủ trương, chính sách, pháp luật về dân tộc, tôn giáo của Đảng và nhà nước",
      "B": "Rèn luyện tư duy và năng lực vận dụng những nội dung đã học để phân tích, giải thích những vấn đề trong thực tiễn một cách khách quan, có cơ sở khoa học",
      "C": "Nắm được quan điểm cơ bản của CN Mác – Lênin về vấn đề dân tộc, tôn giáo; MQH dân tộc và tôn giáo, nội dung chính sách dân tộc tôn giáo của Đảng và nhà nước Việt Nam, tầm quan trọng của nó đối với sự nghiệp cách mạng toàn dân dưới sự lãnh đạo của ĐCS Việt Nam",
      "D": "Tất cả câu trả lời đều đúng"
@@ -140,7 +140,7 @@ window.CNXHKH_STUDOCU = [
    },
    {
     "id": "studocu1_q94",
-    "question": "Hiểu theo nghĩa Dân tộc (nation) là cộng đồn g chính trị - xã hội thì đặc trưng cơ bản nào được xem là đặc trưng quan trọng nhất của dân tộc và là cơ sở liên kết các bộ phận, các thành viên của dân tộc, tạo nê n nền tảng vững chắc của dân tộc?",
+    "question": "Hiểu theo nghĩa Dân tộc (nation) là cộng đồng chính trị - xã hội thì đặc trưng cơ bản nào được xem là đặc trưng quan trọng nhất của dân tộc và là cơ sở liên kết các bộ phận, các thành viên của dân tộc, tạo nê n nền tảng vững chắc của dân tộc?",
     "options": {
      "A": "Có chung phương thức sinh hoạt kinh tế",
      "B": "Có lãnh thổ chung ổn định không bị chia cắt",
@@ -236,7 +236,7 @@ window.CNXHKH_STUDOCU = [
    },
    {
     "id": "studocu1_q62",
-    "question": "Thực hiện chế độ công hữu về tư liệu sản xuất chủ yếu và thực hiện chế độ phân phối lợi ích theo kết quả lao động là chủ yếu. Đây l à bản chất kinh tế của nền dân chủ nào?",
+    "question": "Thực hiện chế độ công hữu về tư liệu sản xuất chủ yếu và thực hiện chế độ phân phối lợi ích theo kết quả lao động là chủ yếu. Đây là bản chất kinh tế của nền dân chủ nào?",
     "options": {
      "A": "Dân chủ nguyên thủy",
      "B": "Dân chủ chủ nô",
@@ -316,7 +316,7 @@ window.CNXHKH_STUDOCU = [
    },
    {
     "id": "studocu1_q86",
-    "question": "Đội ngũ nào là lực lượng lao động sáng tạo đặ c biệt quan trọng trong tiến trình đẩy mạnh công nghiệp hóa, hiện đại hóa đất nước và h ội nhập quốc tế, xây dựng kinh tế tri thức, phát triển nền văn hóa Việt Nam tiên tiến, đậm đà bản sắc dân tộc?",
+    "question": "Đội ngũ nào là lực lượng lao động sáng tạo đặc biệt quan trọng trong tiến trình đẩy mạnh công nghiệp hóa, hiện đại hóa đất nước và hội nhập quốc tế, xây dựng kinh tế tri thức, phát triển nền văn hóa Việt Nam tiên tiến, đậm đà bản sắc dân tộc?",
     "options": {
      "A": "Công nhân",
      "B": "Nông dân",
@@ -348,7 +348,7 @@ window.CNXHKH_STUDOCU = [
    },
    {
     "id": "studocu1_q53",
-    "question": "Trong giai đoạn đầu của chủ nghĩa cộng sản cùng với việc từng bước xác lập chế độ công hữu về tư liệu sản xuất, đ ể nâng cao n ăng suất lao động cần phải làm gì?",
+    "question": "Trong giai đoạn đầu của chủ nghĩa cộng sản cùng với việc từng bước xác lập chế độ công hữu về tư liệu sản xuất, để nâng cao năng suất lao động cần phải làm gì?",
     "options": {
      "A": "Tổ chức lao động theo một trình độ cao hơn, tổ chức chặt chẽ và kỷ luật lao động nghiêm",
      "B": "Tổ chức chặt chẽ, kỷ luật lao động nghiêm, trang thiết bị hiện đại",
@@ -480,7 +480,7 @@ window.CNXHKH_STUDOCU = [
     "options": {
      "A": "Bỏ qua sự thống trị về mặt kinh tế và chính trị của chủ nghĩa tư bản",
      "B": "Bỏ qua việc xác lập vị trí thống trị của quan hệ sản xuất và kiến trúc thượng tầng tư bản chủ nghĩa",
-     "C": "Bỏ qua sự áp bức bốc lột và những thành tựu khoa học kỹ thuật của chủ nghĩa tư bản",
+     "C": "Bỏ qua sự áp bức bóc lột và những thành tựu khoa học kỹ thuật của chủ nghĩa tư bản",
      "D": "Bỏ qua giai đoạn phát triển cao của chủ nghĩa tư bản"
     },
     "answer": "B",
@@ -524,7 +524,7 @@ window.CNXHKH_STUDOCU = [
    },
    {
     "id": "studocu1_q98",
-    "question": "Việt Nam là một quốc gia đa tộc người với 6 đặ c điểm nổi bật. Vậy, đặc điểm nào tạo điều kiện thuận lợi để các dân tộc tăng cường hiểu biết lẫn nhau, mở rộng giao lưu giúp đỡ nhau cùng phát triển và tạo nên một nền văn hóa thống nhất trong đa dạng?",
+    "question": "Việt Nam là một quốc gia đa tộc người với 6 đặc điểm nổi bật. Vậy, đặc điểm nào tạo điều kiện thuận lợi để các dân tộc tăng cường hiểu biết lẫn nhau, mở rộng giao lưu giúp đỡ nhau cùng phát triển và tạo nên một nền văn hóa thống nhất trong đa dạng?",
     "options": {
      "A": "Có sự chênh lệch về số dân giữa các tộc người",
      "B": "Các dân tộc cư trú xen kẽ nhau",
@@ -558,13 +558,13 @@ window.CNXHKH_STUDOCU = [
     "id": "studocu1_q110",
     "question": "Đâu là mục tiêu về kiến thức khi học tập và nghiên cứu về vấn đề dân tộc và tôn giáo trong thời kỳ quá độ lên CNXH?",
     "options": {
-     "A": "Thấy rõ tính khoa học trong quan điểm và cách thứ c giải quyết vấn đề dân tộc, tôn giáo của chủ nghĩa Mác – Lênin, của ĐCS Việ t Nam; từ đó xác định trách nhiệm của bản thân góp phần tuyên truyền và thự c hiện chủ trương, chính sách, pháp luật về dân tộc, tôn giáo của Đảng và nhà nước",
+     "A": "Thấy rõ tính khoa học trong quan điểm và cách thứ c giải quyết vấn đề dân tộc, tôn giáo của chủ nghĩa Mác – Lênin, của ĐCS Việt Nam; từ đó xác định trách nhiệm của bản thân góp phần tuyên truyền và thực hiện chủ trương, chính sách, pháp luật về dân tộc, tôn giáo của Đảng và nhà nước",
      "B": "Rèn luyện tư duy và năng lực vận dụng những nội dung đã học để phân tích, giải thích những vấn đề trong thực tiễn một c ách khách quan, có cơ sở khoa học",
-     "C": "Nắm được quan điểm cơ bản của CN Mác – Lênin về vấn đề dân tộc, tôn giáo; MQH dân tộc và tôn giáo, nội dung chính sách dân tộc tôn giáo của Đảng và nhà nước Việt Nam, tầm quan trọng của nó đối với sự nghi ệp cách mạng toàn dân dưới sự lãnh đạo của ĐCS Việt Nam",
+     "C": "Nắm được quan điểm cơ bản của CN Mác – Lênin về vấn đề dân tộc, tôn giáo; MQH dân tộc và tôn giáo, nội dung chính sách dân tộc tôn giáo của Đảng và nhà nước Việt Nam, tầm quan trọng của nó đối với sự nghiệp cách mạng toàn dân dưới sự lãnh đạo của ĐCS Việt Nam",
      "D": "Tất cả câu trả lời đều đúng"
     },
     "answer": "C",
-    "explanation": "Đáp án tham khảo từ Studocu: phương án C (“Nắm được quan điểm cơ bản của CN Mác – Lênin về vấn đề dân tộc, tôn giáo; MQH dân tộc và tôn giáo, nội dung chính sách dân tộc tôn giáo của Đảng và nhà nước Việt Nam, tầm quan trọng của nó đối với sự nghi ệp cách mạng toàn dân dưới sự lãnh đạo của ĐCS Việt Nam”).",
+    "explanation": "Đáp án tham khảo từ Studocu: phương án C (“Nắm được quan điểm cơ bản của CN Mác – Lênin về vấn đề dân tộc, tôn giáo; MQH dân tộc và tôn giáo, nội dung chính sách dân tộc tôn giáo của Đảng và nhà nước Việt Nam, tầm quan trọng của nó đối với sự nghiệp cách mạng toàn dân dưới sự lãnh đạo của ĐCS Việt Nam”).",
     "source": "Studocu · CNXHKH 2020–2021 (150 câu ôn tập, tr. 38)",
     "status": "ref",
     "note": "Nguồn Studocu — đáp án chỉ mang tính tham khảo.",
@@ -636,7 +636,7 @@ window.CNXHKH_STUDOCU = [
    },
    {
     "id": "studocu1_q109",
-    "question": "Các dân tộc ở Việt Nam còn có sự chênh lệch kh á lớn về trình độ phát triển kinh tế, văn hóa, xã hội. Vậy muốn thực hiện bình đẳng dân tộc, chúng ta phải làm gì?",
+    "question": "Các dân tộc ở Việt Nam còn có sự chênh lệch khá lớn về trình độ phát triển kinh tế, văn hóa, xã hội. Vậy muốn thực hiện bình đẳng dân tộc, chúng ta phải làm gì?",
     "options": {
      "A": "Các dân tộc đoàn kết đấu tranh, giành và giữ vững nền độc lập của tổ quốc, xây dựng xã hội mới – xã hội xã hội chủ nghĩa, để c ác dân tộc đều được phát triển tự do, đầy đủ và được hạnh phúc ấm no",
      "B": "Giữ gìn sự thống nhất Tổ quốc xây dựng xã hội mớ i – xã hội xã hội chủ nghĩa, để các dân tộc đều được phát triển tự do, đầy đủ và được hạnh phúc ấm no",
@@ -840,7 +840,7 @@ window.CNXHKH_STUDOCU = [
    },
    {
     "id": "studocu1_q22",
-    "question": "Quan điểm: “ Giai cấp vô sản là một giai cấp xã hội hoàn toàn ch ỉ kiếm sống bằng việc bán lao động của mình, chứ không phải số ng bằng lợi nhuận của bất cứ tư bản nào ...” của Ph.Ăngghen được trích trong tác phẩm nào?",
+    "question": "Quan điểm: “ Giai cấp vô sản là một giai cấp xã hội hoàn toàn chỉ kiếm sống bằng việc bán lao động của mình, chứ không phải số ng bằng lợi nhuận của bất cứ tư bản nào ...” của Ph.Ăngghen được trích trong tác phẩm nào?",
     "options": {
      "A": "Tuyên ngôn của Đảng Cộng sản",
      "B": "Chống Đuyrinh",
@@ -856,7 +856,7 @@ window.CNXHKH_STUDOCU = [
    },
    {
     "id": "studocu1_q43",
-    "question": "Đặc điểm thời kỳ quá độ từ chủ nghĩa tư bản lên chủ ng hĩa xã hội về phương diện chính trị, là việc thiết lập, tăng cường chuyên c hính vô sản mà thực chất của nó là:",
+    "question": "Đặc điểm thời kỳ quá độ từ chủ nghĩa tư bản lên chủ nghĩa xã hội về phương diện chính trị, là việc thiết lập, tăng cường chuyên chính vô sản mà thực chất của nó là:",
     "options": {
      "A": "Sự thống trị về chính trị của giai cấp công nhân với chức năng thực hiện bạo lực cách mạng với giai cấp tư sản",
      "B": "Tổ chức xây dựng và phát triển kinh tế, chuyên chính với các giai cấp tầng lớp khác trong xã hội",
@@ -1085,7 +1085,7 @@ window.CNXHKH_STUDOCU = [
      "A": "Chủ nghĩa Mác với phong trào công nhân.",
      "B": "Chủ nghĩa Mác với phong trào công nhân và phong trào yêu nước.",
      "C": "Chủ nghĩa Mác - Lênin với phong trào công nhân và phong trào yêu nước.",
-     "D": "Chủ nghĩa Mác - Lênin với phong trào công nhân TRẮC NGHIỆM E-LEARNING"
+     "D": "Chủ nghĩa Mác - Lênin với phong trào công nhân"
     },
     "answer": "A",
     "explanation": "Đáp án tham khảo từ Studocu: phương án A (“Chủ nghĩa Mác với phong trào công nhân.”).",
@@ -1144,7 +1144,7 @@ window.CNXHKH_STUDOCU = [
    },
    {
     "id": "studocu1_q52",
-    "question": "Chủ nghĩa xã hội ra đời ra do mâu thuẫn giữa tính chất xã hội hóa của lực lượng sản xuất với chế độ chiếm hữu tư nhân tư bản chủ ng hĩa đối với tư liệu sản xuất. Mâu thuẫn này biểu hiện về mặt xã hội là:",
+    "question": "Chủ nghĩa xã hội ra đời ra do mâu thuẫn giữa tính chất xã hội hóa của lực lượng sản xuất với chế độ chiếm hữu tư nhân tư bản chủ nghĩa đối với tư liệu sản xuất. Mâu thuẫn này biểu hiện về mặt xã hội là:",
     "options": {
      "A": "Mâu thuẫn giữa giai cấp nông dân với giai cấp tư sản",
      "B": "Mâu thuẫn giữa giai cấp công nhân hiện đại với giai cấp tư sản lỗi thời",
@@ -1208,7 +1208,7 @@ window.CNXHKH_STUDOCU = [
    },
    {
     "id": "studocu1_q71",
-    "question": "Trên cơ sở của chủ nghĩa Mác – Lênin và điều kiện cụ thể của Việt Nam, Chủ tịch Hồ Chí Minh đã phát triển dân chủ theo hướng Dân chủ trư ớc hết là một giá trị nhân loại chung. Và, khi coi dân chủ là một giá trị xã hội mang tính toàn nhân loại, Người đã khẳng định:",
+    "question": "Trên cơ sở của chủ nghĩa Mác – Lênin và điều kiện cụ thể của Việt Nam, Chủ tịch Hồ Chí Minh đã phát triển dân chủ theo hướng Dân chủ trước hết là một giá trị nhân loại chung. Và, khi coi dân chủ là một giá trị xã hội mang tính toàn nhân loại, Người đã khẳng định:",
     "options": {
      "A": "Dân chủ là dân là chủ và dân làm chủ",
      "B": "Dân chủ là dân là chủ",
@@ -1242,13 +1242,13 @@ window.CNXHKH_STUDOCU = [
     "id": "studocu1_q75",
     "question": "Đặc trưng nổi bật của nhà nước xã hội chủ nghĩa là:",
     "options": {
-     "A": "Khi những cơ sở kinh tế - xã hội cho sự tồn tại c ủa nhà nước mất đi thì nhà nước không còn",
+     "A": "Khi những cơ sở kinh tế - xã hội cho sự tồn tại của nhà nước mất đi thì nhà nước không còn",
      "B": "Nhà nước tồn tại vĩnh viễn mặc dù những cơ sở kinh tế - xã hội cho sự tồn tại của nhà nước không còn",
      "C": "Bạo lực đối với bọn bóc lột, bọn phản động",
-     "D": "Nhà nước sẽ tự tiêu vong khi không còn cần thiết đối với giai cấp công nhân 10. Trên cơ sở của chủ nghĩa Mác – Lênin và điều kiện cụ thể của Việt Nam, Chủ tịch Hồ Chí Minh đã phát triển dân chủ theo hướ ng Dân chủ trước hết là một giá trị nhân loại chung. Và, khi coi dân chủ là một thể chế chính trị, một chế độ xã hội, Người khẳng định: A. Chính quyền dân chủ có nghĩa là chính quyền do người dân làm chủ B. Chế độ ta là chế độ dân chủ, tức là nhân dân là người chủ, mà Chính phủ là người đầy tớ trung thành của nhân dân C. Tất cả đều đúng D. Dân làm chủ thì chủ tịch, bộ trưởng, thứ trưởng, ủy viên này khác... làm đầy tớ. Làm đầy tớ cho nhân dân, chứ không phải là quan cách mạng"
+     "D": "Nhà nước sẽ tự tiêu vong khi không còn cần thiết đối với giai cấp công nhân 10. Trên cơ sở của chủ nghĩa Mác – Lênin và điều kiện cụ thể của Việt Nam, Chủ tịch Hồ Chí Minh đã phát triển dân chủ theo hướng Dân chủ trước hết là một giá trị nhân loại chung. Và, khi coi dân chủ là một thể chế chính trị, một chế độ xã hội, Người khẳng định: A. Chính quyền dân chủ có nghĩa là chính quyền do người dân làm chủ B. Chế độ ta là chế độ dân chủ, tức là nhân dân là người chủ, mà Chính phủ là người đầy tớ trung thành của nhân dân C. Tất cả đều đúng D. Dân làm chủ thì chủ tịch, bộ trưởng, thứ trưởng, ủy viên này khác... làm đầy tớ. Làm đầy tớ cho nhân dân, chứ không phải là quan cách mạng"
     },
     "answer": "D",
-    "explanation": "Đáp án tham khảo từ Studocu: phương án D (“Nhà nước sẽ tự tiêu vong khi không còn cần thiết đối với giai cấp công nhân 10. Trên cơ sở của chủ nghĩa Mác – Lênin và điều kiện cụ thể của Việt Nam, Chủ tịch Hồ Chí Minh đã phát triển dân chủ theo hướ ng Dân chủ trước hết là một giá trị nhân loại chung. Và, khi coi dân chủ là một thể chế chính trị, một chế độ xã hội, Người khẳng định: A. Chính quyền dân chủ có nghĩa là chính quyền do người dân làm chủ B. Chế độ ta là chế độ dân chủ, tức là nhân dân là người chủ, mà Chính phủ là người đầy tớ trung thành của nhân dân C. Tất cả đều đúng D. Dân làm chủ thì chủ tịch, bộ trưởng, thứ trưởng, ủy viên này khác... làm đầy tớ. Làm đầy tớ cho nhân dân, chứ không phải là quan cách mạng”).",
+    "explanation": "Đáp án tham khảo từ Studocu: phương án D (“Nhà nước sẽ tự tiêu vong khi không còn cần thiết đối với giai cấp công nhân 10. Trên cơ sở của chủ nghĩa Mác – Lênin và điều kiện cụ thể của Việt Nam, Chủ tịch Hồ Chí Minh đã phát triển dân chủ theo hướng Dân chủ trước hết là một giá trị nhân loại chung. Và, khi coi dân chủ là một thể chế chính trị, một chế độ xã hội, Người khẳng định: A. Chính quyền dân chủ có nghĩa là chính quyền do người dân làm chủ B. Chế độ ta là chế độ dân chủ, tức là nhân dân là người chủ, mà Chính phủ là người đầy tớ trung thành của nhân dân C. Tất cả đều đúng D. Dân làm chủ thì chủ tịch, bộ trưởng, thứ trưởng, ủy viên này khác... làm đầy tớ. Làm đầy tớ cho nhân dân, chứ không phải là quan cách mạng”).",
     "source": "Studocu · CNXHKH 2020–2021 (150 câu ôn tập, tr. 27)",
     "status": "ref",
     "note": "Nguồn Studocu — đáp án chỉ mang tính tham khảo.",
@@ -1288,7 +1288,7 @@ window.CNXHKH_STUDOCU = [
    },
    {
     "id": "studocu1_q100",
-    "question": "Việt Nam là một quốc gia đa tộc người với 6 đặc điểm nổi bật. Vậy, đặc điểm nào dễ nảy sinh mâu thuẫn, xung đột, tạo kẽ hở để các thế l ực thù địch lợi dụng vấn đề dân tộc phá hoại an ninh chính trị và sự thống nhất của đất nước?",
+    "question": "Việt Nam là một quốc gia đa tộc người với 6 đặc điểm nổi bật. Vậy, đặc điểm nào dễ nảy sinh mâu thuẫn, xung đột, tạo kẽ hở để các thế lực thù địch lợi dụng vấn đề dân tộc phá hoại an ninh chính trị và sự thống nhất của đất nước?",
     "options": {
      "A": "Có sự chênh lệch về số dân giữa các tộc người",
      "B": "Các dân tộc cư trú xen kẽ nhau",
@@ -1348,7 +1348,7 @@ window.CNXHKH_STUDOCU = [
    },
    {
     "id": "studocu1_q97",
-    "question": "Dựa trên quan điểm của chủ nghĩa Mác – Lênin về C ương lĩnh dân tộc, nội dung nào được xem là cơ sở để thực hiện quyền dân tộc tự quy ết và xây dựng mối quan hệ hữu nghị, hợp tác giữa các dân tộc?",
+    "question": "Dựa trên quan điểm của chủ nghĩa Mác – Lênin về C ương lĩnh dân tộc, nội dung nào được xem là cơ sở để thực hiện quyền dân tộc tự quyết và xây dựng mối quan hệ hữu nghị, hợp tác giữa các dân tộc?",
     "options": {
      "A": "Các dân tộc hoàn toàn bình đẳng",
      "B": "Các dân tộc được quyền tự quyết",
@@ -1380,7 +1380,7 @@ window.CNXHKH_STUDOCU = [
    },
    {
     "id": "studocu1_q26",
-    "question": "Khái niệm giai cấp công nhân được các nhà kinh đi ển xác định trên hai phương diện cơ bản là:",
+    "question": "Khái niệm giai cấp công nhân được các nhà kinh điển xác định trên hai phương diện cơ bản là:",
     "options": {
      "A": "Kinh tế - xã hội và chính trị - xã hội",
      "B": "Phương thức sản xuất và địa vị của giai cấp công nhân",
@@ -1396,7 +1396,7 @@ window.CNXHKH_STUDOCU = [
    },
    {
     "id": "studocu1_q96",
-    "question": "Dựa trên quan điểm của chủ nghĩa Mác – Lênin về C ương lĩnh dân tộc, nội dung nào được xem là cơ sở vững chắc để đoàn kết các tầng lớp nhân dân lao động thuộc các dân tộc trong cuộc đấu tranh chống chủ n ghĩa đế quốc vì độc lập dân tộc và tiến bộ xã hội?",
+    "question": "Dựa trên quan điểm của chủ nghĩa Mác – Lênin về C ương lĩnh dân tộc, nội dung nào được xem là cơ sở vững chắc để đoàn kết các tầng lớp nhân dân lao động thuộc các dân tộc trong cuộc đấu tranh chống chủ nghĩa đế quốc vì độc lập dân tộc và tiến bộ xã hội?",
     "options": {
      "A": "Các dân tộc hoàn toàn bình đẳng",
      "B": "Các dân tộc được quyền tự quyết",
@@ -1428,15 +1428,15 @@ window.CNXHKH_STUDOCU = [
    },
    {
     "id": "studocu1_q72",
-    "question": "Thêm cụm từ thích hợp vào chỗ trống của câu sau để được luận điểm đúng: “Khác với nền dân chủ tư sản, … của nền dân chủ xã hội chủ n ghĩa là thực hiện chế độ công hữu về tư liệu sản xuất chủ yếu và thực hiện chế độ phân phối lợi ích theo kết quả lao động là chủ yếu”",
+    "question": "Thêm cụm từ thích hợp vào chỗ trống của câu sau để được luận điểm đúng: “Khác với nền dân chủ tư sản, … của nền dân chủ xã hội chủ nghĩa là thực hiện chế độ công hữu về tư liệu sản xuất chủ yếu và thực hiện chế độ phân phối lợi ích theo kết quả lao động là chủ yếu”",
     "options": {
      "A": "Bản chất chính trị",
      "B": "Không có câu trả lời đúng",
      "C": "Bản chất tư tưởng – văn hóa – xã hội",
-     "D": "Bản chất kinh tế 5. Phạm trù dân chủ xuất hiện khi nào? A. Ngay từ khi có xã hội loài người B. Học thuyết Mác ra đời C. Khi có nhà nước vô sản D. Khi có nhà nước 6. Nhà nước xã hội chủ nghĩa là: A. Thực hiện chức năng trấn áp đóng vai trò quyết định trong việc duy trì địa vị của giai cấp nắm quyền chiếm hữu tư liệu sản xuất chủ y ếu của xã hội B. Sự thống trị chính trị thuộc về giai cấp công nhân, do cách mạng xã hội chủ nghĩa sản sinh ra và có sứ mệnh xây dựng thành công chủ nghĩa xã hội C. Không có câu trả lời đúng D. Nhà nước của thiểu số thống trị đối với đa số nhân dân lao động"
+     "D": "Bản chất kinh tế 5. Phạm trù dân chủ xuất hiện khi nào? A. Ngay từ khi có xã hội loài người B. Học thuyết Mác ra đời C. Khi có nhà nước vô sản D. Khi có nhà nước 6. Nhà nước xã hội chủ nghĩa là: A. Thực hiện chức năng trấn áp đóng vai trò quyết định trong việc duy trì địa vị của giai cấp nắm quyền chiếm hữu tư liệu sản xuất chủ yếu của xã hội"
     },
     "answer": "D",
-    "explanation": "Đáp án tham khảo từ Studocu: phương án D (“Bản chất kinh tế 5. Phạm trù dân chủ xuất hiện khi nào? A. Ngay từ khi có xã hội loài người B. Học thuyết Mác ra đời C. Khi có nhà nước vô sản D. Khi có nhà nước 6. Nhà nước xã hội chủ nghĩa là: A. Thực hiện chức năng trấn áp đóng vai trò quyết định trong việc duy trì địa vị của giai cấp nắm quyền chiếm hữu tư liệu sản xuất chủ y ếu của xã hội B. Sự thống trị chính trị thuộc về giai cấp công nhân, do cách mạng xã hội chủ nghĩa sản sinh ra và có sứ mệnh xây dựng thành công chủ nghĩa xã hội C. Không có câu trả lời đúng D. Nhà nước của thiểu số thống trị đối với đa số nhân dân lao động”).",
+    "explanation": "Đáp án tham khảo từ Studocu: phương án D (“Bản chất kinh tế 5. Phạm trù dân chủ xuất hiện khi nào? A. Ngay từ khi có xã hội loài người B. Học thuyết Mác ra đời C. Khi có nhà nước vô sản D. Khi có nhà nước 6. Nhà nước xã hội chủ nghĩa là: A. Thực hiện chức năng trấn áp đóng vai trò quyết định trong việc duy trì địa vị của giai cấp nắm quyền chiếm hữu tư liệu sản xuất chủ yếu của xã hội",
     "source": "Studocu · CNXHKH 2020–2021 (150 câu ôn tập, tr. 26)",
     "status": "ref",
     "note": "Nguồn Studocu — đáp án chỉ mang tính tham khảo.",
@@ -1444,7 +1444,7 @@ window.CNXHKH_STUDOCU = [
    },
    {
     "id": "studocu1_q9",
-    "question": "Trong Tác phẩm nào Ph.Ăngghen đã luận chứng sự phát tr iển của chủ nghĩa xã hội không tưởng đến khoa học và đánh giá công lao c ủa các nhà xã hội chủ nghĩa không tưởng Anh, Pháp?",
+    "question": "Trong Tác phẩm nào Ph.Ăngghen đã luận chứng sự phát triển của chủ nghĩa xã hội không tưởng đến khoa học và đánh giá công lao của các nhà xã hội chủ nghĩa không tưởng Anh, Pháp?",
     "options": {
      "A": "Bộ “Tư bản”",
      "B": "Tình cảnh nước Anh",
@@ -1480,11 +1480,11 @@ window.CNXHKH_STUDOCU = [
     "options": {
      "A": "Nhân dân và những phần tử chống đối để bảo vệ thành quả cách mạng, giữ vững an ninh chính trị, tạo điều kiện thuận lợi cho sự phát triển kinh tế - xã hội",
      "B": "Các giai cấp, tầng lớp để bảo vệ thành quả cách mạng, giữ vững an ninh chính trị, tạo điều kiện thuận lợi cho sự phát triển kinh tế - xã hội",
-     "C": "Giai cấp bóc lột đã bị lật đổ và những phần tử chốn g đối để bảo vệ thành quả cách mạng, giữ vững an ninh chính trị, tạo điều kiện thuận lợi cho sự phát triển kinh tế - xã hội",
+     "C": "Giai cấp bóc lột đã bị lật đổ và những phần tử chống đối để bảo vệ thành quả cách mạng, giữ vững an ninh chính trị, tạo điều kiện thuận lợi cho sự phát triển kinh tế - xã hội",
      "D": "Những phần tử chống đối để bảo vệ thành quả cách mạng, giữ vững an ninh chính trị, tạo điều kiện thuận lợi cho sự phát triển kinh tế - xã hội"
     },
     "answer": "C",
-    "explanation": "Đáp án tham khảo từ Studocu: phương án C (“Giai cấp bóc lột đã bị lật đổ và những phần tử chốn g đối để bảo vệ thành quả cách mạng, giữ vững an ninh chính trị, tạo điều kiện thuận lợi cho sự phát triển kinh tế - xã hội”).",
+    "explanation": "Đáp án tham khảo từ Studocu: phương án C (“Giai cấp bóc lột đã bị lật đổ và những phần tử chống đối để bảo vệ thành quả cách mạng, giữ vững an ninh chính trị, tạo điều kiện thuận lợi cho sự phát triển kinh tế - xã hội”).",
     "source": "Studocu · CNXHKH 2020–2021 (150 câu ôn tập, tr. 24)",
     "status": "ref",
     "note": "Nguồn Studocu — đáp án chỉ mang tính tham khảo.",
@@ -1748,7 +1748,7 @@ window.CNXHKH_STUDOCU = [
    },
    {
     "id": "studocu1_q60",
-    "question": "Dưới góc độ nào dân chủ được xem là một thành t ựu văn hoá, một quá trình sáng tạo văn hoá, thể hiện khát vọng tự do được sáng tạo và phát triển của con người?",
+    "question": "Dưới góc độ nào dân chủ được xem là một thành tựu văn hoá, một quá trình sáng tạo văn hoá, thể hiện khát vọng tự do được sáng tạo và phát triển của con người?",
     "options": {
      "A": "Bản chất tư tưởng - văn hóa - xã hội",
      "B": "Bản chất kinh tế",
@@ -1780,7 +1780,7 @@ window.CNXHKH_STUDOCU = [
    },
    {
     "id": "studocu1_q102",
-    "question": "Hiểu theo nghĩa Dân tộc (nation) là cộng đồng chính trị - xã hội thì đặc trưng cơ bản nào thể hiện vận mệnh dân tộc một phần rất qu an trọng gắn với việc xác lập và bảo vệ lãnh thổ quốc gia dân tộc?",
+    "question": "Hiểu theo nghĩa Dân tộc (nation) là cộng đồng chính trị - xã hội thì đặc trưng cơ bản nào thể hiện vận mệnh dân tộc một phần rất quan trọng gắn với việc xác lập và bảo vệ lãnh thổ quốc gia dân tộc?",
     "options": {
      "A": "Có chung phương thức sinh hoạt kinh tế",
      "B": "Có lãnh thổ chung ổn định không bị chia cắt 24",
@@ -1988,7 +1988,7 @@ window.CNXHKH_STUDOCU = [
    },
    {
     "id": "studocu1_q73",
-    "question": "Thêm cụm từ thích hợp vào chỗ trống của câu sau để được luận điểm đúng: “Xét về…, dân chủ xã hội chủ nghĩa vừa có bản chất giai cấp công nh ân, vừa có tính nhân dân rộng rãi, tính dân tộc sâu sắc”",
+    "question": "Thêm cụm từ thích hợp vào chỗ trống của câu sau để được luận điểm đúng: “Xét về…, dân chủ xã hội chủ nghĩa vừa có bản chất giai cấp công nhân, vừa có tính nhân dân rộng rãi, tính dân tộc sâu sắc”",
     "options": {
      "A": "Bản chất kinh tế",
      "B": "Không có câu trả lời đúng",
@@ -2040,7 +2040,7 @@ window.CNXHKH_STUDOCU = [
     "options": {
      "A": "Là những cộng đồng người cùng toàn bộ những mối quan hệ xã hội do sự tác động lẫn nhau của các cộng đồng ấy tạo nên.",
      "B": "Là hệ thống các giai cấp, tầng lớp xã hội có những mối quan hệ xã hội do sự tác động lẫn nhau của giai cấp, tầng lớp ấy tạo nên.",
-     "C": "Là hệ thống các giai cấp, tầng lớp xã hội tồn tại khách quan trong m ột chế độ xã hội nhất định, thông qua những mối quan hệ về sở hữu tư liệu sản xuất, về tổ chức quản lý quá trình sản xuất, về địa vị chính trị - x ã hội…giữa các giai cấp và tầng lớp đó.",
+     "C": "Là hệ thống các giai cấp, tầng lớp xã hội tồn tại khách quan trong một chế độ xã hội nhất định, thông qua những mối quan hệ về sở hữu tư liệu sản xuất, về tổ chức quản lý quá trình sản xuất, về địa vị chính trị - x ã hội…giữa các giai cấp và tầng lớp đó.",
      "D": "Là những cộng đồng người tồn tại khách quan trong một xã hội nhất định có liên hệ với nhau về kinh tế, chính trị, văn hóa và xã hội"
     },
     "answer": "A",
@@ -3393,7 +3393,7 @@ window.CNXHKH_STUDOCU = [
      "A": "Triết học cổ điển Đức; Văn hóa phục hưng Pháp và Kinh tế chính trị cổ điển Anh.",
      "B": "Triết học cổ đại; Kinh tế chính trị Anh và Chủ nghĩa xã hội không tưởng",
      "C": "Triết học cổ điển Đức, Kinh tế chính trị cổ điển Anh và Chủ nghĩa xã hội không tưởng (Pháp và Anh).",
-     "D": "Tư tưởng nhân loại, Triết học cổ điển Đức và Kinh tế chính trị cổ điển Anh, Chủ nghĩa xã hội khoa hoc."
+     "D": "Tư tưởng nhân loại, Triết học cổ điển Đức và Kinh tế chính trị cổ điển Anh, Chủ nghĩa xã hội khoa học."
     },
     "answer": "C",
     "explanation": "Đáp án tham khảo từ Studocu: phương án C (“Triết học cổ điển Đức, Kinh tế chính trị cổ điển Anh và Chủ nghĩa xã hội không tưởng (Pháp và Anh).”).",
