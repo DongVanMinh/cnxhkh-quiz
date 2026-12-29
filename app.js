@@ -321,6 +321,37 @@
     return null;
   };
 
+  // Re-sync a saved question snapshot with the latest verified text/answer/explanation in BY_ID while keeping its shuffled option order
+  function syncSnapshotQuestion(sq) {
+    const latest = BY_ID.get(sq.id);
+    if (!latest) return sq;
+    // If snapshot options were shuffled, map the latest correct option text to whichever letter holds it (best effort by option order)
+    if (sq.options && latest.options) {
+      const sameOrder = LETTERS.every((ltr) => (sq.options[ltr] || '') === (latest.options[ltr] || ''));
+      if (sameOrder) {
+        return {
+          ...latest,
+          num: sq.num,
+          origNum: sq.origNum ?? latest.num,
+          examTitle: sq.examTitle ?? latest.examTitle,
+        };
+      }
+      // Shuffled order: remap latest answer letter by matching normalized text against snapshot option index
+      const origCorrectNorm = normText(latest.options[latest.answer]);
+      const matched = LETTERS.find((ltr) => normText(sq.options[ltr]) === origCorrectNorm);
+      return {
+        ...sq,
+        question: latest.question,
+        answer: matched || latest.answer,
+        explanation: latest.explanation,
+        source: latest.source,
+        status: latest.status,
+        note: latest.note,
+      };
+    }
+    return { ...latest, num: sq.num, origNum: sq.origNum ?? latest.num };
+  }
+
   const startSession = (title, questions, options = {}) => {
     const key = options.key || null;
     const saved = !options.reset && !options.isWrongMode ? getSessionProgress(key) : null;
@@ -332,7 +363,7 @@
     let isShuffled = false;
 
     if (saved && Array.isArray(saved.questionsSnapshot) && saved.questionsSnapshot.length > 0) {
-      finalQuestions = saved.questionsSnapshot;
+      finalQuestions = saved.questionsSnapshot.map(syncSnapshotQuestion);
       isShuffled = true;
     } else if (!saved && !options.isWrongMode && options.shuffle) {
       finalQuestions = shuffleArray(questions).map((q, idx) => ({
