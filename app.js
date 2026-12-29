@@ -6,6 +6,7 @@
   const ACTIVE_KEY = 'cnxhkh_quiz_active_v1';
   const LETTERS = ['A', 'B', 'C', 'D'];
   const EXAMS = Array.isArray(window.CNXHKH_EXAMS) ? window.CNXHKH_EXAMS : [];
+  const STUDOCU_SETS = Array.isArray(window.CNXHKH_STUDOCU) ? window.CNXHKH_STUDOCU : [];
 
   const normText = (s) =>
     (s || '')
@@ -38,6 +39,11 @@
   for (const ex of EXAMS) {
     for (const q of ex.questions) {
       BY_ID.set(q.id, { ...q, examTitle: ex.shortName });
+    }
+  }
+  for (const sx of STUDOCU_SETS) {
+    for (const q of sx.questions) {
+      BY_ID.set(q.id, { ...q, examTitle: sx.shortName });
     }
   }
 
@@ -303,6 +309,15 @@
         isWrongMode: false,
       };
     }
+    const sx = STUDOCU_SETS.find((x) => x.id === key);
+    if (sx) {
+      return {
+        key: sx.id,
+        title: sx.title,
+        questions: sx.questions.map((q) => ({ ...q })),
+        isWrongMode: false,
+      };
+    }
     return null;
   };
 
@@ -523,6 +538,9 @@
       if (ex.kind === 'exam' && reviewCount > 0) {
         extraBadges.push(`<span class="pill warn">${reviewCount} câu cần rà soát</span>`);
       }
+      if (ex.kind === 'studocu') {
+        extraBadges.push(`<span class="pill warn">Nguồn: Studocu · Đáp án tham khảo</span>`);
+      }
 
       const btnLabel = inProgress ? 'Tiếp tục' : 'Bắt đầu';
       const shuffleControl = !inProgress
@@ -560,6 +578,7 @@
 
     const oldHtml = EXAMS.map((ex) => renderCard(ex, 'data-start-exam')).join('');
     const randHtml = RANDOM_EXAMS.map((ex) => renderCard(ex, 'data-start-random')).join('');
+    const studocuHtml = STUDOCU_SETS.map((ex) => renderCard(ex, 'data-start-studocu')).join('');
 
     app.innerHTML = `
       <header class="topbar">
@@ -576,6 +595,7 @@
         <div class="exam-list">${oldHtml}</div>
         <h2 class="section-label spaced">5 đề ngẫu nhiên</h2>
         <div class="exam-list">${randHtml}</div>
+        ${studocuHtml ? `<h2 class="section-label spaced">Đề tham khảo Studocu (Đáp án tham khảo)</h2><div class="exam-list">${studocuHtml}</div>` : ''}
       </div>
     `;
   };
@@ -942,6 +962,18 @@
     }
     if (btn.dataset.startRandom) {
       const ex = RANDOM_EXAMS.find((x) => x.id === btn.dataset.startRandom);
+      if (ex) {
+        startSession(ex.title, ex.questions.map((q) => ({ ...q })), {
+          key: ex.id,
+          mode: 'practice',
+          shuffle: !!state.shufflePrefs[ex.id],
+          preferQuiz: true,
+        });
+      }
+      return;
+    }
+    if (btn.dataset.startStudocu) {
+      const ex = STUDOCU_SETS.find((x) => x.id === btn.dataset.startStudocu);
       if (ex) {
         startSession(ex.title, ex.questions.map((q) => ({ ...q })), {
           key: ex.id,
