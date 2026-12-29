@@ -4,6 +4,7 @@
   const STORAGE_KEY = 'cnxhkh_quiz_wrong_v1';
   const PROGRESS_KEY = 'cnxhkh_quiz_progress_v1';
   const ACTIVE_KEY = 'cnxhkh_quiz_active_v1';
+  const LETTERS = ['A', 'B', 'C', 'D'];
   const EXAMS = Array.isArray(window.CNXHKH_EXAMS) ? window.CNXHKH_EXAMS : [];
 
   const normText = (s) =>
@@ -14,7 +15,7 @@
       .trim();
 
   const isGradable = (q) =>
-    q && (q.status === 'verified' || q.status === 'ref') && ['A', 'B', 'C', 'D'].includes(q.answer);
+    q && (q.status === 'verified' || q.status === 'ref') && LETTERS.includes(q.answer);
 
   // Deduplicated pool of eligible old-exam questions for "Làm tất cả" & "5 đề ngẫu nhiên"
   const buildUniquePool = () => {
@@ -40,7 +41,7 @@
     }
   }
 
-  // Deterministic PRNG for 5 stable random exams from verified old-exam questions
+  // Deterministic PRNG for 5 stable random exams
   function mulberry32(seed) {
     let a = seed >>> 0;
     return function () {
@@ -52,14 +53,48 @@
     };
   }
 
-  function shuffleWithSeed(arr, seed) {
+  function shuffleArray(arr, randFn = Math.random) {
     const out = arr.slice();
-    const rand = mulberry32(seed);
     for (let i = out.length - 1; i > 0; i--) {
-      const j = Math.floor(rand() * (i + 1));
+      const j = Math.floor(randFn() * (i + 1));
       [out[i], out[j]] = [out[j], out[i]];
     }
     return out;
+  }
+
+  function shuffleWithSeed(arr, seed) {
+    return shuffleArray(arr, mulberry32(seed));
+  }
+
+  // Shuffle options A/B/C/D of a question; if avoidLetter is provided, guarantee the correct answer moves elsewhere
+  function shuffleQuestionOptions(q, avoidLetter = null) {
+    if (!q || !q.options) return q;
+    const origCorrectLetter = q.answer;
+    if (!LETTERS.includes(origCorrectLetter)) return { ...q, options: { ...q.options } };
+
+    const entries = LETTERS.map((ltr) => ({
+      text: q.options[ltr] || '',
+      isCorrect: ltr === origCorrectLetter,
+    }));
+
+    let shuffled = shuffleArray(entries);
+    if (avoidLetter && LETTERS.includes(avoidLetter)) {
+      const curIdx = shuffled.findIndex((e) => e.isCorrect);
+      if (curIdx !== -1 && LETTERS[curIdx] === avoidLetter) {
+        const otherIdxs = [0, 1, 2, 3].filter((i) => i !== curIdx);
+        const swapIdx = otherIdxs[Math.floor(Math.random() * otherIdxs.length)];
+        [shuffled[curIdx], shuffled[swapIdx]] = [shuffled[swapIdx], shuffled[curIdx]];
+      }
+    }
+
+    const newOptions = {};
+    let newAnswer = origCorrectLetter;
+    LETTERS.forEach((ltr, idx) => {
+      newOptions[ltr] = shuffled[idx].text;
+      if (shuffled[idx].isCorrect) newAnswer = ltr;
+    });
+
+    return { ...q, options: newOptions, answer: newAnswer };
   }
 
   const RANDOM_EXAMS = Array.from({ length: 5 }, (_, idx) => {
@@ -75,28 +110,7 @@
     };
   });
 
-  // Wrong-answer tracker: keeps question until 3 consecutive correct answers; 1 wrong resets streak to 0
-  const loadWrongStore = () => {
-    try {
-      const raw = localStorage.getItem(STORAGE_KEY);
-      if (!raw) return {};
-      const parsed = JSON.parse(raw);
-      return parsed && typeof parsed === 'object' ? parsed : {};
-    } catch {
-      return {};
-    }
-  };
-
-  const saveWrongStore = (store) => {
-    try {
-      localStorage.setItem(STORAGE_KEY, JSON.stringify(store));
-    } catch {
-      // ignore storage quota errors
-    }
-  };
-
-  let wrongStore = loadWrongStore();
-
+  // Storage helpers
   const loadJson = (key, fallback) => {
     try {
       const raw = localStorage.getItem(key);
@@ -116,13 +130,62 @@
     }
   };
 
+  let wrongStore = loadJson(STORAGE_KEY, {});
   let progressStore = loadJson(PROGRESS_KEY, {});
+
+  // Wrong-answer tracker: keeps question until 3 consecutive correct answers; 1 wrong resets streak to 0
+  // Tracks lastAnswerPos so the next retry ALWAYS moves the correct answer to a different letter
+  const recordAttempt = (q, isCorrect) => {
+    if (!isGradable(q)) return;
+    const key = normText(q.question);
+    const displayedAns = q.answer;
+    if (!isCorrect) {
+      wrongStore[key] = {
+        id: q.id,
+        streak: 0,
+        lastAnswerPos: displayedAns,
+        updatedAt: Date.now(),
+      };
+      saveJson(STORAGE_KEY, wrongStore);
+      return;
+    }
+    if (wrongStore[key]) {
+      const next = (wrongStore[key].streak || 0) + 1;
+      if (next >= 3) {
+        delete wrongStore[key];
+      } else {
+        wrongStore[key] = {
+          id: q.id,
+          streak: next,
+          lastAnswerPos: displayedAns,
+          updatedAt: Date.now(),
+        };
+      }
+      saveJson(STORAGE_KEY, wrongStore);
+    }
+  };
+
+  const getWrongQuestionsShuffled = () => {
+    const items = [];
+    for (const [key, meta] of Object.entries(wrongStore)) {
+      if (!meta || (meta.streak || 0) >= 3) continue;
+      let q = BY_ID.get(meta.id);
+      if (!q) {
+        q = UNIQUE_POOL.find((item) => normText(item.question) === key);
+      }
+      if (q && isGradable(q)) {
+        const avoidPos = meta.lastAnswerPos || q.answer;
+        const shuffledQ = shuffleQuestionOptions(q, avoidPos);
+        items.push({ ...shuffledQ, streak: meta.streak || 0 });
+      }
+    }
+    return shuffleArray(items);
+  };
 
   const getSessionProgress = (sessionKey) => {
     if (!sessionKey) return null;
     const p = progressStore[sessionKey];
-    if (!p || typeof p !== 'object') return null;
-    return p;
+    return p && typeof p === 'object' ? p : null;
   };
 
   const countDone = (p) => {
@@ -135,13 +198,16 @@
 
   const persistCurrentProgress = () => {
     if (!state.session || !state.session.key) return;
-    if (state.session.isWrongMode) return; // wrong pool is tracked via wrongStore
+    if (state.session.isWrongMode) return;
     progressStore[state.session.key] = {
       mode: state.mode,
       index: state.index,
       selected: state.selected,
       confirmed: state.confirmed,
       graded: state.graded,
+      shuffled: !!state.session.shuffled,
+      // Save exact displayed question/option order so refresh keeps shuffled state intact
+      questionsSnapshot: state.session.shuffled ? state.session.questions : null,
       view: state.view === 'result' ? 'result' : 'quiz',
       updatedAt: Date.now(),
     };
@@ -163,8 +229,6 @@
           mode: state.mode,
         });
       }
-    } else if (state.view === 'select') {
-      saveJson(ACTIVE_KEY, { view: 'select' });
     } else {
       try {
         localStorage.removeItem(ACTIVE_KEY);
@@ -174,50 +238,17 @@
     }
   };
 
-  const recordAttempt = (q, isCorrect) => {
-    if (!isGradable(q)) return;
-    const key = normText(q.question);
-    if (!isCorrect) {
-      wrongStore[key] = { id: q.id, streak: 0, updatedAt: Date.now() };
-      saveWrongStore(wrongStore);
-      return;
-    }
-    if (wrongStore[key]) {
-      const next = (wrongStore[key].streak || 0) + 1;
-      if (next >= 3) {
-        delete wrongStore[key];
-      } else {
-        wrongStore[key] = { id: q.id, streak: next, updatedAt: Date.now() };
-      }
-      saveWrongStore(wrongStore);
-    }
-  };
-
-  const getWrongQuestions = () => {
-    const items = [];
-    for (const [key, meta] of Object.entries(wrongStore)) {
-      if (!meta || (meta.streak || 0) >= 3) continue;
-      let q = BY_ID.get(meta.id);
-      if (!q) {
-        q = UNIQUE_POOL.find((item) => normText(item.question) === key);
-      }
-      if (q && isGradable(q)) {
-        items.push({ ...q, streak: meta.streak || 0 });
-      }
-    }
-    return items;
-  };
-
-  // App state
+  // App state — starts directly on 'select' (no home page)
   const state = {
-    view: 'home', // home | select | quiz | result
+    view: 'select', // select | quiz | result
     session: null,
     mode: 'practice', // practice | exam
     index: 0,
-    selected: {},   // qIndex -> 'A'|'B'|'C'|'D' (clicking only selects/changes)
-    confirmed: {},  // qIndex -> 'A'|'B'|'C'|'D' (Enter in exam mode)
-    graded: {},     // qIndex -> { picked, correct } (Enter in practice mode)
+    selected: {},
+    confirmed: {},
+    graded: {},
     wrongDone: false,
+    shufflePrefs: {}, // examId -> boolean
   };
 
   const app = document.getElementById('app');
@@ -250,7 +281,7 @@
       return {
         key: 'wrong',
         title: 'Làm câu sai',
-        questions: getWrongQuestions().map((q, idx) => ({ ...q, num: idx + 1 })),
+        questions: getWrongQuestionsShuffled().map((q, idx) => ({ ...q, num: idx + 1 })),
         isWrongMode: true,
       };
     }
@@ -282,17 +313,33 @@
       clearSessionProgress(key);
     }
 
+    let finalQuestions = questions;
+    let isShuffled = false;
+
+    if (saved && Array.isArray(saved.questionsSnapshot) && saved.questionsSnapshot.length > 0) {
+      finalQuestions = saved.questionsSnapshot;
+      isShuffled = true;
+    } else if (!saved && !options.isWrongMode && options.shuffle) {
+      finalQuestions = shuffleArray(questions).map((q, idx) => ({
+        ...shuffleQuestionOptions(q),
+        num: idx + 1,
+        origNum: q.num,
+      }));
+      isShuffled = true;
+    }
+
     state.session = {
       key,
       title,
-      questions,
+      questions: finalQuestions,
       isWrongMode: !!options.isWrongMode,
       allowModeSwitch: !options.isWrongMode,
+      shuffled: isShuffled || !!options.isWrongMode,
     };
 
-    if (saved && Array.isArray(questions) && questions.length > 0) {
+    if (saved && Array.isArray(finalQuestions) && finalQuestions.length > 0) {
       state.mode = saved.mode === 'exam' ? 'exam' : 'practice';
-      const maxIdx = Math.max(0, questions.length - 1);
+      const maxIdx = Math.max(0, finalQuestions.length - 1);
       state.index = Math.min(Math.max(0, Number(saved.index) || 0), maxIdx);
       state.selected = saved.selected && typeof saved.selected === 'object' ? { ...saved.selected } : {};
       state.confirmed = saved.confirmed && typeof saved.confirmed === 'object' ? { ...saved.confirmed } : {};
@@ -321,7 +368,6 @@
     if (!q) return;
     if (state.mode === 'practice' && state.graded[i]) return;
     if (state.mode === 'exam' && state.confirmed[i]) return;
-    // Clicking ONLY selects or changes selection
     state.selected[i] = letter;
     render();
   };
@@ -332,7 +378,6 @@
     if (!q) return;
 
     if (!isGradable(q)) {
-      // Advance past non-gradable question
       if (i < state.session.questions.length - 1) {
         state.index = i + 1;
         render();
@@ -341,14 +386,12 @@
     }
 
     if (state.graded[i]) {
-      // Already graded: Enter advances
       if (state.session.isWrongMode) {
-        // Check if current question is mastered (streak >= 3) or move to next
         if (i < state.session.questions.length - 1) {
           state.index = i + 1;
         } else {
-          // Reload remaining wrong items
-          const remaining = getWrongQuestions();
+          // Reload remaining wrong items with freshly shuffled options moving correct answer away from lastAnswerPos
+          const remaining = getWrongQuestionsShuffled();
           if (remaining.length === 0) {
             state.wrongDone = true;
           } else {
@@ -409,7 +452,6 @@
 
   const submitExam = () => {
     if (!state.session) return;
-    // Grade every gradable question using confirmed or selected choice
     state.session.questions.forEach((q, idx) => {
       if (!isGradable(q)) return;
       const picked = state.confirmed[idx] || state.selected[idx] || null;
@@ -426,14 +468,10 @@
 
   const handlePrimaryEnter = () => {
     if (state.view !== 'quiz' || !state.session || state.wrongDone) return;
-    if (state.mode === 'practice') {
-      gradeCurrentPractice();
-    } else {
-      confirmCurrentExam();
-    }
+    if (state.mode === 'practice') gradeCurrentPractice();
+    else confirmCurrentExam();
   };
 
-  // Global keyboard shortcuts
   window.addEventListener('keydown', (e) => {
     if (state.view !== 'quiz' || !state.session || state.wrongDone) return;
     if (e.target && ['INPUT', 'TEXTAREA'].includes(e.target.tagName)) return;
@@ -462,28 +500,21 @@
   });
 
   // Renderers
-  const renderHome = () => {
-    app.innerHTML = `
-      <section class="home">
-        <div class="home-actions">
-          <button class="home-btn" data-action="go-select">Chọn đề</button>
-          <button class="home-btn" data-action="go-all">Làm tất cả</button>
-          <button class="home-btn" data-action="go-wrong">Làm câu sai</button>
-        </div>
-      </section>
-    `;
-  };
-
   const renderSelect = () => {
+    const wrongCount = Object.values(wrongStore).filter((m) => m && (m.streak || 0) < 3).length;
+
     const renderCard = (ex, attrName) => {
       const gradable = ex.questions.filter(isGradable).length;
       const reviewCount = ex.questions.length - gradable;
       const saved = getSessionProgress(ex.id);
       const done = countDone(saved);
+      const inProgress = done > 0 && saved.view !== 'result';
+      const isChecked = !!state.shufflePrefs[ex.id];
       const extraBadges = [];
+
       if (done > 0) {
         extraBadges.push(
-          `<span class="pill ok">${saved.view === 'result' ? 'Đã nộp' : `Đang làm: ${done}/${ex.questions.length}`}</span>`
+          `<span class="pill ok">${saved.view === 'result' ? 'Đã nộp' : `Đang làm: ${done}/${ex.questions.length}${saved.shuffled ? ' · đã xáo' : ''}`}</span>`
         );
       }
       if (ex.kind === 'exam' && ex.questions.length < ex.totalOriginal) {
@@ -492,11 +523,21 @@
       if (ex.kind === 'exam' && reviewCount > 0) {
         extraBadges.push(`<span class="pill warn">${reviewCount} câu cần rà soát</span>`);
       }
-      const btnLabel = done > 0 && saved.view !== 'result' ? 'Tiếp tục' : 'Bắt đầu';
+
+      const btnLabel = inProgress ? 'Tiếp tục' : 'Bắt đầu';
+      const shuffleControl = !inProgress
+        ? `
+          <label class="shuffle-toggle ${isChecked ? 'checked' : ''}" title="Xáo thứ tự câu hỏi và đáp án A/B/C/D">
+            <input type="checkbox" data-shuffle-pref="${escapeHtml(ex.id)}" ${isChecked ? 'checked' : ''} />
+            <span>Xáo đề</span>
+          </label>
+        `
+        : '';
       const resetBtn =
         done > 0
           ? `<button class="reset-mini-btn" data-reset-exam="${escapeHtml(ex.id)}">Làm lại</button>`
           : '';
+
       return `
         <article class="exam-card">
           <div class="exam-info">
@@ -509,6 +550,7 @@
             </div>
           </div>
           <div class="exam-actions">
+            ${shuffleControl}
             ${resetBtn}
             <button class="start-btn" ${attrName}="${escapeHtml(ex.id)}">${btnLabel}</button>
           </div>
@@ -522,8 +564,11 @@
     app.innerHTML = `
       <header class="topbar">
         <div class="topbar-inner">
-          <button class="back-btn" data-action="go-home">← Trang chủ</button>
           <div class="topbar-title">Chọn đề</div>
+          <div class="topbar-actions">
+            <button class="topbar-btn" data-action="go-all">Làm tất cả</button>
+            <button class="topbar-btn ${wrongCount > 0 ? 'wrong' : ''}" data-action="go-wrong">Làm câu sai${wrongCount > 0 ? ` (${wrongCount})` : ''}</button>
+          </div>
         </div>
       </header>
       <div class="container">
@@ -537,21 +582,21 @@
 
   const renderQuiz = () => {
     const s = state.session;
-    if (!s) return renderHome();
+    if (!s) return renderSelect();
 
     if (s.isWrongMode && (s.questions.length === 0 || state.wrongDone)) {
       app.innerHTML = `
         <header class="topbar">
           <div class="topbar-inner">
-            <button class="back-btn" data-action="go-home">← Trang chủ</button>
+            <button class="back-btn" data-action="go-select">← Chọn đề</button>
             <div class="topbar-title">Làm câu sai</div>
           </div>
         </header>
         <div class="container">
           <div class="empty-state">
             <p style="font-size:17px;font-weight:600;color:var(--text);margin:0 0 8px;">Không còn câu sai cần ôn.</p>
-            <p style="margin:0 0 20px;">Khi bạn trả lời sai một câu ở bất kỳ chế độ nào, câu đó sẽ được lưu ở đây cho tới khi bạn trả lời đúng 3 lần liên tiếp.</p>
-            <button class="btn btn-primary" data-action="go-select">Chọn đề</button>
+            <p style="margin:0 0 20px;">Khi bạn trả lời sai một câu ở bất kỳ đề nào, câu đó sẽ được lưu ở đây và tự đảo vị trí đáp án cho tới khi đúng 3 lần liên tiếp.</p>
+            <button class="btn btn-primary" data-action="go-select">Quay lại Chọn đề</button>
           </div>
         </div>
       `;
@@ -579,7 +624,7 @@
           <button class="${state.mode === 'exam' ? 'active' : ''}" data-set-mode="exam">Thi thử</button>
         </div>
       `
-      : `<span class="pill accent">Luyện câu sai (đúng 3 lần liên tiếp)</span>`;
+      : `<span class="pill accent">Câu sai · tự xáo đáp án</span>`;
 
     const streakBadge = s.isWrongMode
       ? `<span class="pill ${q.streak >= 3 ? 'ok' : 'warn'}">Chuỗi đúng: ${Math.min(q.streak || 0, 3)}/3</span>`
@@ -591,28 +636,28 @@
       ? `<span class="pill ok">Đã kiểm chứng</span>`
       : `<span class="pill">Đáp án tham khảo</span>`;
 
-    const optionsHtml = ['A', 'B', 'C', 'D']
-      .map((ltr) => {
-        const cls = ['opt-btn'];
-        let disabled = false;
-        if (state.mode === 'practice' && graded) {
-          disabled = true;
-          if (ltr === q.answer) cls.push('correct');
-          else if (ltr === graded.picked && !graded.correct) cls.push('wrong');
-        } else if (state.mode === 'exam' && confirmed) {
-          disabled = true;
-          if (ltr === confirmed) cls.push('confirmed');
-        } else if (ltr === picked) {
-          cls.push('selected');
-        }
-        return `
-          <button class="${cls.join(' ')}" data-opt="${ltr}" ${disabled ? 'disabled' : ''}>
-            <span class="opt-key">${ltr}</span>
-            <span>${escapeHtml(q.options[ltr] || '')}</span>
-          </button>
-        `;
-      })
-      .join('');
+    const shuffledBadge = !s.isWrongMode && s.shuffled ? `<span class="pill accent">Đã xáo đề</span>` : '';
+
+    const optionsHtml = LETTERS.map((ltr) => {
+      const cls = ['opt-btn'];
+      let disabled = false;
+      if (state.mode === 'practice' && graded) {
+        disabled = true;
+        if (ltr === q.answer) cls.push('correct');
+        else if (ltr === graded.picked && !graded.correct) cls.push('wrong');
+      } else if (state.mode === 'exam' && confirmed) {
+        disabled = true;
+        if (ltr === confirmed) cls.push('confirmed');
+      } else if (ltr === picked) {
+        cls.push('selected');
+      }
+      return `
+        <button class="${cls.join(' ')}" data-opt="${ltr}" ${disabled ? 'disabled' : ''}>
+          <span class="opt-key">${ltr}</span>
+          <span>${escapeHtml(q.options[ltr] || '')}</span>
+        </button>
+      `;
+    }).join('');
 
     let feedbackHtml = '';
     if (!gradable) {
@@ -648,7 +693,7 @@
       primaryDisabled = i >= total - 1;
     } else if (state.mode === 'practice') {
       if (graded) {
-        primaryLabel = i < total - 1 ? 'Câu tiếp (Enter)' : s.isWrongMode ? 'Kiểm tra lại câu còn lại (Enter)' : 'Xem kết quả (Enter)';
+        primaryLabel = i < total - 1 ? 'Câu tiếp (Enter)' : s.isWrongMode ? 'Vòng tiếp theo (Enter)' : 'Xem kết quả (Enter)';
       } else {
         primaryLabel = 'Chấm (Enter)';
         primaryDisabled = !picked;
@@ -694,7 +739,7 @@
     app.innerHTML = `
       <header class="topbar">
         <div class="topbar-inner">
-          <button class="back-btn" data-action="${s.isWrongMode ? 'go-home' : 'go-select'}">← Quay lại</button>
+          <button class="back-btn" data-action="go-select">← Chọn đề</button>
           <div class="topbar-title" title="${escapeHtml(s.title)}">${escapeHtml(s.title)}</div>
           ${modeSwitchHtml}
         </div>
@@ -710,6 +755,7 @@
           <div class="q-head">
             <span class="q-num">Câu ${q.num}${q.examTitle && s.title !== q.examTitle ? ` · ${escapeHtml(q.examTitle)}` : ''}</span>
             <div class="q-badges">
+              ${shuffledBadge}
               ${streakBadge}
               ${reviewBadge}
             </div>
@@ -743,7 +789,7 @@
 
   const renderResult = () => {
     const s = state.session;
-    if (!s) return renderHome();
+    if (!s) return renderSelect();
     const gradableQs = s.questions
       .map((q, idx) => ({ q, idx, res: state.graded[idx] }))
       .filter((x) => isGradable(x.q));
@@ -772,7 +818,7 @@
     app.innerHTML = `
       <header class="topbar">
         <div class="topbar-inner">
-          <button class="back-btn" data-action="go-home">← Trang chủ</button>
+          <button class="back-btn" data-action="go-select">← Chọn đề</button>
           <div class="topbar-title">Kết quả · ${escapeHtml(s.title)}</div>
         </div>
       </header>
@@ -794,23 +840,27 @@
   const render = () => {
     persistCurrentProgress();
     persistActiveState();
-    if (state.view === 'home') renderHome();
-    else if (state.view === 'select') renderSelect();
+    if (state.view === 'select') renderSelect();
     else if (state.view === 'quiz') renderQuiz();
     else if (state.view === 'result') renderResult();
   };
 
-  // Event delegation
+  // Checkbox change handler for per-exam "Xáo đề" toggle
+  app.addEventListener('change', (e) => {
+    const input = e.target.closest('input[data-shuffle-pref]');
+    if (!input) return;
+    const examId = input.dataset.shufflePref;
+    state.shufflePrefs[examId] = input.checked;
+    const label = input.closest('.shuffle-toggle');
+    if (label) label.classList.toggle('checked', input.checked);
+  });
+
+  // Button click delegation
   app.addEventListener('click', (e) => {
     const btn = e.target.closest('button');
     if (!btn) return;
 
     const action = btn.dataset.action;
-    if (action === 'go-home') {
-      state.view = 'home';
-      render();
-      return;
-    }
     if (action === 'go-select') {
       state.view = 'select';
       render();
@@ -825,7 +875,7 @@
       return;
     }
     if (action === 'go-wrong') {
-      const wrongs = getWrongQuestions();
+      const wrongs = getWrongQuestionsShuffled();
       startSession(
         'Làm câu sai',
         wrongs.map((q, idx) => ({ ...q, num: idx + 1 })),
@@ -852,31 +902,54 @@
       return;
     }
     if (action === 'retry' && state.session) {
-      startSession(state.session.title, state.session.questions, {
-        key: state.session.key,
-        mode: state.mode,
-        isWrongMode: state.session.isWrongMode,
-        reset: true,
-      });
+      const baseDef = getSessionDefByKey(state.session.key);
+      if (baseDef) {
+        startSession(baseDef.title, baseDef.questions, {
+          key: baseDef.key,
+          mode: state.mode,
+          isWrongMode: baseDef.isWrongMode,
+          shuffle: state.session.shuffled,
+          reset: true,
+        });
+      }
       return;
     }
 
     if (btn.dataset.resetExam) {
       const def = getSessionDefByKey(btn.dataset.resetExam);
       if (def) {
-        startSession(def.title, def.questions, { key: def.key, mode: 'practice', reset: true });
+        startSession(def.title, def.questions, {
+          key: def.key,
+          mode: 'practice',
+          shuffle: !!state.shufflePrefs[def.key],
+          reset: true,
+        });
       }
       return;
     }
 
     if (btn.dataset.startExam) {
       const ex = EXAMS.find((x) => x.id === btn.dataset.startExam);
-      if (ex) startSession(ex.title, ex.questions.map((q) => ({ ...q })), { key: ex.id, mode: 'practice', preferQuiz: true });
+      if (ex) {
+        startSession(ex.title, ex.questions.map((q) => ({ ...q })), {
+          key: ex.id,
+          mode: 'practice',
+          shuffle: !!state.shufflePrefs[ex.id],
+          preferQuiz: true,
+        });
+      }
       return;
     }
     if (btn.dataset.startRandom) {
       const ex = RANDOM_EXAMS.find((x) => x.id === btn.dataset.startRandom);
-      if (ex) startSession(ex.title, ex.questions.map((q) => ({ ...q })), { key: ex.id, mode: 'practice', preferQuiz: true });
+      if (ex) {
+        startSession(ex.title, ex.questions.map((q) => ({ ...q })), {
+          key: ex.id,
+          mode: 'practice',
+          shuffle: !!state.shufflePrefs[ex.id],
+          preferQuiz: true,
+        });
+      }
       return;
     }
     if (btn.dataset.opt) {
@@ -899,12 +972,9 @@
     }
   });
 
-  // Restore exact active view/session on page refresh
+  // Restore active session on refresh, otherwise open directly to "Chọn đề"
   const active = loadJson(ACTIVE_KEY, null);
-  if (active && active.view === 'select') {
-    state.view = 'select';
-    render();
-  } else if (active && (active.view === 'quiz' || active.view === 'result') && active.sessionKey) {
+  if (active && (active.view === 'quiz' || active.view === 'result') && active.sessionKey) {
     const def = getSessionDefByKey(active.sessionKey);
     if (def) {
       startSession(def.title, def.questions, {
@@ -913,9 +983,11 @@
         isWrongMode: def.isWrongMode,
       });
     } else {
+      state.view = 'select';
       render();
     }
   } else {
+    state.view = 'select';
     render();
   }
 })();
