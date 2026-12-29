@@ -13,7 +13,7 @@ window.CNXHKH_EXAMS = [
    {
     "id": "hk211_7h_q1",
     "num": 1,
-    "question": "“Về lý luận, không thể nghi ngờ gì được rằng giữa chủ nghĩa tư bản và chủ nghĩa cộng sản, có một thời kỳ quá độ nhất định”. Quan nhận định trên, Lênin muốn đề cập đến:",
+    "question": "“Về lý luận, không thể nghi ngờ gì được rằng giữa chủ nghĩa tư bản và chủ nghĩa cộng sản, có một thời kỳ quá độ nhất định”. Qua nhận định trên, Lênin muốn đề cập đến:",
     "options": {
      "A": "Lịch sử phát triển của xã hội loài người",
      "B": "Tính tất yếu thời kỳ quá độ",
@@ -21,7 +21,7 @@ window.CNXHKH_EXAMS = [
      "D": "Xã hội luôn vận động, biến đổi và phát triển"
     },
     "answer": "B",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án B (“Tính tất yếu thời kỳ quá độ”) là đáp án phù hợp nhất.",
+    "explanation": "Luận điểm của Lênin nhấn mạnh giữa CNTB và CNCS tất yếu tồn tại một thời kỳ quá độ lịch sử để cải biến xã hội cũ sang xã hội mới.",
     "source": "CNXHKH_CuoiKi_HK211_7h.pdf; Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 1, tr. 22)",
     "status": "ref",
     "note": ""
@@ -33,11 +33,11 @@ window.CNXHKH_EXAMS = [
     "options": {
      "A": "Mục tiêu tổng quát",
      "B": "Lý luận soi đường",
-     "C": "Lực lượng liên mình",
+     "C": "Lực lượng liên minh",
      "D": "Thời cơ cách mạng"
     },
     "answer": "A",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án A (“Mục tiêu tổng quát”) là đáp án phù hợp nhất.",
+    "explanation": "Hình thái KT–XH cộng sản chủ nghĩa khác về chất ở mục tiêu tổng quát là giải phóng giai cấp, giải phóng xã hội và giải phóng con người toàn diện.",
     "source": "CNXHKH_CuoiKi_HK211_7h.pdf; Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 2, tr. 22)",
     "status": "ref",
     "note": ""
@@ -53,7 +53,7 @@ window.CNXHKH_EXAMS = [
      "D": "Xảy ra tùy vào giai cấp trung tâm"
     },
     "answer": "A",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án A (“Thông qua cuộc cách mạng xã hội”) là đáp án phù hợp nhất.",
+    "explanation": "Theo chủ nghĩa Mác – Lênin, sự thay thế hình thái KT–XH cũ bằng hình thái cao hơn diễn ra thông qua cách mạng xã hội khi mâu thuẫn LLSX–QHSX đạt đỉnh điểm.",
     "source": "CNXHKH_CuoiKi_HK211_7h.pdf; Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 3, tr. 22)",
     "status": "ref",
     "note": ""
@@ -69,7 +69,7 @@ window.CNXHKH_EXAMS = [
      "D": "Cách mạng Tháng 10 Nga"
     },
     "answer": "D",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án D (“Cách mạng Tháng 10 Nga”) là đáp án phù hợp nhất.",
+    "explanation": "Thắng lợi của Cách mạng Tháng Mười Nga năm 1917 lần đầu tiên thiết lập nhà nước và nền dân chủ vô sản (xã hội chủ nghĩa) trên thế giới.",
     "source": "CNXHKH_CuoiKi_HK211_7h.pdf; Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 4, tr. 22)",
     "status": "ref",
     "note": ""
@@ -85,7 +85,7 @@ window.CNXHKH_EXAMS = [
      "D": "Quan hệ giữa cha mẹ và con cái."
     },
     "answer": "C",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án C (“Quan hệ hôn nhân”) là đáp án phù hợp nhất.",
+    "explanation": "Quan hệ hôn nhân (vợ – chồng) là cơ sở pháp lý – tình cảm khởi đầu làm nảy sinh các mối quan hệ khác trong gia đình (cha mẹ – con cái, nuôi dưỡng).",
     "source": "CNXHKH_CuoiKi_HK211_7h.pdf; Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 5, tr. 22)",
     "status": "ref",
     "note": ""
@@ -101,7 +101,7 @@ window.CNXHKH_EXAMS = [
      "D": "trình độ chuyên môn"
     },
     "answer": "B",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án B (“ý thức giai cấp”) là đáp án phù hợp nhất.",
+    "explanation": "Để thực hiện sứ mệnh lịch sử, giai cấp công nhân Việt Nam cần thường xuyên giáo dục, nâng cao ý thức giai cấp cho thế hệ công nhân và lao động trẻ.",
     "source": "CNXHKH_CuoiKi_HK211_7h.pdf; Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 6, tr. 22)",
     "status": "ref",
     "note": ""
@@ -117,7 +117,7 @@ window.CNXHKH_EXAMS = [
      "D": "Trình độ phát triển kinh tế và thể chế chính trị - xã hội"
     },
     "answer": "A",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án A (“Trình độ phát triển kinh tế, thể chế chính trị - xã hội, văn hóa”) là đáp án phù hợp nhất.",
+    "explanation": "Sự biến đổi của quan hệ gia đình chịu tác động tổng hợp và mạnh mẽ nhất từ trình độ phát triển kinh tế, thể chế chính trị – xã hội và văn hóa.",
     "source": "CNXHKH_CuoiKi_HK211_7h.pdf; Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 7, tr. 22)",
     "status": "ref",
     "note": ""
@@ -125,7 +125,7 @@ window.CNXHKH_EXAMS = [
    {
     "id": "hk211_7h_q8",
     "num": 8,
-    "question": "Theo Lenin, đối với những nước chưa trải qua chủ nghĩa tư bản đi lên chủ nghĩa xã hội thì cần phải thực hiện điều gì để phát triển đất nước?",
+    "question": "Theo Lênin, đối với những nước chưa trải qua chủ nghĩa tư bản đi lên chủ nghĩa xã hội thì cần phải thực hiện điều gì để phát triển đất nước?",
     "options": {
      "A": "Thu hút vốn đầu tư nước ngoài",
      "B": "Phát huy sức mạnh của dân tộc",
@@ -133,7 +133,7 @@ window.CNXHKH_EXAMS = [
      "D": "Chú trọng áp dụng khoa học công nghệ vào sản xuất"
     },
     "answer": "C",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án C (“Học hỏi kinh nghiệm từ các nước phát triển”) là đáp án phù hợp nhất.",
+    "explanation": "Lênin khẳng định các nước chưa qua CNTB muốn rút ngắn quá trình đi lên CNXH phải học hỏi kinh nghiệm, thành tựu khoa học – quản lý từ các nước phát triển.",
     "source": "CNXHKH_CuoiKi_HK211_7h.pdf; Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 8, tr. 23)",
     "status": "ref",
     "note": ""
@@ -149,7 +149,7 @@ window.CNXHKH_EXAMS = [
      "D": "nhu cầu của người dân chưa được giải quyết triệt để"
     },
     "answer": "B",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án B (“bản chất của chủ nghĩa tư sản”) là đáp án phù hợp nhất.",
+    "explanation": "Tuy tiến bộ hơn chế độ phong kiến, dân chủ tư sản vẫn bị giới hạn bởi bản chất của CNTB (dựa trên sở hữu tư nhân tư bản chủ nghĩa về tư liệu sản xuất).",
     "source": "CNXHKH_CuoiKi_HK211_7h.pdf; Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 9, tr. 23)",
     "status": "ref",
     "note": ""
@@ -165,7 +165,7 @@ window.CNXHKH_EXAMS = [
      "D": "Thực hiện quyền lực của nhân dân"
     },
     "answer": "D",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án D (“Thực hiện quyền lực của nhân dân”) là đáp án phù hợp nhất.",
+    "explanation": "Đặc trưng cơ bản nhất của nền dân chủ xã hội chủ nghĩa là thực hiện quyền lực của nhân dân (dân là chủ và dân làm chủ).",
     "source": "CNXHKH_CuoiKi_HK211_7h.pdf; Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 10, tr. 23)",
     "status": "ref",
     "note": ""
@@ -181,7 +181,7 @@ window.CNXHKH_EXAMS = [
      "D": "Thực hiện nền kinh tế nhiều thành phần theo định hướng xã hội chủ nghĩa"
     },
     "answer": "B",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án B (“Tăng trưởng và phát triển kinh tế nhanh, bền vững”) là đáp án phù hợp nhất.",
+    "explanation": "Tăng trưởng và phát triển kinh tế nhanh, bền vững là yếu tố nền tảng thúc đẩy cơ cấu xã hội – giai cấp biến đổi theo hướng tích cực, tiến bộ.",
     "source": "CNXHKH_CuoiKi_HK211_7h.pdf; Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 11, tr. 23)",
     "status": "ref",
     "note": ""
@@ -197,7 +197,7 @@ window.CNXHKH_EXAMS = [
      "D": "Bản chất nhà nước"
     },
     "answer": "B",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án B (“Điều kiện kinh tế - xã hội”) là đáp án phù hợp nhất.",
+    "explanation": "Dân chủ XHCN và dân chủ tư sản khác nhau về chất ở bản chất giai cấp, bản chất nhà nước và chế độ đảng; điều kiện kinh tế – xã hội không phải tiêu chí trực tiếp phân biệt về chất.",
     "source": "CNXHKH_CuoiKi_HK211_7h.pdf; Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 12, tr. 23)",
     "status": "ref",
     "note": ""
@@ -213,7 +213,7 @@ window.CNXHKH_EXAMS = [
      "D": "Ý chí, nguyện vọng của người dân"
     },
     "answer": "A",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án A (“Đặc điểm của từng quốc gia”) là đáp án phù hợp nhất.",
+    "explanation": "Độ dài của thời kỳ quá độ dài hay ngắn tùy thuộc vào đặc điểm kinh tế, xã hội, văn hóa và xuất phát điểm của từng quốc gia.",
     "source": "CNXHKH_CuoiKi_HK211_7h.pdf; Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 13, tr. 23)",
     "status": "ref",
     "note": ""
@@ -229,7 +229,7 @@ window.CNXHKH_EXAMS = [
      "D": "kinh tế"
     },
     "answer": "B",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án B (“chính trị”) là đáp án phù hợp nhất.",
+    "explanation": "Sự ra đời của Đảng Cộng sản Việt Nam (1930) đánh dấu giai cấp công nhân Việt Nam đã trưởng thành rõ nét về ý thức chính trị.",
     "source": "CNXHKH_CuoiKi_HK211_7h.pdf; Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 14, tr. 23)",
     "status": "ref",
     "note": ""
@@ -245,7 +245,7 @@ window.CNXHKH_EXAMS = [
      "D": "Cơ cấu kinh tế với nền kinh tế nhiều thành phần"
     },
     "answer": "D",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án D (“Cơ cấu kinh tế với nền kinh tế nhiều thành phần”) là đáp án phù hợp nhất.",
+    "explanation": "Cơ cấu xã hội – giai cấp trong thời kỳ quá độ gắn liền với cơ cấu kinh tế nhiều thành phần nên tồn tại đa dạng, phức tạp.",
     "source": "CNXHKH_CuoiKi_HK211_7h.pdf; Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 15, tr. 23)",
     "status": "ref",
     "note": ""
@@ -261,7 +261,7 @@ window.CNXHKH_EXAMS = [
      "D": "lễ nghi"
     },
     "answer": "A",
-    "explanation": "Nội dung cốt lõi của công tác tôn giáo ở Việt Nam hiện nay là công tác vận động quần chúng.",
+    "explanation": "Đảng và Nhà nước ta xác định nội dung cốt lõi của công tác tôn giáo hiện nay là công tác vận động quần chúng.",
     "source": "CNXHKH_CuoiKi_HK211_7h.pdf; Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 16, tr. 24)",
     "status": "ref",
     "note": ""
@@ -277,7 +277,7 @@ window.CNXHKH_EXAMS = [
      "D": "Cộng sản nguyên thủy"
     },
     "answer": "D",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án D (“Cộng sản nguyên thủy”) là đáp án phù hợp nhất.",
+    "explanation": "Trong xã hội cộng sản nguyên thủy chưa có giai cấp đối kháng, tôn giáo chỉ biểu hiện thuần túy về mặt tư tưởng chứ chưa mang tính chính trị.",
     "source": "CNXHKH_CuoiKi_HK211_7h.pdf; Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 17, tr. 24)",
     "status": "ref",
     "note": ""
@@ -289,11 +289,11 @@ window.CNXHKH_EXAMS = [
     "options": {
      "A": "Chủ nghĩa xã hội giải phóng giai cấp, giải phóng dân tộc, giải phóng con người, tạo điều kiện để con người phát triển toàn diện",
      "B": "Chủ nghĩa xã hội có nhà nước kiểu mới mang bản chất của giai cấp công nhân, đại biểu cho lợi ích quyền lực và ý chí của nhân dân lao động",
-     "C": "Chủ nghĩa xã hội có nền kinh tế phát triển cao dựa trên lực lượng sản xuất hiện đại và chế độ tư hữu về tự liệu sản xuất",
+     "C": "Chủ nghĩa xã hội có nền kinh tế phát triển cao dựa trên lực lượng sản xuất hiện đại và chế độ tư hữu về tư liệu sản xuất",
      "D": "Chủ nghĩa xã hội là chế độ xã hội do nhân dân lao động làm chủ"
     },
     "answer": "C",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án C (“Chủ nghĩa xã hội có nền kinh tế phát triển cao dựa trên lực lượng sản xuất hiện đại và chế độ tư hữu về tự liệu sản xuất”) là đáp án phù hợp nhất.",
+    "explanation": "CNXH dựa trên chế độ công hữu về tư liệu sản xuất chủ yếu, không phải chế độ tư hữu; vì vậy phương án C là đặc trưng sai.",
     "source": "CNXHKH_CuoiKi_HK211_7h.pdf; Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 18, tr. 24)",
     "status": "ref",
     "note": ""
@@ -309,7 +309,7 @@ window.CNXHKH_EXAMS = [
      "D": "dân chủ đại diện và dân chủ trực tiếp"
     },
     "answer": "B",
-    "explanation": "Bản chất nền dân chủ XHCN Việt Nam được thực hiện thông qua hai hình thức cơ bản: dân chủ trực tiếp và dân chủ gián tiếp (đại diện).",
+    "explanation": "Bản chất dân chủ XHCN Việt Nam được thực hiện thông qua hai hình thức cơ bản là dân chủ trực tiếp và dân chủ gián tiếp (đại diện).",
     "source": "CNXHKH_CuoiKi_HK211_7h.pdf; Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 19, tr. 24)",
     "status": "ref",
     "note": ""
@@ -325,7 +325,7 @@ window.CNXHKH_EXAMS = [
      "D": "không phải thân dân của bộ tộc, bộ lạc đó"
     },
     "answer": "A",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án A (“không được xem là dân”) là đáp án phù hợp nhất.",
+    "explanation": "Trong xã hội chiếm hữu nô lệ, nô lệ không được coi là công dân (“dân”) nên bị tước bỏ quyền tham gia bầu ra cơ quan nhà nước.",
     "source": "CNXHKH_CuoiKi_HK211_7h.pdf; Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 20, tr. 24)",
     "status": "ref",
     "note": ""
@@ -341,7 +341,7 @@ window.CNXHKH_EXAMS = [
      "D": "tự nhiên"
     },
     "answer": "C",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án C (“mật thiết”) là đáp án phù hợp nhất.",
+    "explanation": "Do cùng là lực lượng lao động và có lợi ích cơ bản thống nhất, giai cấp công nhân có mối quan hệ mật thiết với giai cấp nông dân và tầng lớp lao động khác.",
     "source": "CNXHKH_CuoiKi_HK211_7h.pdf; Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 21, tr. 24)",
     "status": "ref",
     "note": ""
@@ -357,7 +357,7 @@ window.CNXHKH_EXAMS = [
      "D": "Gia đình huyết tộc"
     },
     "answer": "D",
-    "explanation": "Trong lịch sử tiến hóa của nhân loại, gia đình huyết tộc là hình thức gia đình xuất hiện sớm nhất.",
+    "explanation": "Theo Ph.Ăngghen, gia đình huyết tộc là hình thức gia đình xuất hiện sớm nhất trong lịch sử xã hội loài người.",
     "source": "CNXHKH_CuoiKi_HK211_7h.pdf; Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 22, tr. 24)",
     "status": "ref",
     "note": ""
@@ -373,7 +373,7 @@ window.CNXHKH_EXAMS = [
      "D": "Tổ chức đời sống gia đình"
     },
     "answer": "B",
-    "explanation": "Chức năng tái sản xuất ra con người của gia đình quyết định trực tiếp đến quy mô và mật độ dân cư của một quốc gia.",
+    "explanation": "Chức năng tái sản xuất ra con người của gia đình duy trì nòi giống và quyết định trực tiếp đến quy mô, mật độ dân cư của mỗi quốc gia.",
     "source": "CNXHKH_CuoiKi_HK211_7h.pdf; Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 23, tr. 24)",
     "status": "ref",
     "note": ""
@@ -381,7 +381,7 @@ window.CNXHKH_EXAMS = [
    {
     "id": "hk211_7h_q24",
     "num": 24,
-    "question": "“Những con đau đẻ kéo dài” là cụm tử được Lenin chỉ thời kỳ nào đối với sự phát triển của xã hội loài người?",
+    "question": "“Những cơn đau đẻ kéo dài” là cụm từ được Lênin chỉ thời kỳ nào đối với sự phát triển của xã hội loài người?",
     "options": {
      "A": "Thời kỳ quá độ lên chủ nghĩa xã hội",
      "B": "Chủ nghĩa xã hội",
@@ -389,7 +389,7 @@ window.CNXHKH_EXAMS = [
      "D": "Thời kỳ trung cổ"
     },
     "answer": "A",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án A (“Thời kỳ quá độ lên chủ nghĩa xã hội”) là đáp án phù hợp nhất.",
+    "explanation": "Lênin ví thời kỳ quá độ lên CNXH là “những cơn đau đẻ kéo dài” vì tính khó khăn, phức tạp và đan xen giữa cái cũ với cái mới.",
     "source": "CNXHKH_CuoiKi_HK211_7h.pdf; Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 24, tr. 24)",
     "status": "ref",
     "note": ""
@@ -404,11 +404,11 @@ window.CNXHKH_EXAMS = [
      "C": "Độc lập dân tộc và chủ nghĩa xã hội",
      "D": "Hợp tác và cùng có lợi"
     },
-    "answer": "A",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án A (“Đời sống của nhân dân được đảm bảo”) là đáp án phù hợp nhất.",
+    "answer": "C",
+    "explanation": "Mục tiêu chính trị cơ bản thống nhất của khối liên minh giai cấp, tầng lớp ở Việt Nam là giữ vững độc lập dân tộc và xây dựng thành công chủ nghĩa xã hội.",
     "source": "CNXHKH_CuoiKi_HK211_7h.pdf; Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 25, tr. 25)",
-    "status": "ref",
-    "note": ""
+    "status": "verified",
+    "note": "Đáp án tham khảo cũ tô A; đã đính chính thành C theo giáo trình (lợi ích chính trị cơ bản của liên minh là giữ vững độc lập dân tộc và xây dựng CNXH)."
    },
    {
     "id": "hk211_7h_q26",
@@ -416,12 +416,12 @@ window.CNXHKH_EXAMS = [
     "question": "Thuật ngữ dân chủ xuất hiện khi nào?",
     "options": {
      "A": "Khoảng thế kỷ VII – VI trước công nguyên",
-     "B": "Đầu thế ký VI – V trước công nguyên",
-     "C": "Cuối thể kỷ VIII trước công nguyên",
+     "B": "Đầu thế kỷ VI – V trước công nguyên",
+     "C": "Cuối thế kỷ VIII trước công nguyên",
      "D": "Giữa thế kỷ VIII – VII trước công nguyên"
     },
     "answer": "A",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án A (“Khoảng thế kỷ VII – VI trước công nguyên”) là đáp án phù hợp nhất.",
+    "explanation": "Thuật ngữ “dân chủ” (demokratia) xuất hiện vào khoảng thế kỷ VII – VI trước Công nguyên tại Hy Lạp cổ đại.",
     "source": "CNXHKH_CuoiKi_HK211_7h.pdf; Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 26, tr. 25)",
     "status": "ref",
     "note": ""
@@ -437,7 +437,7 @@ window.CNXHKH_EXAMS = [
      "D": "Các sản phẩm, công trình nghiên cứu khoa học"
     },
     "answer": "A",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án A (“Giá trị lý luận, lý thuyết khoa học, giá trị tinh thần”) là đáp án phù hợp nhất.",
+    "explanation": "Sản phẩm lao động trực tiếp nhất của đội ngũ trí thức là các giá trị lý luận, lý thuyết khoa học và giá trị tinh thần.",
     "source": "CNXHKH_CuoiKi_HK211_7h.pdf; Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 27, tr. 25)",
     "status": "ref",
     "note": ""
@@ -453,7 +453,7 @@ window.CNXHKH_EXAMS = [
      "D": "Bản chất của tôn giáo"
     },
     "answer": "D",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án D (“Bản chất của tôn giáo”) là đáp án phù hợp nhất.",
+    "explanation": "Câu nói nổi tiếng của Ph.Ăngghen nhấn mạnh bản chất của tôn giáo là sự phản ánh hư ảo những lực lượng tự nhiên, xã hội chi phối đời sống con người.",
     "source": "CNXHKH_CuoiKi_HK211_7h.pdf; Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 28, tr. 25)",
     "status": "ref",
     "note": ""
@@ -469,7 +469,7 @@ window.CNXHKH_EXAMS = [
      "D": "Mê tín"
     },
     "answer": "A",
-    "explanation": "Tục thờ Mẫu là một loại hình tín ngưỡng dân gian đặc sắc của người Việt Nam, không phải mê tín dị đoan hay tôn giáo có giáo hội.",
+    "explanation": "Thờ Mẫu là một tín ngưỡng dân gian truyền thống của người Việt, không phải mê tín dị đoan hay tôn giáo có giáo lý, giáo hội chặt chẽ.",
     "source": "CNXHKH_CuoiKi_HK211_7h.pdf; Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 29, tr. 25)",
     "status": "ref",
     "note": ""
@@ -482,10 +482,10 @@ window.CNXHKH_EXAMS = [
      "A": "Thực hiện xong cuộc cách mạng xã hội",
      "B": "Xuất hiện nhu cầu cần thiết, cấp bách của con người",
      "C": "Quyền lực nhà nước thuộc về nhân dân",
-     "D": "Nhà nước tạo điều kiện đề người dân phát triển"
+     "D": "Nhà nước tạo điều kiện để người dân phát triển"
     },
     "answer": "C",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án C (“Quyền lực nhà nước thuộc về nhân dân”) là đáp án phù hợp nhất.",
+    "explanation": "Với tư cách quyền lợi cá nhân, người dân thực sự được hưởng quyền làm chủ khi quyền lực nhà nước thuộc về nhân dân.",
     "source": "CNXHKH_CuoiKi_HK211_7h.pdf; Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 30, tr. 25)",
     "status": "ref",
     "note": ""
@@ -501,7 +501,7 @@ window.CNXHKH_EXAMS = [
      "D": "Nâng cao năng suất lao động, tạo ra giá trị cá biệt nhỏ hơn giá cả thị trường"
     },
     "answer": "B",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án B (“Công nghiệp hóa, hiện đại hóa để xây dựng cơ sở vật chất – kỹ thuật của chủ nghĩa xã hội”) là đáp án phù hợp nhất.",
+    "explanation": "Nội dung kinh tế trọng tâm nhất của liên minh giai cấp, tầng lớp hiện nay là đẩy mạnh CNH–HĐH để xây dựng cơ sở vật chất – kỹ thuật cho CNXH.",
     "source": "CNXHKH_CuoiKi_HK211_7h.pdf; Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 31, tr. 25)",
     "status": "ref",
     "note": ""
@@ -516,16 +516,16 @@ window.CNXHKH_EXAMS = [
      "C": "Xã hội loài người",
      "D": "Xã hội chiếm hữu nô lệ"
     },
-    "answer": "B",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án B (“Xã hội tư bản chủ nghĩa”) là đáp án phù hợp nhất.",
+    "answer": "C",
+    "explanation": "C.Mác và Ph.Ăngghen nghiên cứu tiến trình lịch sử phát triển của xã hội loài người để rút ra học thuyết về hình thái kinh tế – xã hội.",
     "source": "CNXHKH_CuoiKi_HK211_7h.pdf; Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 32, tr. 25)",
-    "status": "ref",
-    "note": ""
+    "status": "verified",
+    "note": "Đáp án tham khảo cũ tô B; đã đính chính thành C theo giáo trình (Mác và Ăngghen khái quát học thuyết hình thái KT–XH từ toàn bộ lịch sử phát triển xã hội loài người)."
    },
    {
     "id": "hk211_7h_q33",
     "num": 33,
-    "question": "Chủ nghĩa Mác – Lenin khẳng định rằng bản chất của tôn giáo là:",
+    "question": "Chủ nghĩa Mác – Lênin khẳng định rằng bản chất của tôn giáo là:",
     "options": {
      "A": "Một hiện tượng xã hội – văn hóa do con người sáng tạo ra và mang thế giới quan duy tâm",
      "B": "Do thần linh, thượng đế sáng tạo ra vạn vật và là chỗ dựa tinh thần của con người trong cuộc sống trần tục",
@@ -533,7 +533,7 @@ window.CNXHKH_EXAMS = [
      "D": "Đáp ứng nhu cầu sinh hoạt tín ngưỡng của nhân dân"
     },
     "answer": "A",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án A (“Một hiện tượng xã hội – văn hóa do con người sáng tạo ra và mang thế giới quan duy tâm”) là đáp án phù hợp nhất.",
+    "explanation": "Chủ nghĩa Mác – Lênin khẳng định tôn giáo là một hiện tượng xã hội – văn hóa do con người sáng tạo ra và mang thế giới quan duy tâm.",
     "source": "CNXHKH_CuoiKi_HK211_7h.pdf; Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 33, tr. 26)",
     "status": "ref",
     "note": ""
@@ -541,7 +541,7 @@ window.CNXHKH_EXAMS = [
    {
     "id": "hk211_7h_q34",
     "num": 34,
-    "question": "Theo quan điểm của chủ nghĩa Mác – Lenin, sự ra đời của nền dân chủ nào là một bước tiến lớn của nhân loại với các giá trị nổi bật về quyền tự do, bình đẳng, dân chủ?",
+    "question": "Theo quan điểm của chủ nghĩa Mác – Lênin, sự ra đời của nền dân chủ nào là một bước tiến lớn của nhân loại với các giá trị nổi bật về quyền tự do, bình đẳng, dân chủ?",
     "options": {
      "A": "Dân chủ chủ nô",
      "B": "Dân chủ vô sản",
@@ -549,7 +549,7 @@ window.CNXHKH_EXAMS = [
      "D": "Dân chủ tư sản"
     },
     "answer": "D",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án D (“Dân chủ tư sản”) là đáp án phù hợp nhất.",
+    "explanation": "So với phong kiến chuyên chế, sự ra đời của nền dân chủ tư sản là bước tiến lớn về tự do, bình đẳng và quyền con người về mặt pháp lý.",
     "source": "CNXHKH_CuoiKi_HK211_7h.pdf; Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 34, tr. 26)",
     "status": "ref",
     "note": ""
@@ -565,7 +565,7 @@ window.CNXHKH_EXAMS = [
      "D": "Vấn đề con người, giai cấp"
     },
     "answer": "C",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án C (“Lịch sử phát triển xã hội loài người”) là đáp án phù hợp nhất.",
+    "explanation": "Học thuyết hình thái kinh tế – xã hội được xây dựng trên cơ sở nghiên cứu quy luật vận động của lịch sử phát triển xã hội loài người.",
     "source": "CNXHKH_CuoiKi_HK211_7h.pdf; Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 35, tr. 26)",
     "status": "ref",
     "note": ""
@@ -573,7 +573,7 @@ window.CNXHKH_EXAMS = [
    {
     "id": "hk211_7h_q36",
     "num": 36,
-    "question": "Câu nói “Nhiều gia đình cộng lại mới thành xã hội, gia đình tố thì xã hội mới tốt, xã hội tốt thì gia đình càng tốt. Hạt nhân của xã hội là gia đình” là của:",
+    "question": "Câu nói “Nhiều gia đình cộng lại mới thành xã hội, gia đình tốt thì xã hội mới tốt, xã hội tốt thì gia đình càng tốt. Hạt nhân của xã hội là gia đình” là của:",
     "options": {
      "A": "Hồ Chí Minh",
      "B": "Mác",
@@ -581,7 +581,7 @@ window.CNXHKH_EXAMS = [
      "D": "Ăngghen"
     },
     "answer": "A",
-    "explanation": "Câu nói “Nhiều gia đình cộng lại mới thành xã hội, gia đình tốt thì xã hội mới tốt...” là của Chủ tịch Hồ Chí Minh.",
+    "explanation": "Đây là câu nói nổi tiếng của Chủ tịch Hồ Chí Minh khẳng định gia đình là tế bào, hạt nhân của xã hội.",
     "source": "CNXHKH_CuoiKi_HK211_7h.pdf; Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 36, tr. 26)",
     "status": "ref",
     "note": ""
@@ -597,7 +597,7 @@ window.CNXHKH_EXAMS = [
      "D": "Đấu tranh chống những quan điểm sai trái của các thế lực thù địch"
     },
     "answer": "A",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án A (“Công tác xây dựng, chỉnh đốn Đảng”) là đáp án phù hợp nhất.",
+    "explanation": "Trong điều kiện Đảng cầm quyền, công tác xây dựng, chỉnh đốn Đảng là điểm then chốt để giai cấp công nhân Việt Nam thực hiện thành công sứ mệnh lịch sử.",
     "source": "CNXHKH_CuoiKi_HK211_7h.pdf; Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 37, tr. 26)",
     "status": "ref",
     "note": ""
@@ -613,7 +613,7 @@ window.CNXHKH_EXAMS = [
      "D": "Hôn nhân truyền thống"
     },
     "answer": "C",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án C (“Hôn nhân được đảm bảo về pháp lý”) là đáp án phù hợp nhất.",
+    "explanation": "Ba nguyên tắc của chế độ hôn nhân tiến bộ là: hôn nhân tự nguyện; hôn nhân một vợ một chồng, vợ chồng bình đẳng; và hôn nhân được bảo đảm về pháp lý.",
     "source": "CNXHKH_CuoiKi_HK211_7h.pdf; Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 38, tr. 26)",
     "status": "ref",
     "note": ""
@@ -629,7 +629,7 @@ window.CNXHKH_EXAMS = [
      "D": "Bao hàm"
     },
     "answer": "D",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án D (“Bao hàm”) là đáp án phù hợp nhất.",
+    "explanation": "“Chủ nghĩa xã hội” có phạm vi rộng hơn (bao gồm cả phong trào thực tiễn, chế độ xã hội và hệ tư tưởng) nên có quan hệ bao hàm đối với “tư tưởng xã hội chủ nghĩa”.",
     "source": "CNXHKH_CuoiKi_HK211_7h.pdf; Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 39, tr. 26)",
     "status": "ref",
     "note": ""
@@ -645,7 +645,7 @@ window.CNXHKH_EXAMS = [
      "D": "Bốc thăm để chọn ra thủ lĩnh quân sự"
     },
     "answer": "A",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án A (“Mọi người được quyền bầu cử thủ lĩnh”) là đáp án phù hợp nhất.",
+    "explanation": "Trong xã hội cộng sản nguyên thủy, dân chủ sơ khai (dân chủ quân sự) thể hiện ở việc mọi thành viên đều được tham gia bầu cử thủ lĩnh.",
     "source": "CNXHKH_CuoiKi_HK211_7h.pdf; Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 40, tr. 26)",
     "status": "ref",
     "note": ""
@@ -697,7 +697,7 @@ window.CNXHKH_EXAMS = [
    {
     "id": "hk211_9h_q3",
     "num": 3,
-    "question": "Nguyên tắc nào khẳng định chủ nghĩa Mác – Lenin không chủ trương can thiệp công việc nội bộ của tôn giáo",
+    "question": "Nguyên tắc nào khẳng định chủ nghĩa Mác – Lênin không chủ trương can thiệp công việc nội bộ của tôn giáo",
     "options": {
      "A": "Tôn trọng bảo đảm quyền tự do tín ngưỡng và không tín ngưỡng của nhân dân",
      "B": "Khắc phục dần những ảnh hưởng tiêu cực của tôn giáo phải gắn liền quá trình cải tạo xã hội cũ, xây dựng xã hội mới",
@@ -1081,7 +1081,7 @@ window.CNXHKH_EXAMS = [
    {
     "id": "hk211_9h_q27",
     "num": 27,
-    "question": "Theo quan điểm của chủ nghĩa Mác – Lenin, trong quá trình giải quyết vấn đề tôn giáo thì mặt nào phản ánh mối quan hệ giữa yếu tố tiến bộ với yếu tố phản tiến bộ?",
+    "question": "Theo quan điểm của chủ nghĩa Mác – Lênin, trong quá trình giải quyết vấn đề tôn giáo thì mặt nào phản ánh mối quan hệ giữa yếu tố tiến bộ với yếu tố phản tiến bộ?",
     "options": {
      "A": "Quyền lợi",
      "B": "Niềm tin",
@@ -1129,7 +1129,7 @@ window.CNXHKH_EXAMS = [
    {
     "id": "hk211_9h_q30",
     "num": 30,
-    "question": "Khi đề cập đến quá trình phát triển của nền dân chủ xã hội chủ nghĩa, phải không ngừng mở rộng dân chủ, nâng cao mức độ giải phóng cho người lao động. Yêu cầu trên được các nhà kinh điển của chủ nghĩa Mác – Lenin xem là",
+    "question": "Khi đề cập đến quá trình phát triển của nền dân chủ xã hội chủ nghĩa, phải không ngừng mở rộng dân chủ, nâng cao mức độ giải phóng cho người lao động. Yêu cầu trên được các nhà kinh điển của chủ nghĩa Mác – Lênin xem là",
     "options": {
      "A": "nhiệm vụ cơ bản",
      "B": "nội dung cơ bản",
@@ -1177,7 +1177,7 @@ window.CNXHKH_EXAMS = [
    {
     "id": "hk211_9h_q33",
     "num": 33,
-    "question": "Theo quan điểm của chủ nghĩa Mác – Lenin, xét đến cùng nhân tố quyết định sự tồn tại và phát triển của tôn giáo là",
+    "question": "Theo quan điểm của chủ nghĩa Mác – Lênin, xét đến cùng nhân tố quyết định sự tồn tại và phát triển của tôn giáo là",
     "options": {
      "A": "sự phát triển của nhận thức loài người",
      "B": "hoạt động kinh tế và chính trị - xã hội",
@@ -1310,7 +1310,7 @@ window.CNXHKH_EXAMS = [
   "shortName": "HK203 · Ca 13h · 23/08/2021",
   "kind": "exam",
   "totalOriginal": 40,
-  "verifiedCount": 40,
+  "verifiedCount": 39,
   "sourceFiles": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf; CNXHKH_CuoiKi_HK203.pdf",
   "sourceNote": "Gộp bản chữ đầy đủ 40/40 câu và bản ảnh chụp CNXHKH_CuoiKi_HK203.pdf (38/40 câu, thiếu câu 4 & 22). Đáp án tham khảo màu xanh; riêng câu 24 có mâu thuẫn ghi chú đỏ “(sai)” trong tệp gốc.",
   "questions": [
@@ -1325,7 +1325,7 @@ window.CNXHKH_EXAMS = [
      "D": "Ý thức tự giác tộc người, cộng đồng về văn hóa và tộc danh của dân tộc"
     },
     "answer": "B",
-    "explanation": "Ở Việt Nam, 3 tiêu chí cơ bản để xác định tộc người là: ý thức tự giác tộc người, cộng đồng về ngôn ngữ và cộng đồng về văn hóa.",
+    "explanation": "Ở Việt Nam, 3 tiêu chí cơ bản phân định tộc người là: ý thức tự giác tộc người, cộng đồng về ngôn ngữ và cộng đồng về văn hóa.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf; CNXHKH_CuoiKi_HK203.pdf (Câu 1, tr. 1)",
     "status": "ref",
     "note": ""
@@ -1341,7 +1341,7 @@ window.CNXHKH_EXAMS = [
      "D": "Vận mệnh dân tộc"
     },
     "answer": "D",
-    "explanation": "Lãnh thổ là không gian sinh tồn và chủ quyền tối cao của dân tộc nên xác lập, bảo vệ lãnh thổ là nhiệm vụ quyết định vận mệnh dân tộc.",
+    "explanation": "Lãnh thổ là không gian sinh tồn và biểu tượng chủ quyền thiêng liêng của quốc gia, nên bảo vệ lãnh thổ quyết định vận mệnh dân tộc.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf; CNXHKH_CuoiKi_HK203.pdf (Câu 2, tr. 1)",
     "status": "ref",
     "note": ""
@@ -1357,7 +1357,7 @@ window.CNXHKH_EXAMS = [
      "D": "Thiết lập một kiểu tổ chức xã hội mới về lao động"
     },
     "answer": "D",
-    "explanation": "Trong quá trình xây dựng CNXH, giai cấp công nhân phải thiết lập một kiểu tổ chức xã hội mới về lao động để nâng cao năng suất và bảo đảm công bằng xã hội.",
+    "explanation": "Để tăng năng suất lao động và bảo đảm công bằng xã hội khi xây dựng CNXH, giai cấp công nhân phải thiết lập một kiểu tổ chức xã hội mới về lao động.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf; CNXHKH_CuoiKi_HK203.pdf (Câu 3, tr. 1)",
     "status": "ref",
     "note": ""
@@ -1373,7 +1373,7 @@ window.CNXHKH_EXAMS = [
      "D": "Động lực chính cho cuộc đấu tranh giai cấp trong xã hội hiện đại"
     },
     "answer": "D",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án D (“Động lực chính cho cuộc đấu tranh giai cấp trong xã hội hiện đại”) là đáp án phù hợp nhất.",
+    "explanation": "Mâu thuẫn lợi ích cơ bản giữa giai cấp vô sản và tư sản là động lực chính thúc đẩy cuộc đấu tranh giai cấp trong xã hội tư bản hiện đại.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf; CNXHKH_CuoiKi_HK203.pdf (Câu 4, tr. 1)",
     "status": "ref",
     "note": ""
@@ -1389,7 +1389,7 @@ window.CNXHKH_EXAMS = [
      "D": "Công nhân Anh là đứa con đầu lòng của nền công nghiệp hiện đại"
     },
     "answer": "B",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án B (“Giai cấp công nhân hiện đại là bộ phận tiêu biểu cho công nhân công xưởng”) là đáp án phù hợp nhất.",
+    "explanation": "Trong thời đại hiện nay, giai cấp công nhân mở rộng sang nhiều lĩnh vực dịch vụ và công nghệ cao, không chỉ bó hẹp trong công nhân công xưởng.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf; CNXHKH_CuoiKi_HK203.pdf (Câu 5, tr. 1)",
     "status": "ref",
     "note": ""
@@ -1405,7 +1405,7 @@ window.CNXHKH_EXAMS = [
      "D": "Liên kết tất cả các dân tộc"
     },
     "answer": "B",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án B (“Liên hiệp công nhân tất cả các dân tộc”) là đáp án phù hợp nhất.",
+    "explanation": "Liên hiệp công nhân tất cả các dân tộc vừa là nội dung chủ yếu vừa là giải pháp quan trọng nhất để liên kết các nội dung Cương lĩnh dân tộc thành một chỉnh thể.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf; CNXHKH_CuoiKi_HK203.pdf (Câu 6, tr. 1)",
     "status": "ref",
     "note": ""
@@ -1421,7 +1421,7 @@ window.CNXHKH_EXAMS = [
      "D": "Phương pháp khảo sát và phân tích về mặt chính trị - xã hội"
     },
     "answer": "B",
-    "explanation": "Phương pháp kết hợp logic và lịch sử giúp phân tích sâu sắc quá trình hình thành, phát triển và nguyên nhân sụp đổ của mô hình XHCN ở Liên Xô và Đông Âu.",
+    "explanation": "Phương pháp kết hợp logic và lịch sử giúp phân tích sâu sắc tiến trình phát triển và nguyên nhân sụp đổ của mô hình XHCN ở Liên Xô và Đông Âu.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf; CNXHKH_CuoiKi_HK203.pdf (Câu 7, tr. 2)",
     "status": "ref",
     "note": "Ghi chú đỏ trong tệp nguồn: (Đáp án d sai)"
@@ -1437,7 +1437,7 @@ window.CNXHKH_EXAMS = [
      "D": "Thời kỳ quá độ trực tiếp"
     },
     "answer": "A",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án A (“Thời kỳ quá độ gián tiếp”) là đáp án phù hợp nhất.",
+    "explanation": "Ngày nay các nước đi lên CNXH với xuất phát điểm khác nhau (chưa trải qua CNTB phát triển đầy đủ) đều trải qua thời kỳ quá độ gián tiếp.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf; CNXHKH_CuoiKi_HK203.pdf (Câu 8, tr. 2)",
     "status": "ref",
     "note": "Ghi chú đỏ trong tệp nguồn: (Đáp án b sai); (c sai)"
@@ -1453,7 +1453,7 @@ window.CNXHKH_EXAMS = [
      "D": "Tạo điều kiện để nhân dân tham gia quản lý nhà nước, quản lý xã hội"
     },
     "answer": "B",
-    "explanation": "Nền dân chủ XHCN dựa trên chế độ công hữu về tư liệu sản xuất chủ yếu, không phải chế độ tư hữu; vì vậy phương án này sai.",
+    "explanation": "Dân chủ XHCN dựa trên chế độ công hữu về tư liệu sản xuất chủ yếu, không dựa trên chế độ tư hữu nên phương án B là sai.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf; CNXHKH_CuoiKi_HK203.pdf (Câu 9, tr. 2)",
     "status": "ref",
     "note": ""
@@ -1469,7 +1469,7 @@ window.CNXHKH_EXAMS = [
      "D": "Nền dân chủ tư sản"
     },
     "answer": "D",
-    "explanation": "Nền dân chủ xã hội chủ nghĩa kế thừa có chọn lọc giá trị của các nền dân chủ trước đó, trước hết và trực tiếp nhất là nền dân chủ tư sản.",
+    "explanation": "Nền dân chủ XHCN kế thừa có chọn lọc những giá trị của các nền dân chủ trước đó, mà trực tiếp và trước hết là nền dân chủ tư sản.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf; CNXHKH_CuoiKi_HK203.pdf (Câu 10, tr. 2)",
     "status": "ref",
     "note": ""
@@ -1477,7 +1477,7 @@ window.CNXHKH_EXAMS = [
    {
     "id": "hk203_13h_q11",
     "num": 11,
-    "question": "Điền từ thích hợp vào chỗ trống, Lê nin khẳng định rằng: cách mạng vô sản có thể nổ ra và thắng lợi ở một số nước, thậm chí ở một số nước riêng lẻ, nơi_________ chưa phải là phát triển nhất, nhưng là khâu yếu nhất trong sợi dây chuyền ____________",
+    "question": "Điền từ thích hợp vào chỗ trống, Lênin khẳng định rằng: cách mạng vô sản có thể nổ ra và thắng lợi ở một số nước, thậm chí ở một số nước riêng lẻ, nơi_________ chưa phải là phát triển nhất, nhưng là khâu yếu nhất trong sợi dây chuyền ____________",
     "options": {
      "A": "chủ nghĩa xã hội/ xã hội chủ nghĩa",
      "B": "tư bản chủ nghĩa/ chủ nghĩa tư bản",
@@ -1485,7 +1485,7 @@ window.CNXHKH_EXAMS = [
      "D": "chủ nghĩa tư bản/tư bản chủ nghĩa"
     },
     "answer": "D",
-    "explanation": "Lênin chỉ ra rằng cách mạng vô sản có thể nổ ra và thắng lợi tại nước nơi chủ nghĩa tư bản chưa phát triển nhất nhưng là khâu yếu nhất trong sợi dây chuyền tư bản chủ nghĩa.",
+    "explanation": "Lênin chỉ ra cách mạng vô sản có thể nổ ra và thắng lợi tại nước nơi chủ nghĩa tư bản chưa phát triển nhất nhưng là khâu yếu nhất trong sợi dây chuyền tư bản chủ nghĩa.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf; CNXHKH_CuoiKi_HK203.pdf (Câu 11, tr. 2)",
     "status": "ref",
     "note": "Ghi chú đỏ trong tệp nguồn: (a sai)"
@@ -1501,7 +1501,7 @@ window.CNXHKH_EXAMS = [
      "D": "Kết cấu giai cấp trong xã hội đa dạng và phức tạp"
     },
     "answer": "A",
-    "explanation": "Đặc điểm cơ bản nhất của thời kỳ quá độ là sự tồn tại đan xen giữa những yếu tố của xã hội cũ và nhân tố mới của CNXH trên mọi lĩnh vực.",
+    "explanation": "Đặc điểm nổi bật nhất của thời kỳ quá độ là sự tồn tại đan xen giữa những yếu tố của xã hội cũ và nhân tố mới của CNXH trên mọi lĩnh vực.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf; CNXHKH_CuoiKi_HK203.pdf (Câu 12, tr. 2)",
     "status": "ref",
     "note": ""
@@ -1509,7 +1509,7 @@ window.CNXHKH_EXAMS = [
    {
     "id": "hk203_13h_q13",
     "num": 13,
-    "question": "Đầu những năm 40 của thế kỹ XIX, nhiều cuộc khởi nghĩa, nhiều phong trào đấu tranh đã bắt đầu và từng bước có tổ chức và trên quy mô rộng lớn là do yếu tố cơ bản nào?",
+    "question": "Đầu những năm 40 của thế kỷ XIX, nhiều cuộc khởi nghĩa, nhiều phong trào đấu tranh đã bắt đầu và từng bước có tổ chức và trên quy mô rộng lớn là do yếu tố cơ bản nào?",
     "options": {
      "A": "mâu thuẫn giữa giai cấp thống trị và giai cấp bị trị",
      "B": "mâu thuẫn giữa tồn tại xã hội và ý thức xã hội",
@@ -1517,7 +1517,7 @@ window.CNXHKH_EXAMS = [
      "D": "mâu thuẫn giữa lực lượng sản xuất và quan hệ sản xuất"
     },
     "answer": "D",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án D (“mâu thuẫn giữa lực lượng sản xuất và quan hệ sản xuất”) là đáp án phù hợp nhất.",
+    "explanation": "Nguyên nhân sâu xa thúc đẩy phong trào công nhân đầu những năm 40 thế kỷ XIX phát triển mạnh là mâu thuẫn giữa lực lượng sản xuất và quan hệ sản xuất TBCN.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf; CNXHKH_CuoiKi_HK203.pdf (Câu 13, tr. 3)",
     "status": "ref",
     "note": ""
@@ -1525,7 +1525,7 @@ window.CNXHKH_EXAMS = [
    {
     "id": "hk203_13h_q14",
     "num": 14,
-    "question": "Phát kiến vĩ đại thứ ba của Mác và Ăngghen đã khắc phụ những hạn chế có tính lịch sử của:",
+    "question": "Phát kiến vĩ đại thứ ba của Mác và Ăngghen đã khắc phục những hạn chế có tính lịch sử của:",
     "options": {
      "A": "chủ nghĩa tư bản",
      "B": "<Không có đáp án>",
@@ -1533,7 +1533,7 @@ window.CNXHKH_EXAMS = [
      "D": "chủ nghĩa xã hội không tưởng – phê phán"
     },
     "answer": "D",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án D (“chủ nghĩa xã hội không tưởng – phê phán”) là đáp án phù hợp nhất.",
+    "explanation": "Học thuyết sứ mệnh lịch sử của giai cấp công nhân (phát kiến vĩ đại thứ ba) đã khắc phục hạn chế của chủ nghĩa xã hội không tưởng – phê phán.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf; CNXHKH_CuoiKi_HK203.pdf (Câu 14, tr. 3)",
     "status": "ref",
     "note": ""
@@ -1549,7 +1549,7 @@ window.CNXHKH_EXAMS = [
      "D": "Tỷ lệ nghịch"
     },
     "answer": "B",
-    "explanation": "Ở các nước công nghiệp phát triển, sự phát triển về số lượng và chất lượng của giai cấp công nhân có quan hệ tỷ lệ thuận với sự phát triển kinh tế.",
+    "explanation": "Ở các nước công nghiệp phát triển, quy mô và trình độ của giai cấp công nhân tăng tỷ lệ thuận với sự phát triển của nền kinh tế.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf; CNXHKH_CuoiKi_HK203.pdf (Câu 15, tr. 3)",
     "status": "ref",
     "note": ""
@@ -1565,7 +1565,7 @@ window.CNXHKH_EXAMS = [
      "D": "Thời kỳ quá độ chính trị"
     },
     "answer": "D",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án D (“Thời kỳ quá độ chính trị”) là đáp án phù hợp nhất.",
+    "explanation": "Trong “Phê phán Cương lĩnh Gôta”, Mác khẳng định thích ứng với thời kỳ cải biến cách mạng từ CNTB lên CNCS là một thời kỳ quá độ chính trị.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf; CNXHKH_CuoiKi_HK203.pdf (Câu 16, tr. 3)",
     "status": "ref",
     "note": ""
@@ -1573,7 +1573,7 @@ window.CNXHKH_EXAMS = [
    {
     "id": "hk203_13h_q17",
     "num": 17,
-    "question": "Chọn câu SAI – Quyển tự quyết dân tộc bao gồm cả:",
+    "question": "Chọn câu SAI – Quyền tự quyết dân tộc bao gồm cả:",
     "options": {
      "A": "Quyền phân lập thành quốc gia độc lập của các tộc người thiểu số trong một quốc gia đa tộc người",
      "B": "Quyền tách ra thành lập một quốc gia dân tộc độc lập",
@@ -1581,7 +1581,7 @@ window.CNXHKH_EXAMS = [
      "D": "Quyền tự nguyện liên hiệp với dân tộc khác trên cơ sở bình đẳng"
     },
     "answer": "A",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án A (“Quyền phân lập thành quốc gia độc lập của các tộc người thiểu số trong một quốc gia đa tộc người”) là đáp án phù hợp nhất.",
+    "explanation": "Quyền dân tộc tự quyết là quyền của cả một dân tộc (quốc gia dân tộc), không phải quyền tự ý phân lập của từng tộc người thiểu số trong quốc gia đa tộc người.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf; CNXHKH_CuoiKi_HK203.pdf (Câu 17, tr. 3)",
     "status": "ref",
     "note": ""
@@ -1597,7 +1597,7 @@ window.CNXHKH_EXAMS = [
      "D": "Tuyên ngôn của Đảng Cộng sản"
     },
     "answer": "D",
-    "explanation": "Tác phẩm “Tuyên ngôn của Đảng Cộng sản” (2/1848) đánh dấu sự ra đời của CNXHKH và là cương lĩnh chính trị, kim chỉ nam hành động của phong trào công nhân quốc tế.",
+    "explanation": "“Tuyên ngôn của Đảng Cộng sản” (2/1848) là cương lĩnh chính trị và kim chỉ nam hành động của toàn bộ phong trào cộng sản, công nhân quốc tế.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf; CNXHKH_CuoiKi_HK203.pdf (Câu 18, tr. 3)",
     "status": "ref",
     "note": ""
@@ -1613,7 +1613,7 @@ window.CNXHKH_EXAMS = [
      "D": "thiết lập chế độ dân chủ vô sản"
     },
     "answer": "C",
-    "explanation": "Tác phẩm “Tuyên ngôn của Đảng Cộng sản” (2/1848) đánh dấu sự ra đời của CNXHKH và là cương lĩnh chính trị, kim chỉ nam hành động của phong trào công nhân quốc tế.",
+    "explanation": "Trong “Tuyên ngôn của Đảng Cộng sản”, Mác và Ăngghen chỉ rõ giai cấp vô sản không thể hoàn thành sứ mệnh lịch sử nếu không tổ chức ra chính đảng của giai cấp mình.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf; CNXHKH_CuoiKi_HK203.pdf (Câu 19, tr. 3)",
     "status": "ref",
     "note": ""
@@ -1629,7 +1629,7 @@ window.CNXHKH_EXAMS = [
      "D": "Tiến hành cách mạng chính trị để lật đổ quyền thống trị của giai cấp tư sản, xóa bỏ chế độ bóc lột"
     },
     "answer": "C",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án C (“Đẩy mạnh công nghiệp hóa gắn hiện đại hóa, với phát triển kinh tế tri thức và bảo vệ tài nguyên, môi trường”) là đáp án phù hợp nhất.",
+    "explanation": "Trong hội nhập quốc tế hiện nay, sứ mệnh kinh tế của giai cấp công nhân là đẩy mạnh CNH–HĐH gắn với kinh tế tri thức và bảo vệ tài nguyên, môi trường.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf; CNXHKH_CuoiKi_HK203.pdf (Câu 20, tr. 4)",
     "status": "ref",
     "note": ""
@@ -1645,7 +1645,7 @@ window.CNXHKH_EXAMS = [
      "D": "Tiên phong, triệt để cách mạng nhất; gắn với nền đại công nghiệp, ý thức tổ chức, kỷ luật cao"
     },
     "answer": "C",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án C (“Tiên phong, triệt để cách mạng nhất; ý thức tổ chức, kỷ luật cao; mang bản chất quốc tế”) là đáp án phù hợp nhất.",
+    "explanation": "Ba đặc điểm chính trị – xã hội của giai cấp công nhân là: tiên phong, triệt để cách mạng nhất; ý thức tổ chức, kỷ luật cao; mang bản chất quốc tế.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf; CNXHKH_CuoiKi_HK203.pdf (Câu 21, tr. 4)",
     "status": "ref",
     "note": ""
@@ -1661,7 +1661,7 @@ window.CNXHKH_EXAMS = [
      "D": "Tình cảnh nước Anh và Góp phần phê phán triết học pháp quyền của Hêghen"
     },
     "answer": "C",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án C (“Tình cảnh nước Anh và Lược khảo phê phán khoa kinh tế - chính trị”) là đáp án phù hợp nhất.",
+    "explanation": "Hai tác phẩm “Tình cảnh nước Anh” và “Lược khảo khoa Kinh tế – Chính trị” (1843–1844) đánh dấu bước chuyển của Ăngghen sang lập trường cộng sản chủ nghĩa.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf; CNXHKH_CuoiKi_HK203.pdf (Câu 22, tr. 4)",
     "status": "ref",
     "note": ""
@@ -1671,13 +1671,13 @@ window.CNXHKH_EXAMS = [
     "num": 23,
     "question": "Theo quan điểm của chủ nghĩa Mác - Lênin, các dân tộc trong cùng quốc gia, thậm chí các dân tộc ở nhiều quốc gia muốn liên hiệp lại với nhau là do:",
     "options": {
-     "A": "Sự thức tỉnh, sự trưởng thành về ý thức dân",
+     "A": "Sự thức tỉnh, sự trưởng thành về ý thức dân tộc",
      "B": "Các dân tộc thuộc địa và phụ thuộc muốn thoát khỏi sự áp bức bóc lột",
      "C": "Sự phát triển lực lượng sản xuất, của khoa học và công nghệ",
      "D": "Sự mong muốn của các quốc gia dân tộc"
     },
     "answer": "C",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án C (“Sự phát triển lực lượng sản xuất, của khoa học và công nghệ”) là đáp án phù hợp nhất.",
+    "explanation": "Xu hướng thứ hai (liên hiệp giữa các dân tộc) bắt nguồn từ sự phát triển mạnh mẽ của lực lượng sản xuất, khoa học và công nghệ làm xóa bỏ hàng rào ngăn cách.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf; CNXHKH_CuoiKi_HK203.pdf (Câu 23, tr. 4)",
     "status": "ref",
     "note": ""
@@ -1693,7 +1693,7 @@ window.CNXHKH_EXAMS = [
      "D": "Tinh thần dân tộc"
     },
     "answer": "D",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án D (“Tinh thần dân tộc”) là đáp án phù hợp nhất.",
+    "explanation": "Cần rà soát: giáo trình khẳng định tinh thần dân tộc là đặc trưng của GCCN Việt Nam, nhưng tệp đáp án tham khảo gốc lại có ghi chú đỏ “(sai)” bên cạnh phương án D.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf; CNXHKH_CuoiKi_HK203.pdf (Câu 24, tr. 4)",
     "status": "conflict",
     "note": "Đáp án màu xanh là D, nhưng tệp nguồn có chữ đỏ “(sai)” bên cạnh — cần lưu ý rà soát (theo giáo trình, tinh thần dân tộc là đặc trưng của GCCN Việt Nam)."
@@ -1709,7 +1709,7 @@ window.CNXHKH_EXAMS = [
      "D": "Sản phẩm lao động của công nhân"
     },
     "answer": "C",
-    "explanation": "Giá trị thặng dư và sự giàu có của giai cấp tư sản bắt nguồn từ lao động sống (phần lao động không được trả công) của giai cấp công nhân.",
+    "explanation": "Theo học thuyết giá trị thặng dư của Mác, nguồn gốc sự giàu có của giai cấp tư sản bắt nguồn từ lao động sống (phần lao động không công) của công nhân.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf; CNXHKH_CuoiKi_HK203.pdf (Câu 25, tr. 4)",
     "status": "ref",
     "note": ""
@@ -1720,12 +1720,12 @@ window.CNXHKH_EXAMS = [
     "question": "Theo chủ nghĩa Mác-Lênin, điều kiện nào để các nước lạc hậu có thể rút ngắn quá trình phát triển của mình lên xã hội chủ nghĩa?",
     "options": {
      "A": "Sự giúp đỡ của giai cấp vô sản đã chiến thắng",
-     "B": "Lựa vào lợi thế và đặc điểm của đất nước",
+     "B": "Dựa vào lợi thế và đặc điểm của đất nước",
      "C": "Sự chủ động của các nước",
      "D": "Học hỏi và kế thừa kinh nghiệm của các nước đi trước"
     },
     "answer": "A",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án A (“Sự giúp đỡ của giai cấp vô sản đã chiến thắng”) là đáp án phù hợp nhất.",
+    "explanation": "Các nhà sáng lập CNXHKH chỉ rõ với sự giúp đỡ của giai cấp vô sản đã chiến thắng, các nước lạc hậu có thể rút ngắn quá trình phát triển lên CNXH.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf; CNXHKH_CuoiKi_HK203.pdf (Câu 26, tr. 5)",
     "status": "ref",
     "note": ""
@@ -1741,7 +1741,7 @@ window.CNXHKH_EXAMS = [
      "D": "Sau khi chế độ tư bản chủ nghĩa bị thủ tiêu"
     },
     "answer": "A",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án A (“Sau cách mạng tháng 10 Nga thắng lợi 1917”) là đáp án phù hợp nhất.",
+    "explanation": "Nền dân chủ vô sản đầu tiên trên thế giới ra đời ngay sau thắng lợi của Cách mạng Tháng Mười Nga năm 1917.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf; CNXHKH_CuoiKi_HK203.pdf (Câu 27, tr. 5)",
     "status": "ref",
     "note": ""
@@ -1757,7 +1757,7 @@ window.CNXHKH_EXAMS = [
      "D": "Xã hội tư bản chủ nghĩa"
     },
     "answer": "A",
-    "explanation": "Hình thức dân chủ sơ khai đầu tiên (dân chủ nguyên thủy / dân chủ quân sự) manh nha từ xã hội công xã nguyên thủy.",
+    "explanation": "Hình thức dân chủ sơ khai (dân chủ nguyên thủy / dân chủ quân sự) manh nha từ xã hội công xã nguyên thủy.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf; CNXHKH_CuoiKi_HK203.pdf (Câu 28, tr. 5)",
     "status": "ref",
     "note": ""
@@ -1773,7 +1773,7 @@ window.CNXHKH_EXAMS = [
      "D": "Xóa bỏ mọi áp bức bóc lột của chủ nghĩa tư bản"
     },
     "answer": "C",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án C (“Tiến hành cuộc đấu tranh cách mạng của giai cấp công nhân dưới sự lãnh đạo của Đảng Cộng sản”) là đáp án phù hợp nhất.",
+    "explanation": "CNXHKH chỉ ra con đường chuyển biến từ CNTB lên CNXH là đấu tranh cách mạng của giai cấp công nhân dưới sự lãnh đạo của Đảng Cộng sản.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf; CNXHKH_CuoiKi_HK203.pdf (Câu 29, tr. 5)",
     "status": "ref",
     "note": ""
@@ -1789,7 +1789,7 @@ window.CNXHKH_EXAMS = [
      "D": "Vì lợi ích của giai cấp công nhân thống nhất với lợi ích của nhân dân và dân tộc"
     },
     "answer": "D",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án D (“Vì lợi ích của giai cấp công nhân thống nhất với lợi ích của nhân dân và dân tộc”) là đáp án phù hợp nhất.",
+    "explanation": "Dân chủ XHCN vừa mang bản chất GCCN vừa mang tính nhân dân, dân tộc sâu sắc vì lợi ích của GCCN thống nhất với lợi ích của nhân dân và dân tộc.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf; CNXHKH_CuoiKi_HK203.pdf (Câu 30, tr. 5)",
     "status": "ref",
     "note": ""
@@ -1799,13 +1799,13 @@ window.CNXHKH_EXAMS = [
     "num": 31,
     "question": "Cơ sở kinh tế của nền dân chủ xã hội chủ nghĩa là chế độ công hữu về những tư liệu sản xuất chủ yếu của toàn xã hội vì chế độ công hữu",
     "options": {
-     "A": "Đảm bảo mọi công dân trong xã hội đều có quyền quyết định đối với đời sông kinh tế của mình",
+     "A": "Đảm bảo mọi công dân trong xã hội đều có quyền quyết định đối với đời sống kinh tế của mình",
      "B": "Cơ sở để nhà nước thực thi dân chủ có hiệu quả hơn",
      "C": "Thủ tiêu sự cạnh tranh, loại trừ sự bất công trong xã hội",
      "D": "tạo điều kiện để mọi người có tài sản như nhau, có quyền như nhau."
     },
     "answer": "A",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án A (“Đảm bảo mọi công dân trong xã hội đều có quyền quyết định đối với đời sông kinh tế của mình”) là đáp án phù hợp nhất.",
+    "explanation": "Chế độ công hữu về tư liệu sản xuất chủ yếu tạo cơ sở kinh tế bảo đảm mọi công dân có quyền làm chủ, quyết định đối với đời sống kinh tế của mình.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf; CNXHKH_CuoiKi_HK203.pdf (Câu 31, tr. 5)",
     "status": "ref",
     "note": ""
@@ -1821,7 +1821,7 @@ window.CNXHKH_EXAMS = [
      "D": "Phương diện kinh tế - chính trị - xã hội"
     },
     "answer": "C",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án C (“Phương diện kinh tế - xã hội và chính trị - xã hội”) là đáp án phù hợp nhất.",
+    "explanation": "C.Mác và Ph.Ăngghen xác định khái niệm giai cấp công nhân trên hai phương diện cơ bản: kinh tế – xã hội và chính trị – xã hội.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf; CNXHKH_CuoiKi_HK203.pdf (Câu 32, tr. 6)",
     "status": "ref",
     "note": ""
@@ -1831,13 +1831,13 @@ window.CNXHKH_EXAMS = [
     "num": 33,
     "question": "“Sống có việc làm hay là chết trong đấu tranh” là khẩu hiệu của phong trào đấu tranh nào:",
     "options": {
-     "A": "Phong trào Hiến chương của những người lao động ở nước Anh năm 1926",
+     "A": "Phong trào Hiến chương của những người lao động ở nước Anh năm 1936",
      "B": "phong trào công nhân dệt ở thành phố Xi-lê-di năm 1844",
      "C": "phong trào đấu tranh của giai cấp công nhân Li-on năm 1831",
      "D": "phong trào đấu tranh của giai cấp công nhân ở Đức năm 1846"
     },
     "answer": "C",
-    "explanation": "Khẩu hiệu “Sống có việc làm hay là chết trong đấu tranh” là của phong trào đấu tranh của công nhân dệt Li-on (Pháp) năm 1831.",
+    "explanation": "“Sống có việc làm hay là chết trong đấu tranh” là khẩu hiệu nổi tiếng của phong trào công nhân dệt Li-on (Pháp) năm 1831.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf; CNXHKH_CuoiKi_HK203.pdf (Câu 33, tr. 6)",
     "status": "ref",
     "note": ""
@@ -1845,7 +1845,7 @@ window.CNXHKH_EXAMS = [
    {
     "id": "hk203_13h_q34",
     "num": 34,
-    "question": "Điền từ thích hợp vào chỗ trống: Giai cấp tư sản trong quá trình thống trị giai cấp chưa đầy_______đã tạo ra một lực lượng sản xuất nhiều hơn và đồ sộ hơn lực lượng sản xuất của tất cả các thế hệ trước đây gộp lai.",
+    "question": "Điền từ thích hợp vào chỗ trống: Giai cấp tư sản trong quá trình thống trị giai cấp chưa đầy_______đã tạo ra một lực lượng sản xuất nhiều hơn và đồ sộ hơn lực lượng sản xuất của tất cả các thế hệ trước đây gộp lại.",
     "options": {
      "A": "ba thập kỷ",
      "B": "bốn thế kỷ",
@@ -1853,7 +1853,7 @@ window.CNXHKH_EXAMS = [
      "D": "hai thập kỷ"
     },
     "answer": "C",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án C (“một thế kỷ”) là đáp án phù hợp nhất.",
+    "explanation": "Trong “Tuyên ngôn của Đảng Cộng sản”, Mác và Ăngghen nhận xét giai cấp tư sản chưa đầy một thế kỷ đã tạo ra lực lượng sản xuất đồ sộ hơn tất cả các thế hệ trước gộp lại.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf; CNXHKH_CuoiKi_HK203.pdf (Câu 34, tr. 6)",
     "status": "ref",
     "note": ""
@@ -1869,7 +1869,7 @@ window.CNXHKH_EXAMS = [
      "D": "Đối tượng nghiên cứu của chủ nghĩa xã hội khoa học"
     },
     "answer": "A",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án A (“Nhiệm vụ của chủ nghĩa xã hội khoa học”) là đáp án phù hợp nhất.",
+    "explanation": "Phê phán các trào lưu chống CNXH và bảo vệ sự trong sáng của chủ nghĩa Mác – Lênin là một nhiệm vụ quan trọng của CNXHKH.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf; CNXHKH_CuoiKi_HK203.pdf (Câu 35, tr. 6)",
     "status": "ref",
     "note": ""
@@ -1885,7 +1885,7 @@ window.CNXHKH_EXAMS = [
      "D": "Dân chủ nguyên thủy, dân chủ chủ nô, dân chủ phong kiến, dân chủ vô sản"
     },
     "answer": "A",
-    "explanation": "Tiến trình phát triển lịch sử của các hình thức dân chủ từ thấp đến cao là: dân chủ nguyên thủy → dân chủ chủ nô → dân chủ tư sản → dân chủ vô sản (XHCN).",
+    "explanation": "Trình tự phát triển lịch sử của các hình thức dân chủ từ thấp đến cao là: dân chủ nguyên thủy → dân chủ chủ nô → dân chủ tư sản → dân chủ vô sản.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf; CNXHKH_CuoiKi_HK203.pdf (Câu 36, tr. 6)",
     "status": "ref",
     "note": ""
@@ -1901,7 +1901,7 @@ window.CNXHKH_EXAMS = [
      "D": "Do tiến trình xây dựng kinh tế - xã hội của đất nước đó quy định"
     },
     "answer": "C",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án C (“Đặc điểm văn hóa và những đặc thù xuất phát điểm của các nước”) là đáp án phù hợp nhất.",
+    "explanation": "Đặc điểm văn hóa và xuất phát điểm riêng của mỗi quốc gia quy định nội dung, đặc điểm, mục tiêu, nhiệm vụ và độ dài thời kỳ quá độ.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf; CNXHKH_CuoiKi_HK203.pdf (Câu 37, tr. 6)",
     "status": "ref",
     "note": ""
@@ -1916,11 +1916,11 @@ window.CNXHKH_EXAMS = [
      "C": "Ưu tiên giúp đỡ tư liệu sinh hoạt cho đồng bào dân tộc thiểu số",
      "D": "Kiên quyết chống biểu hiện kỳ thị dân tộc"
     },
-    "answer": "D",
-    "explanation": "Để các dân tộc thực sự bình đẳng, vấn đề cơ bản là phải từng bước xóa bỏ sự chênh lệch về mọi mặt (kinh tế, văn hóa, xã hội) giữa các dân tộc.",
+    "answer": "B",
+    "explanation": "Để quyền bình đẳng giữa các dân tộc được thực hiện thực sự, điều cơ bản nhất là phải từng bước xóa bỏ sự chênh lệch về mọi mặt do lịch sử để lại.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf; CNXHKH_CuoiKi_HK203.pdf (Câu 38, tr. 7)",
-    "status": "ref",
-    "note": ""
+    "status": "verified",
+    "note": "Đáp án tham khảo cũ tô D; đã đính chính thành B theo giáo trình (vấn đề cơ bản nhất để bình đẳng thực sự là xóa bỏ dần sự chênh lệch về mọi mặt giữa các dân tộc)."
    },
    {
     "id": "hk203_13h_q39",
@@ -1933,7 +1933,7 @@ window.CNXHKH_EXAMS = [
      "D": "Đại diện cho phương thức sản xuất"
     },
     "answer": "A",
-    "explanation": "Đặc trưng tính tổ chức, kỷ luật cao của giai cấp công nhân bắt nguồn trực tiếp từ việc họ gắn liền với nền sản xuất đại công nghiệp.",
+    "explanation": "Chính môi trường sản xuất đại công nghiệp (dây chuyền, máy móc, hiệp tác) rèn luyện cho giai cấp công nhân tính tổ chức, kỷ luật và tác phong công nghiệp.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf; CNXHKH_CuoiKi_HK203.pdf (Câu 39, tr. 7)",
     "status": "ref",
     "note": ""
@@ -1949,7 +1949,7 @@ window.CNXHKH_EXAMS = [
      "D": "Tính chất, phương thức lao động của giai cấp công nhân"
     },
     "answer": "D",
-    "explanation": "Cuộc cách mạng công nghiệp 4.0 đang làm thay đổi sâu sắc tính chất và phương thức lao động (trí tuệ hóa, tự động hóa) của giai cấp công nhân.",
+    "explanation": "Cách mạng công nghiệp lần thứ tư tác động sâu sắc nhất đến tính chất và phương thức lao động của giai cấp công nhân (tự động hóa, trí tuệ hóa).",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf; CNXHKH_CuoiKi_HK203.pdf (Câu 40, tr. 7)",
     "status": "ref",
     "note": ""
@@ -1977,7 +1977,7 @@ window.CNXHKH_EXAMS = [
      "D": "Thực tiễn cách mạng tháng 10 Nga thực tiễn xây dựng Chủ nghĩa Xã hội ở Nga"
     },
     "answer": "D",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án D (“Thực tiễn cách mạng tháng 10 Nga thực tiễn xây dựng Chủ nghĩa Xã hội ở Nga”) là đáp án phù hợp nhất.",
+    "explanation": "V.I.Lênin bổ sung và phát triển lý luận thời kỳ quá độ trên cơ sở tổng kết thực tiễn Cách mạng Tháng Mười Nga và công cuộc xây dựng CNXH ở Nga.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 1, tr. 8)",
     "status": "ref",
     "note": ""
@@ -1985,15 +1985,15 @@ window.CNXHKH_EXAMS = [
    {
     "id": "hk203_16h_q2",
     "num": 2,
-    "question": "Khi phân tích vấn đề gì Mác khẳng định rằng giữa xã hội tư bản chủ nghĩa và xã hội cộng sản chủ nghĩa là một thời kỳ cải biến cách mạng từ xã hội này sang xã hội kiA. Thích ứng với thời kỳ ấy là một thời kỳ quá độ chính trị",
+    "question": "Khi phân tích vấn đề gì Mác khẳng định rằng giữa xã hội tư bản chủ nghĩa và xã hội cộng sản chủ nghĩa là một thời kỳ cải biến cách mạng từ xã hội này sang xã hội kia. Thích ứng với thời kỳ ấy là một thời kỳ quá độ chính trị",
     "options": {
      "A": "Vai trò của các giai cấp đối với sự phát triển của xã hội loài người",
-     "B": "Mâu thuẫn cơ bản của xã hội tư bản và trưng của xã hội cộng sản",
+     "B": "Mâu thuẫn cơ bản của xã hội tư bản và đặc trưng của xã hội cộng sản",
      "C": "Tiến trình lịch sử phát triển của các phương thức sản xuất",
      "D": "Phong trào đấu tranh của giai cấp công nhân chống lại giai cấp tư sản"
     },
     "answer": "C",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án C (“Tiến trình lịch sử phát triển của các phương thức sản xuất”) là đáp án phù hợp nhất.",
+    "explanation": "Mác rút ra kết luận về thời kỳ quá độ chính trị khi phân tích tiến trình lịch sử phát triển và thay thế lẫn nhau của các phương thức sản xuất.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 2, tr. 8)",
     "status": "ref",
     "note": ""
@@ -2009,7 +2009,7 @@ window.CNXHKH_EXAMS = [
      "D": "Giai cấp tư sản đã bị thủ tiêu hoàn toàn"
     },
     "answer": "C",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án C (“Giai cấp công nhân đã trở thành giai cấp cầm quyền”) là đáp án phù hợp nhất.",
+    "explanation": "Điểm mới về chính trị của đấu tranh giai cấp trong thời kỳ quá độ là giai cấp công nhân đã giành được chính quyền và trở thành giai cấp cầm quyền.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 3, tr. 8)",
     "status": "ref",
     "note": ""
@@ -2025,7 +2025,7 @@ window.CNXHKH_EXAMS = [
      "D": "Giai cấp nông dân"
     },
     "answer": "A",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án A (“Giai cấp công nhân”) là đáp án phù hợp nhất.",
+    "explanation": "C.Mác và Ph.Ăngghen khẳng định giai cấp công nhân (vô sản) là sản phẩm trực tiếp của bản thân nền đại công nghiệp.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 4, tr. 8)",
     "status": "ref",
     "note": ""
@@ -2033,15 +2033,15 @@ window.CNXHKH_EXAMS = [
    {
     "id": "hk203_16h_q5",
     "num": 5,
-    "question": "Trong nền dân chủ tư sản nhiều yêu cầu về quyền công dân quyền con người được ghi nhận về mặt pháp lý nhiều khát vọng về tự do được pháp luật thừa nhận. vậy tại sao trong xã hội tư bản chủ nghĩa đại đa số người lao động trong không thể sử dụng được những quyền dân chủ đã được pháp luật ghi nhận đó?",
+    "question": "Trong nền dân chủ tư sản nhiều yêu cầu về quyền công dân quyền con người được ghi nhận về mặt pháp lý nhiều khát vọng về tự do được pháp luật thừa nhận. vậy tại sao trong xã hội tư bản chủ nghĩa đại đa số người lao động không thể sử dụng được những quyền dân chủ đã được pháp luật ghi nhận đó?",
     "options": {
      "A": "Vì phụ thuộc vào điều kiện tự nhiên đặc điểm văn hóa xã hội của quốc gia",
      "B": "Vì trình độ nhận thức của con người lao động còn ở những mức độ nhất định",
      "C": "Vì các quyền công dân quyền con người khát vọng tự do mặc dù đã được ghi nhận về mặt pháp lý nhưng chưa được thực hiện một cách triệt để",
-     "D": "Do phải chịu một hệ thống ràng buộc khi trước hết là những ràng buộc về kinh tế được xác lập trên cơ sở chế độ tư hữu"
+     "D": "Do phải chịu một hệ thống ràng buộc mà trước hết là những ràng buộc về kinh tế được xác lập trên cơ sở chế độ tư hữu"
     },
     "answer": "D",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án D (“Do phải chịu một hệ thống ràng buộc khi trước hết là những ràng buộc về kinh tế được xác lập trên cơ sở chế độ tư hữu”) là đáp án phù hợp nhất.",
+    "explanation": "Trong CNTB, người lao động khó thực thi trọn vẹn các quyền dân chủ pháp lý vì bị ràng buộc về kinh tế bắt nguồn từ chế độ tư hữu tư bản chủ nghĩa.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 5, tr. 9)",
     "status": "ref",
     "note": ""
@@ -2049,7 +2049,7 @@ window.CNXHKH_EXAMS = [
    {
     "id": "hk203_16h_q6",
     "num": 6,
-    "question": "Chọn phương án SAI Lý giải vì sao Lênin cho rằng Chủ nghĩa xã hội không tưởng phê phán chỉ là một hộp nước xã hội chủ nghĩa không tưởng - phê phán",
+    "question": "Chọn phương án SAI Lý giải vì sao Lênin cho rằng Chủ nghĩa xã hội không tưởng phê phán chỉ là một học thuyết xã hội chủ nghĩa không tưởng – phê phán",
     "options": {
      "A": "Không giải thích được bản chất làm thuê của chế độ tư bản",
      "B": "Không phát hiện ra được quy luật phát triển của chế độ tư bản",
@@ -2057,7 +2057,7 @@ window.CNXHKH_EXAMS = [
      "D": "Không thấy được mâu thuẫn trong xã hội lúc bấy giờ"
     },
     "answer": "D",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án D (“Không thấy được mâu thuẫn trong xã hội lúc bấy giờ”) là đáp án phù hợp nhất.",
+    "explanation": "Các nhà XHCN không tưởng phê phán đã nhìn thấy và lên án sâu sắc mâu thuẫn, bất công trong xã hội lúc bấy giờ; do đó D là phát biểu sai.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 6, tr. 9)",
     "status": "ref",
     "note": ""
@@ -2073,7 +2073,7 @@ window.CNXHKH_EXAMS = [
      "D": "Khi người dân được nói lên tiếng nói của mình"
     },
     "answer": "C",
-    "explanation": "Với tư cách là quyền lợi, nhân dân thực sự được hưởng quyền làm chủ khi xã hội tạo mọi điều kiện để họ phát huy quyền làm chủ của mình.",
+    "explanation": "Với tư cách quyền lợi, người dân chỉ thực sự được hưởng quyền làm chủ khi xã hội tạo mọi điều kiện để họ phát huy quyền làm chủ của mình.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 7, tr. 9)",
     "status": "verified",
     "note": "Tệp đáp án tham khảo không tô đáp án câu này; đã kiểm chứng theo tài liệu môn học."
@@ -2081,7 +2081,7 @@ window.CNXHKH_EXAMS = [
    {
     "id": "hk203_16h_q8",
     "num": 8,
-    "question": "Nguồn gốc của giá trị thặng dư và sự bóc lột của giai cấp tư sản nói lên điều gì giữa hai giai cấp đối lập nhau trong xã hội tư bản chủ nghĩa lúc mấy giờ",
+    "question": "Nguồn gốc của giá trị thặng dư và sự bóc lột của giai cấp tư sản nói lên điều gì giữa hai giai cấp đối lập nhau trong xã hội tư bản chủ nghĩa lúc bấy giờ",
     "options": {
      "A": "Yêu cầu tất yếu đối với một nền sản xuất",
      "B": "Tính tất yếu của đời sống xã hội",
@@ -2089,7 +2089,7 @@ window.CNXHKH_EXAMS = [
      "D": "Tính chất đối kháng không thể điều hòa"
     },
     "answer": "D",
-    "explanation": "Giá trị thặng dư và sự giàu có của giai cấp tư sản bắt nguồn từ lao động sống (phần lao động không được trả công) của giai cấp công nhân.",
+    "explanation": "Sự bóc lột giá trị thặng dư phản ánh mâu thuẫn đối kháng không thể điều hòa giữa giai cấp tư sản và giai cấp vô sản trong xã hội tư bản.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 8, tr. 9)",
     "status": "ref",
     "note": ""
@@ -2101,11 +2101,11 @@ window.CNXHKH_EXAMS = [
     "options": {
      "A": "Còn tồn tại nền kinh tế nhiều thành phần trong đó có thành phần đối lập",
      "B": "Còn tồn tại nhiều tư tưởng nét văn hóa trái ngược nhau",
-     "C": "Thực hiện nguyên tắc phân phối làm theo năng lực hướng theo nhu cầu",
+     "C": "Thực hiện nguyên tắc phân phối làm theo năng lực hưởng theo nhu cầu",
      "D": "Còn tồn tại nhiều giai cấp, tầng lớp xã hội vừa hợp tác vừa đấu tranh với nhau"
     },
     "answer": "A",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án A (“Còn tồn tại nền kinh tế nhiều thành phần trong đó có thành phần đối lập”) là đáp án phù hợp nhất.",
+    "explanation": "Đặc điểm kinh tế cơ bản của thời kỳ quá độ là sự tồn tại của nền kinh tế nhiều thành phần, trong đó có những thành phần đối lập nhau.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 9, tr. 9)",
     "status": "ref",
     "note": ""
@@ -2121,7 +2121,7 @@ window.CNXHKH_EXAMS = [
      "D": "Chính trị và xã hội"
     },
     "answer": "B",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án B (“Kinh tế và chính trị”) là đáp án phù hợp nhất.",
+    "explanation": "Kinh tế và chính trị là hai lĩnh vực nền tảng, quyết định trực tiếp quyền làm chủ thực chất của người dân trong xã hội.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 10, tr. 9)",
     "status": "ref",
     "note": ""
@@ -2137,7 +2137,7 @@ window.CNXHKH_EXAMS = [
      "D": "Các dân tộc hoàn toàn bình đẳng"
     },
     "answer": "A",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án A (“Các dân tộc được quyền tự do”) là đáp án phù hợp nhất.",
+    "explanation": "Ba nội dung Cương lĩnh dân tộc của Lênin là: hoàn toàn bình đẳng, được quyền tự quyết, liên hiệp công nhân tất cả các dân tộc (không có “quyền tự do”).",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 11, tr. 10)",
     "status": "ref",
     "note": ""
@@ -2150,10 +2150,10 @@ window.CNXHKH_EXAMS = [
      "A": "Do nhân dân lao động không chịu được sự áp bức bóc lột của giai cấp thống trị",
      "B": "Do sự không phù hợp về điều kiện tự nhiên kinh tế xã hội giữa các khu vực trong mỗi quốc gia",
      "C": "Do sự chín muồi của ý thức dân tộc sự thức tỉnh về quyền sống của mình",
-     "D": "Nhà sử tác động chính trị từ các đế quốc bên ngoài muốn chia rẽ dân tộc"
+     "D": "Do sự tác động chính trị từ các đế quốc bên ngoài muốn chia rẽ dân tộc"
     },
     "answer": "C",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án C (“Do sự chín muồi của ý thức dân tộc sự thức tỉnh về quyền sống của mình”) là đáp án phù hợp nhất.",
+    "explanation": "Xu hướng thứ nhất (tách ra lập quốc gia dân tộc độc lập) xuất phát từ sự chín muồi của ý thức dân tộc và ý thức về quyền sống của mỗi dân tộc.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 12, tr. 10)",
     "status": "ref",
     "note": ""
@@ -2161,7 +2161,7 @@ window.CNXHKH_EXAMS = [
    {
     "id": "hk203_16h_q13",
     "num": 13,
-    "question": "Chọn phương án sai về phát minh vào cuối thế kỷ XVIII đầu thế kỷ XIX, đã tạo ra bước đột phá có tính cách mạng trong lĩnh vực khoa học tự nhiên lúc mấy giờ",
+    "question": "Chọn phương án sai về phát minh vào cuối thế kỷ XVIII đầu thế kỷ XIX, đã tạo ra bước đột phá có tính cách mạng trong lĩnh vực khoa học tự nhiên lúc bấy giờ",
     "options": {
      "A": "Học thuyết tiến hóa",
      "B": "Thuyết tương đối",
@@ -2169,7 +2169,7 @@ window.CNXHKH_EXAMS = [
      "D": "Học thuyết tế bào"
     },
     "answer": "B",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án B (“Thuyết tương đối”) là đáp án phù hợp nhất.",
+    "explanation": "Ba phát minh khoa học tự nhiên đầu thế kỷ XIX là học thuyết tiến hóa, định luật bảo toàn năng lượng và học thuyết tế bào; Thuyết tương đối ra đời đầu thế kỷ XX.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 13, tr. 10)",
     "status": "ref",
     "note": ""
@@ -2185,7 +2185,7 @@ window.CNXHKH_EXAMS = [
      "D": "Sứ mệnh lịch sử thế giới của giai cấp công nhân"
     },
     "answer": "D",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án D (“Sứ mệnh lịch sử thế giới của giai cấp công nhân”) là đáp án phù hợp nhất.",
+    "explanation": "Sứ mệnh lịch sử thế giới của giai cấp công nhân là phạm trù trung tâm, nguyên lý xuất phát của chủ nghĩa xã hội khoa học.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 14, tr. 10)",
     "status": "ref",
     "note": ""
@@ -2196,12 +2196,12 @@ window.CNXHKH_EXAMS = [
     "question": "Nền dân chủ tư sản là nền dân chủ tiến bộ trong lịch sử. Tại sao nền dân chủ đó vẫn phải bị thay thế bằng nền dân chủ xã hội chủ nghĩa",
     "options": {
      "A": "Hạn chế thuộc về bản chất của chủ nghĩa tư bản",
-     "B": "Tham khảo đấu tranh của nhân dân lao động",
+     "B": "Do sự đấu tranh của nhân dân lao động",
      "C": "Vì nền dân chủ tư sản chưa thực hiện một cách đầy đủ",
      "D": "Vì phạm vi tác động của quyền làm chủ chưa toàn diện"
     },
     "answer": "A",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án A (“Hạn chế thuộc về bản chất của chủ nghĩa tư bản”) là đáp án phù hợp nhất.",
+    "explanation": "Dân chủ tư sản vẫn phải được thay thế vì những hạn chế căn bản xuất phát từ chính bản chất bóc lột của chế độ tư bản chủ nghĩa.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 15, tr. 10)",
     "status": "ref",
     "note": ""
@@ -2214,10 +2214,10 @@ window.CNXHKH_EXAMS = [
      "A": "Xây dựng cơ sở vật chất kỹ thuật",
      "B": "Đấu tranh giành chính quyền",
      "C": "Phát triển kinh tế xã hội",
-     "D": "Cái biến cách mạng"
+     "D": "Cải biến cách mạng"
     },
     "answer": "D",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án D (“Cái biến cách mạng”) là đáp án phù hợp nhất.",
+    "explanation": "Thực chất của thời kỳ quá độ lên CNXH là thời kỳ cải biến cách mạng sâu sắc, toàn diện từ xã hội cũ sang xã hội xã hội chủ nghĩa.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 16, tr. 10)",
     "status": "ref",
     "note": ""
@@ -2233,7 +2233,7 @@ window.CNXHKH_EXAMS = [
      "D": "Xây dựng xã hội mới"
     },
     "answer": "B",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án B (“Nền chuyên chính vô sản”) là đáp án phù hợp nhất.",
+    "explanation": "Về bản chất chính trị, thời kỳ quá độ lên CNXH gắn với việc thiết lập và tăng cường nền chuyên chính vô sản.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 17, tr. 10)",
     "status": "ref",
     "note": ""
@@ -2249,7 +2249,7 @@ window.CNXHKH_EXAMS = [
      "D": "Điều kiện tự nhiên"
     },
     "answer": "B",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án B (“Phương thức sản xuất”) là đáp án phù hợp nhất.",
+    "explanation": "Theo chủ nghĩa Mác – Lênin, sự biến đổi của phương thức sản xuất là nguyên nhân quyết định sự biến đổi của cộng đồng dân tộc.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 18, tr. 10)",
     "status": "ref",
     "note": ""
@@ -2259,13 +2259,13 @@ window.CNXHKH_EXAMS = [
     "num": 19,
     "question": "Chọn phương án sai về các đặc điểm nổi bật của dân tộc việt nam",
     "options": {
-     "A": "Các dân tộc ở Việt Nam có trình độ phát triển động đều",
+     "A": "Các dân tộc ở Việt Nam có trình độ phát triển đồng đều",
      "B": "Có tinh thần đoàn kết gắn bó lâu đời và bản sắc văn hóa riêng",
      "C": "Có sự chênh lệch về dân số giữa các tộc người",
      "D": "Các dân tộc cư trú xen kẽ nhau"
     },
     "answer": "A",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án A (“Các dân tộc ở Việt Nam có trình độ phát triển động đều”) là đáp án phù hợp nhất.",
+    "explanation": "Các dân tộc Việt Nam còn có sự chênh lệch đáng kể về trình độ phát triển KT–XH, không hề đồng đều; do đó A là đáp án sai.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 19, tr. 11)",
     "status": "ref",
     "note": ""
@@ -2281,7 +2281,7 @@ window.CNXHKH_EXAMS = [
      "D": "Nguyên tắc"
     },
     "answer": "B",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án B (“Giá trị xã hội”) là đáp án phù hợp nhất.",
+    "explanation": "Với tư cách một giá trị xã hội (khát vọng tự do, làm chủ của con người), dân chủ là phạm trù vĩnh viễn gắn liền với lịch sử nhân loại.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 20, tr. 11)",
     "status": "ref",
     "note": ""
@@ -2294,10 +2294,10 @@ window.CNXHKH_EXAMS = [
      "A": "Phong trào cách mạng của giai cấp công nhân đã có sự lãnh đạo của đảng",
      "B": "Giai cấp công nhân được trang bị lý luận khoa học dẫn đường",
      "C": "Giai cấp công nhân đã trở thành lực lượng chính trị độc lập",
-     "D": "Giai cấp công nhân không thể chịu được nửa sự thống trị của giai cấp tư sản"
+     "D": "Giai cấp công nhân không thể chịu được nữa sự thống trị của giai cấp tư sản"
     },
     "answer": "C",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án C (“Giai cấp công nhân đã trở thành lực lượng chính trị độc lập”) là đáp án phù hợp nhất.",
+    "explanation": "Các phong trào công nhân lớn giai đoạn 1830–1840 (Li-on, Hiến chương, Xi-lê-di) đánh dấu giai cấp công nhân đã bước lên vũ đài như một lực lượng chính trị độc lập.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 21, tr. 11)",
     "status": "ref",
     "note": ""
@@ -2313,7 +2313,7 @@ window.CNXHKH_EXAMS = [
      "D": "Hệ tư tưởng đức"
     },
     "answer": "A",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án A (“Tuyên ngôn của Đảng Cộng sản”) là đáp án phù hợp nhất.",
+    "explanation": "Sự ra đời của chủ nghĩa xã hội khoa học được đánh dấu bằng tác phẩm “Tuyên ngôn của Đảng Cộng sản” xuất bản tháng 2/1848.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 22, tr. 11)",
     "status": "ref",
     "note": ""
@@ -2329,7 +2329,7 @@ window.CNXHKH_EXAMS = [
      "D": "Mâu thuẫn giữa giai cấp vô sản và giai cấp tư sản trong quá trình sản xuất"
     },
     "answer": "C",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án C (“Mâu thuẫn giữa lực lượng sản xuất mang tính chất xã hội với quan hệ sản xuất dựa trên chế độ chiếm hữu tư nhân tư bản chủ nghĩa về tư liệu sản xuất”) là đáp án phù hợp nhất.",
+    "explanation": "Nguyên nhân sâu xa của cuộc đấu tranh giữa giai cấp vô sản và tư sản là mâu thuẫn giữa LLSX mang tính xã hội hóa cao với QHSX tư hữu TBCN.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 23, tr. 11)",
     "status": "ref",
     "note": ""
@@ -2337,7 +2337,7 @@ window.CNXHKH_EXAMS = [
    {
     "id": "hk203_16h_q24",
     "num": 24,
-    "question": "Sự thất bại của phong trào đấu tranh từ những năm 30 đến những năm 40 của thế kỷ xix đặt ra vấn đề gì đối với giai cấp công nhân lúc mấy giờ",
+    "question": "Sự thất bại của phong trào đấu tranh từ những năm 30 đến những năm 40 của thế kỷ xix đặt ra vấn đề gì đối với giai cấp công nhân lúc bấy giờ",
     "options": {
      "A": "Phải có lý luận soi đường và cương lĩnh chính trị cho giai cấp công nhân",
      "B": "Giai cấp công nhân phải rút ra những bài học kinh nghiệm sau mỗi lần thất bại",
@@ -2345,7 +2345,7 @@ window.CNXHKH_EXAMS = [
      "D": "Giai cấp công nhân phải xác định đúng kẻ thù và đợi thời cơ cách mạng đến"
     },
     "answer": "A",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án A (“Phải có lý luận soi đường và cương lĩnh chính trị cho giai cấp công nhân”) là đáp án phù hợp nhất.",
+    "explanation": "Thất bại của các phong trào đấu tranh tự phát những năm 1830–1840 đặt ra yêu cầu cấp bách phải có lý luận khoa học soi đường và cương lĩnh chính trị.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 24, tr. 11)",
     "status": "ref",
     "note": ""
@@ -2361,7 +2361,7 @@ window.CNXHKH_EXAMS = [
      "D": "Từ những nước đã trải qua chủ nghĩa tư bản với nền công nghiệp hiện đại"
     },
     "answer": "D",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án D (“Từ những nước đã trải qua chủ nghĩa tư bản với nền công nghiệp hiện đại”) là đáp án phù hợp nhất.",
+    "explanation": "Theo dự báo cổ điển của các nhà kinh điển, chủ nghĩa xã hội trước hết được hình dung ra đời ở những nước đã trải qua CNTB phát triển với đại công nghiệp hiện đại.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 25, tr. 12)",
     "status": "ref",
     "note": ""
@@ -2371,13 +2371,13 @@ window.CNXHKH_EXAMS = [
     "num": 26,
     "question": "Theo nghĩa rộng với tư cách là quốc gia dân tộc, sự ra đời của dân tộc ở các nước phương đông và các nước phương tây khác nhau ở chỗ nào",
     "options": {
-     "A": "Ở quá trình dân tộc ra đời trước mặt sau sự ra đời chủ nghĩa tư bản",
+     "A": "Ở quá trình dân tộc ra đời trước hay sau sự ra đời của chủ nghĩa tư bản",
      "B": "Cách tiếp cận và tiêu chí hiểu về vấn đề dân tộc và sự khác nhau",
      "C": "Số lượng và quy mô về dân tộc ở phương đông và phương tây",
-     "D": "Ở ấp tiếp cận phân loại và quy mô của dân tộc"
+     "D": "Ở cách tiếp cận phân loại và quy mô của dân tộc"
     },
     "answer": "A",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án A (“Ở quá trình dân tộc ra đời trước mặt sau sự ra đời chủ nghĩa tư bản”) là đáp án phù hợp nhất.",
+    "explanation": "Khác biệt lớn nhất là ở phương Tây dân tộc ra đời gắn với sự xác lập CNTB, còn ở phương Đông nhiều dân tộc hình thành từ trước khi CNTB ra đời.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 26, tr. 12)",
     "status": "ref",
     "note": ""
@@ -2392,11 +2392,11 @@ window.CNXHKH_EXAMS = [
      "C": "Số lượng và quy mô của giai cấp công nhân",
      "D": "Đảng Cộng sản"
     },
-    "answer": "A",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án A (“Ý thức giác ngộ của giai cấp công nhân”) là đáp án phù hợp nhất.",
+    "answer": "D",
+    "explanation": "Theo giáo trình CNXHKH, Đảng Cộng sản là nhân tố chủ quan quan trọng nhất bảo đảm giai cấp công nhân thực hiện thắng lợi sứ mệnh lịch sử.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 27, tr. 12)",
-    "status": "ref",
-    "note": ""
+    "status": "verified",
+    "note": "Đáp án tham khảo cũ tô A; đã đính chính thành D theo giáo trình (“Đảng Cộng sản là nhân tố chủ quan quan trọng nhất…”)."
    },
    {
     "id": "hk203_16h_q28",
@@ -2409,7 +2409,7 @@ window.CNXHKH_EXAMS = [
      "D": "Vì sản xuất không được mùa"
     },
     "answer": "C",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án C (“Vì không có tư liệu sản xuất”) là đáp án phù hợp nhất.",
+    "explanation": "Trong QHSX tư bản chủ nghĩa, giai cấp vô sản giữ địa vị người làm thuê vì họ không có (hoặc về cơ bản không có) tư liệu sản xuất.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 28, tr. 12)",
     "status": "ref",
     "note": ""
@@ -2425,7 +2425,7 @@ window.CNXHKH_EXAMS = [
      "D": "Cộng đồng về ngôn ngữ"
     },
     "answer": "A",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án A (“Ý thức tự giác tộc người”) là đáp án phù hợp nhất.",
+    "explanation": "Trong ba đặc trưng của cộng đồng tộc người (ngôn ngữ, văn hóa, ý thức tự giác tộc người), ý thức tự giác tộc người là tiêu chí quan trọng nhất.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 29, tr. 12)",
     "status": "ref",
     "note": ""
@@ -2441,7 +2441,7 @@ window.CNXHKH_EXAMS = [
      "D": "Quá độ khách quan và quá độ chủ quan"
     },
     "answer": "C",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án C (“Quá độ trực tiếp và quá độ gián tiếp”) là đáp án phù hợp nhất.",
+    "explanation": "Lý luận Mác – Lênin phân biệt hai hình thức quá độ lên CNCS là quá độ trực tiếp (từ CNTB phát triển) và quá độ gián tiếp (bỏ qua CNTB).",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 30, tr. 12)",
     "status": "ref",
     "note": ""
@@ -2454,13 +2454,13 @@ window.CNXHKH_EXAMS = [
      "A": "Mâu thuẫn cơ bản của phương thức sản xuất tư bản chủ nghĩa",
      "B": "Nguồn gốc sinh ra giá trị thặng dư trong xã hội tư bản chủ nghĩa",
      "C": "Các kiểu của cuộc đấu tranh giai cấp trong xã hội tư bản chủ nghĩa",
-     "D": "Tiền đề dẫn đến những cuộc khủng hoảng trong phương thức sản xuất tư bản chủ nghĩa 13"
+     "D": "Tiền đề dẫn đến những cuộc khủng hoảng trong phương thức sản xuất tư bản chủ nghĩa"
     },
-    "answer": "B",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án B (“Nguồn gốc sinh ra giá trị thặng dư trong xã hội tư bản chủ nghĩa”) là đáp án phù hợp nhất.",
+    "answer": "A",
+    "explanation": "Mâu thuẫn giữa LLSX xã hội hóa ngày càng cao với chế độ chiếm hữu tư nhân TBCN là mâu thuẫn cơ bản của phương thức sản xuất tư bản chủ nghĩa.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 31, tr. 12)",
-    "status": "ref",
-    "note": ""
+    "status": "verified",
+    "note": "Đáp án tham khảo cũ tô B; đã đính chính thành A theo giáo trình (đây là mâu thuẫn cơ bản của PTSX tư bản chủ nghĩa)."
    },
    {
     "id": "hk203_16h_q32",
@@ -2473,7 +2473,7 @@ window.CNXHKH_EXAMS = [
      "D": "Cộng đồng dân cư muốn tách ra để hình thành cộng đồng dân tộc độc lập"
     },
     "answer": "D",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án D (“Cộng đồng dân cư muốn tách ra để hình thành cộng đồng dân tộc độc lập”) là đáp án phù hợp nhất.",
+    "explanation": "Phong trào giải phóng dân tộc thể hiện rõ xu hướng thứ nhất: cộng đồng dân cư muốn tách ra khỏi ách áp bức để lập cộng đồng dân tộc độc lập.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 32, tr. 13)",
     "status": "ref",
     "note": ""
@@ -2489,7 +2489,7 @@ window.CNXHKH_EXAMS = [
      "D": "Trình độ phát triển kinh tế"
     },
     "answer": "D",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án D (“Trình độ phát triển kinh tế”) là đáp án phù hợp nhất.",
+    "explanation": "Khác biệt về chất giữa dân chủ XHCN và dân chủ tư sản dựa vào bản chất giai cấp, bản chất nhà nước và cơ chế chính trị, không dựa vào trình độ phát triển kinh tế.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 33, tr. 13)",
     "status": "ref",
     "note": ""
@@ -2505,7 +2505,7 @@ window.CNXHKH_EXAMS = [
      "D": "Có khả năng tập hợp quần chúng cùng với mình làm cuộc cách mạng xã hội"
     },
     "answer": "B",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án B (“Họ đại biểu cho lực lượng sản xuất hiện đại phương thức sản xuất tiên tiến”) là đáp án phù hợp nhất.",
+    "explanation": "Đặc tính cách mạng triệt để của giai cấp công nhân bắt nguồn từ việc họ đại biểu cho lực lượng sản xuất hiện đại và phương thức sản xuất tiên tiến.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 34, tr. 13)",
     "status": "ref",
     "note": ""
@@ -2521,7 +2521,7 @@ window.CNXHKH_EXAMS = [
      "D": "Học thuyết về sứ mệnh lịch sử toàn thế giới của giai cấp công nhân"
     },
     "answer": "C",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án C (“Phép biện chứng duy vật”) là đáp án phù hợp nhất.",
+    "explanation": "Ba phát kiến vĩ đại là CNDV lịch sử, học thuyết giá trị thặng dư và sứ mệnh lịch sử GCCN; phép biện chứng duy vật không nằm trong 3 phát kiến này.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 35, tr. 13)",
     "status": "ref",
     "note": ""
@@ -2529,18 +2529,18 @@ window.CNXHKH_EXAMS = [
    {
     "id": "hk203_16h_q36",
     "num": 36,
-    "question": "Trong tiến trình phát triển của lịch sử dân chủ xuất hiện mang nha mầm nóng từ chế độ xã hội nào",
+    "question": "Trong tiến trình phát triển của lịch sử dân chủ xuất hiện manh nha, mầm mống từ chế độ xã hội nào",
     "options": {
      "A": "Cộng sản nguyên thủy",
      "B": "Tư bản chủ nghĩa",
      "C": "Phong kiến",
      "D": "Chiếm hữu nô lệ"
     },
-    "answer": "B",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án B (“Tư bản chủ nghĩa”) là đáp án phù hợp nhất.",
+    "answer": "A",
+    "explanation": "Hình thức dân chủ sơ khai đầu tiên (dân chủ nguyên thủy / dân chủ quân sự) manh nha từ xã hội cộng sản nguyên thủy.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 36, tr. 13)",
-    "status": "ref",
-    "note": ""
+    "status": "verified",
+    "note": "Đáp án tham khảo cũ tô B; đã đính chính thành A theo giáo trình (dân chủ sơ khai manh nha từ xã hội cộng sản nguyên thủy)."
    },
    {
     "id": "hk203_16h_q37",
@@ -2550,10 +2550,10 @@ window.CNXHKH_EXAMS = [
      "A": "Chủ nghĩa Mác - Lênin",
      "B": "Hệ tư tưởng của một giai cấp trong xã hội",
      "C": "Học thuyết về đấu tranh của các giai cấp tầng lớp trong xã hội",
-     "D": "Một trong ba bộ phận hợp thành chủ nghĩa mác lênin"
+     "D": "Một trong ba bộ phận hợp thành chủ nghĩa Mác – Lênin"
     },
     "answer": "D",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án D (“Một trong ba bộ phận hợp thành chủ nghĩa mác lênin”) là đáp án phù hợp nhất.",
+    "explanation": "Theo nghĩa hẹp, CNXHKH là một trong ba bộ phận hợp thành chủ nghĩa Mác – Lênin (bên cạnh Triết học và Kinh tế chính trị).",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 37, tr. 13)",
     "status": "ref",
     "note": ""
@@ -2569,7 +2569,7 @@ window.CNXHKH_EXAMS = [
      "D": "Các tổ chức đảng cộng sản lãnh đạo phong trào cách mạng"
     },
     "answer": "C",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án C (“Địa vị kinh tế và chính trị xã hội của giai cấp công nhân”) là đáp án phù hợp nhất.",
+    "explanation": "Địa vị kinh tế và chính trị – xã hội là điều kiện khách quan, không phải nhân tố chủ quan; do đó phương án C sai.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 38, tr. 13)",
     "status": "ref",
     "note": ""
@@ -2585,7 +2585,7 @@ window.CNXHKH_EXAMS = [
      "D": "Cơ sở kinh tế là chế độ công hữu về các tư liệu sản xuất chủ yếu"
     },
     "answer": "A",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án A (“Đa nguyên về chính trị đa đảng đối lập”) là đáp án phù hợp nhất.",
+    "explanation": "Nền dân chủ XHCN thực hiện cơ chế nhất nguyên chính trị dưới sự lãnh đạo của Đảng Cộng sản, không chấp nhận đa nguyên chính trị, đa đảng đối lập.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 39, tr. 14)",
     "status": "ref",
     "note": ""
@@ -2601,7 +2601,7 @@ window.CNXHKH_EXAMS = [
      "D": "Tự quyết về chính trị"
     },
     "answer": "D",
-    "explanation": "Trong các nội dung của quyền dân tộc tự quyết, quyền tự quyết về chính trị được coi là nội dung cơ bản và quan trọng nhất.",
+    "explanation": "Trong các nội dung của quyền dân tộc tự quyết, quyền tự quyết về chính trị là nội dung cơ bản và tiên quyết nhất.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 40, tr. 14)",
     "status": "ref",
     "note": ""
@@ -2614,7 +2614,7 @@ window.CNXHKH_EXAMS = [
   "shortName": "HK203 · Kiểm tra lại · 01/09/2021",
   "kind": "exam",
   "totalOriginal": 40,
-  "verifiedCount": 40,
+  "verifiedCount": 39,
   "sourceFiles": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf",
   "sourceNote": "Đủ 40/40 câu có đáp án tham khảo màu xanh trong tệp gốc (có dòng lưu ý “chỉ mang tính tham khảo”). Đã sửa nhận dạng “Cầu 38” thành “Câu 38”.",
   "questions": [
@@ -2629,7 +2629,7 @@ window.CNXHKH_EXAMS = [
      "D": "Từ lập trường dân chủ cách mạng sang lập trường tư sản chủ nghĩa"
     },
     "answer": "B",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án B (“Từ lập trường dân chủ cách mạng sang lập trường cộng sản chủ nghĩa”) là đáp án phù hợp nhất.",
+    "explanation": "Từ 1843 đến 1848, Mác và Ăngghen chuyển biến từ lập trường dân chủ cách mạng sang lập trường cộng sản chủ nghĩa (và từ duy tâm sang duy vật).",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 1, tr. 15)",
     "status": "ref",
     "note": ""
@@ -2645,7 +2645,7 @@ window.CNXHKH_EXAMS = [
      "D": "Triết học Mác Lênin, Kinh tế chính trị Mác – Lênin và Chủ nghĩa xã hội khoa học"
     },
     "answer": "D",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án D (“Triết học Mác Lênin, Kinh tế chính trị Mác – Lênin và Chủ nghĩa xã hội khoa học”) là đáp án phù hợp nhất.",
+    "explanation": "Tính tất yếu thay thế hình thái KT–XH TBCN bằng CSCN được chứng minh đồng bộ trên cả 3 bộ phận: Triết học, Kinh tế chính trị và CNXHKH.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 2, tr. 15)",
     "status": "ref",
     "note": ""
@@ -2661,7 +2661,7 @@ window.CNXHKH_EXAMS = [
      "D": "Công cuộc đổi mới xây dựng là trách nhiệm của dân"
     },
     "answer": "C",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án C (“Lấy dân làm gốc”) là đáp án phù hợp nhất.",
+    "explanation": "Bản chất tốt đẹp của nền dân chủ XHCN ở Việt Nam hiện nay kế thừa và thể hiện rõ tư tưởng “lấy dân làm gốc”.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 3, tr. 15)",
     "status": "ref",
     "note": ""
@@ -2677,7 +2677,7 @@ window.CNXHKH_EXAMS = [
      "D": "Khoa học công nghệ"
     },
     "answer": "C",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án C (“Công nghiệp hóa”) là đáp án phù hợp nhất.",
+    "explanation": "Công nghiệp hóa là cơ sở khách quan thúc đẩy giai cấp công nhân hiện đại tăng trưởng mạnh mẽ cả về số lượng lẫn chất lượng.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 4, tr. 15)",
     "status": "ref",
     "note": ""
@@ -2685,7 +2685,7 @@ window.CNXHKH_EXAMS = [
    {
     "id": "hk203_ktl_q5",
     "num": 5,
-    "question": "“Sự phát triển tự do của mỗi người là điều kiện cho sự phát triển tự do của tất cả mọi người” được Mác và Ăngghen đã nhấn mạng trong “Tuyên ngôn của Đảng Cộng sản” là:",
+    "question": "“Sự phát triển tự do của mỗi người là điều kiện cho sự phát triển tự do của tất cả mọi người” được Mác và Ăngghen đã nhấn mạnh trong “Tuyên ngôn của Đảng Cộng sản” là:",
     "options": {
      "A": "Nhiệm vụ quan trọng của Đảng cộng sản",
      "B": "Mục đích cuối cùng của chủ nghĩa xã hội",
@@ -2693,7 +2693,7 @@ window.CNXHKH_EXAMS = [
      "D": "Lý tưởng và mục tiêu của Đảng cộng sản"
     },
     "answer": "C",
-    "explanation": "Tác phẩm “Tuyên ngôn của Đảng Cộng sản” (2/1848) đánh dấu sự ra đời của CNXHKH và là cương lĩnh chính trị, kim chỉ nam hành động của phong trào công nhân quốc tế.",
+    "explanation": "Câu nói bất hủ trong “Tuyên ngôn của Đảng Cộng sản” khẳng định lý tưởng và mục tiêu nhân văn cao cả của chủ nghĩa cộng sản.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 5, tr. 15)",
     "status": "ref",
     "note": ""
@@ -2709,7 +2709,7 @@ window.CNXHKH_EXAMS = [
      "D": "Quá trình lao động sản xuất của giai cấp công nhân"
     },
     "answer": "A",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án A (“Lập trường, tư tưởng và ý thức chính trị của giai cấp công nhân”) là đáp án phù hợp nhất.",
+    "explanation": "Giáo trình nhấn mạnh chất lượng giai cấp công nhân trước hết thể hiện ở trình độ trưởng thành về lập trường, tư tưởng và ý thức chính trị.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 6, tr. 16)",
     "status": "ref",
     "note": ""
@@ -2725,7 +2725,7 @@ window.CNXHKH_EXAMS = [
      "D": "Quyền liên hiệp giữa các dân tộc"
     },
     "answer": "B",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án B (“Quyền bình đẳng giữa các dân tộc”) là đáp án phù hợp nhất.",
+    "explanation": "Quyền bình đẳng giữa các dân tộc là cơ sở nền tảng để thực hiện quyền dân tộc tự quyết và xây dựng quan hệ hữu nghị, hợp tác.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 7, tr. 16)",
     "status": "ref",
     "note": ""
@@ -2736,12 +2736,12 @@ window.CNXHKH_EXAMS = [
     "question": "Trong sự vận động, phát triển của lịch sử từ chủ nghĩa tư bản lên chủ nghĩa xã hội và chủ nghĩa cộng sản, sứ mệnh lịch sử của giai cấp công nhân chính là:",
     "options": {
      "A": "Giải quyết mâu thuẫn cơ bản về kinh tế và chính trị trong lòng phương thức sản xuất tư bản chủ nghĩa",
-     "B": "Xóa bỏ mọi áp bức, bóc lột của trong chế độ tư bản chủ nghĩa",
+     "B": "Xóa bỏ mọi áp bức, bóc lột trong chế độ tư bản chủ nghĩa",
      "C": "Giải quyết xung đột giữa lực lượng sản xuất và quan hệ sản xuất trong phương thức sản xuất xã hội chủ nghĩa",
-     "D": "Tiến hành cuộc cách mạng nhầm lật đổ sự thống trị của giai cấp tư sản"
+     "D": "Tiến hành cuộc cách mạng nhằm lật đổ sự thống trị của giai cấp tư sản"
     },
     "answer": "A",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án A (“Giải quyết mâu thuẫn cơ bản về kinh tế và chính trị trong lòng phương thức sản xuất tư bản chủ nghĩa”) là đáp án phù hợp nhất.",
+    "explanation": "Sứ mệnh lịch sử của giai cấp công nhân là giải quyết mâu thuẫn cơ bản về kinh tế và chính trị trong lòng phương thức sản xuất tư bản chủ nghĩa.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 8, tr. 16)",
     "status": "ref",
     "note": ""
@@ -2757,7 +2757,7 @@ window.CNXHKH_EXAMS = [
      "D": "Ý thức, trách nhiệm của quần chúng nhân dân"
     },
     "answer": "A",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án A (“Vai trò lãnh đạo duy nhất của Đảng Cộng sản”) là đáp án phù hợp nhất.",
+    "explanation": "Điều kiện tiên quyết bảo đảm nền dân chủ XHCN được thực hiện đúng bản chất là vai trò lãnh đạo duy nhất của Đảng Cộng sản.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 9, tr. 16)",
     "status": "ref",
     "note": ""
@@ -2773,7 +2773,7 @@ window.CNXHKH_EXAMS = [
      "D": "Bản chất chính trị, cơ chế đa nguyên chính trị và tổ chức lãnh đạo"
     },
     "answer": "C",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án C (“Bản chất giai cấp, bản chất nhà nước và cơ chế nhất nguyên chính trị”) là đáp án phù hợp nhất.",
+    "explanation": "Hai nền dân chủ khác nhau về chất ở bản chất giai cấp, bản chất nhà nước và cơ chế nhất nguyên chính trị (so với đa nguyên tư sản).",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 10, tr. 16)",
     "status": "ref",
     "note": ""
@@ -2788,11 +2788,11 @@ window.CNXHKH_EXAMS = [
      "C": "Dân là gốc, dân là chủ, dân làm chủ",
      "D": "Dân biết, dân bàn, dân làm, dân kiểm tra"
     },
-    "answer": "A",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án A (“Dân biết, dân làm, dân bàn, dân kiểm tra”) là đáp án phù hợp nhất.",
+    "answer": "D",
+    "explanation": "Phương châm thực hiện quy chế dân chủ ở Việt Nam theo đúng trình tự văn kiện là: “Dân biết, dân bàn, dân làm, dân kiểm tra”.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 11, tr. 16)",
-    "status": "ref",
-    "note": ""
+    "status": "verified",
+    "note": "Đáp án tham khảo cũ tô A (sai thứ tự); đã đính chính thành D theo giáo trình (“Dân biết, dân bàn, dân làm, dân kiểm tra”)."
    },
    {
     "id": "hk203_ktl_q12",
@@ -2805,7 +2805,7 @@ window.CNXHKH_EXAMS = [
      "D": "Đảng cộng sản lãnh đạo, chính quyền Xô Viết và tổ chức chính trị xã hội"
     },
     "answer": "A",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án A (“Hệ thống của Đảng Bônsêvich lãnh đạo, Nhà nước Xô Viết quản lý và tổ chức công đoàn”) là đáp án phù hợp nhất.",
+    "explanation": "Theo Lênin, hệ thống chuyên chính vô sản ở Nga gồm Đảng Bônsêvich lãnh đạo, Nhà nước Xô Viết quản lý và tổ chức công đoàn.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 12, tr. 17)",
     "status": "ref",
     "note": ""
@@ -2821,7 +2821,7 @@ window.CNXHKH_EXAMS = [
      "D": "Sự thống trị chính trị"
     },
     "answer": "D",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án D (“Sự thống trị chính trị”) là đáp án phù hợp nhất.",
+    "explanation": "Lênin gọi sự lãnh đạo toàn diện xã hội của giai cấp công nhân thông qua Đảng Cộng sản là sự thống trị chính trị của giai cấp công nhân.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 13, tr. 17)",
     "status": "ref",
     "note": ""
@@ -2837,7 +2837,7 @@ window.CNXHKH_EXAMS = [
      "D": "phân phối theo mức độ đóng góp"
     },
     "answer": "C",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án C (“phân phối theo lao động”) là đáp án phù hợp nhất.",
+    "explanation": "Trong thời kỳ quá độ lên CNXH, phân phối theo lao động là hình thức phân phối cơ bản, giữ vai trò chủ đạo.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 14, tr. 17)",
     "status": "ref",
     "note": ""
@@ -2853,7 +2853,7 @@ window.CNXHKH_EXAMS = [
      "D": "Tiến hành đổi mới đất nước năm 1986"
     },
     "answer": "C",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án C (“Cuộc Tổng tuyển cử đầu tiên của nước Việt Nam Dân chủ cộng hòa năm 1946”) là đáp án phù hợp nhất.",
+    "explanation": "Cuộc Tổng tuyển cử đầu tiên ngày 06/01/1946 là lần đầu tiên toàn dân Việt Nam được tự do bỏ phiếu bầu chọn đại biểu vào cơ quan quyền lực nhà nước.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 15, tr. 17)",
     "status": "ref",
     "note": ""
@@ -2868,11 +2868,11 @@ window.CNXHKH_EXAMS = [
      "C": "Hệ thống chính trị xã hội",
      "D": "Các tổ chức chính trị - xã hội"
     },
-    "answer": "B",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án B (“Đảng Cộng sản”) là đáp án phù hợp nhất.",
+    "answer": "A",
+    "explanation": "Giáo trình khẳng định dân chủ XHCN có sự thống nhất biện chứng với pháp luật và được thực hiện thông qua Nhà nước pháp quyền XHCN.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 16, tr. 17)",
-    "status": "ref",
-    "note": ""
+    "status": "verified",
+    "note": "Đáp án tham khảo cũ tô B; đã đính chính thành A theo giáo trình (“dân chủ và pháp luật nằm trong sự thống nhất biện chứng; được thực hiện bằng nhà nước pháp quyền XHCN”)."
    },
    {
     "id": "hk203_ktl_q17",
@@ -2885,7 +2885,7 @@ window.CNXHKH_EXAMS = [
      "D": "Mâu thuẫn giữa giai cấp bóc lột và giai cấp bị bóc lột."
     },
     "answer": "C",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án C (“Xung đột về lợi ích cơ bản giữa giai cấp tư sản và giai cấp công nhân”) là đáp án phù hợp nhất.",
+    "explanation": "Nguyên nhân sâu xa của đấu tranh giai cấp trong xã hội hiện đại là xung đột lợi ích cơ bản giữa giai cấp tư sản và giai cấp công nhân.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 17, tr. 17)",
     "status": "ref",
     "note": ""
@@ -2901,7 +2901,7 @@ window.CNXHKH_EXAMS = [
      "D": "Bản chất kinh tế - chính trị - văn hóa – xã hội"
     },
     "answer": "B",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án B (“Bản chất tư tưởng - văn hóa – xã hội”) là đáp án phù hợp nhất.",
+    "explanation": "Khi xem dân chủ là thành tựu văn hóa và khát vọng sáng tạo, tự do phát triển con người, đó là góc độ bản chất tư tưởng – văn hóa – xã hội.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 18, tr. 17)",
     "status": "ref",
     "note": ""
@@ -2917,7 +2917,7 @@ window.CNXHKH_EXAMS = [
      "D": "Nhiệm vụ của dân chủ xã hội chủ nghĩa"
     },
     "answer": "A",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án A (“Mục tiêu của dân chủ xã hội chủ nghĩa”) là đáp án phù hợp nhất.",
+    "explanation": "Mục tiêu tổng quát của dân chủ XHCN và công cuộc xây dựng CNXH ở Việt Nam là “Dân giàu, nước mạnh, dân chủ, công bằng, văn minh”.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 19, tr. 18)",
     "status": "ref",
     "note": ""
@@ -2929,11 +2929,11 @@ window.CNXHKH_EXAMS = [
     "options": {
      "A": "Bản sắc văn hóa, nét tâm lý đặc thù",
      "B": "Nơi cư trú, lãnh thổ",
-     "C": "Ngôn ngữ và phong tục, tập quán, tính ngưỡng",
+     "C": "Ngôn ngữ và phong tục, tập quán, tín ngưỡng",
      "D": "Mối quan hệ gắn bó về kinh tế giữa các thành viên"
     },
     "answer": "D",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án D (“Mối quan hệ gắn bó về kinh tế giữa các thành viên”) là đáp án phù hợp nhất.",
+    "explanation": "Điểm phân biệt cơ bản nhất giữa dân tộc (quốc gia) với bộ tộc là mối quan hệ gắn bó chặt chẽ về kinh tế trên một thị trường chung.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 20, tr. 18)",
     "status": "ref",
     "note": ""
@@ -2949,7 +2949,7 @@ window.CNXHKH_EXAMS = [
      "D": "Tính tất yếu của thời kỳ quá độ"
     },
     "answer": "C",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án C (“Nội dung của thời kỳ quá độ”) là đáp án phù hợp nhất.",
+    "explanation": "Sự đan xen và đấu tranh giữa “những mảnh” kinh tế TBCN và CSCN phản ánh nội dung kinh tế – xã hội của thời kỳ quá độ.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 21, tr. 18)",
     "status": "ref",
     "note": ""
@@ -2965,7 +2965,7 @@ window.CNXHKH_EXAMS = [
      "D": "Tự quyết về chính trị"
     },
     "answer": "D",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án D (“Tự quyết về chính trị”) là đáp án phù hợp nhất.",
+    "explanation": "Tự quyết về chính trị là nội dung cơ bản và tiên quyết nhất của quyền dân tộc tự quyết.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 22, tr. 18)",
     "status": "ref",
     "note": ""
@@ -2981,7 +2981,7 @@ window.CNXHKH_EXAMS = [
      "D": "Sự phát triển của lực lượng sản xuất và khoa học kỹ thuật hiện đại"
     },
     "answer": "A",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án A (“Sự phát triển của nền đại công nghiệp tư bản chủ nghĩa và trưởng thành của phong trào công nhân”) là đáp án phù hợp nhất.",
+    "explanation": "Tiền đề kinh tế – xã hội cho sự ra đời CNXHKH là sự phát triển của đại công nghiệp TBCN cùng sự trưởng thành của phong trào công nhân.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 23, tr. 18)",
     "status": "ref",
     "note": ""
@@ -2997,7 +2997,7 @@ window.CNXHKH_EXAMS = [
      "D": "Liên minh công nhân, nông dân và tri thức"
     },
     "answer": "B",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án B (“Phong trào cộng sản và công nhân ở nhiều nước”) là đáp án phù hợp nhất.",
+    "explanation": "Phong trào cộng sản và công nhân ở các nước giữ vai trò lực lượng đi đầu trong đấu tranh vì hòa bình, dân sinh, dân chủ và tiến bộ xã hội.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 24, tr. 18)",
     "status": "ref",
     "note": ""
@@ -3013,7 +3013,7 @@ window.CNXHKH_EXAMS = [
      "D": "Nhà nước"
     },
     "answer": "D",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án D (“Nhà nước”) là đáp án phù hợp nhất.",
+    "explanation": "Nhà nước XHCN là công cụ có hiệu lực mạnh mẽ nhất giúp giai cấp công nhân cải tạo xã hội cũ và tổ chức xây dựng xã hội mới.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 25, tr. 18)",
     "status": "ref",
     "note": ""
@@ -3029,7 +3029,7 @@ window.CNXHKH_EXAMS = [
      "D": "Thời kỳ quá độ từ chủ nghĩa tư bản lên chủ nghĩa xã hội"
     },
     "answer": "D",
-    "explanation": "Các nhà kinh điển Mác – Lênin ví thời kỳ quá độ từ CNTB lên CNXH là “những cơn đau đẻ kéo dài” vì tính phức tạp, lâu dài và đan xen cũ – mới.",
+    "explanation": "Các nhà kinh điển Mác – Lênin ví thời kỳ quá độ từ CNTB lên CNXH là “những cơn đau đẻ kéo dài” do tính phức tạp, gay go của cải biến xã hội.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 26, tr. 19)",
     "status": "ref",
     "note": ""
@@ -3044,11 +3044,11 @@ window.CNXHKH_EXAMS = [
      "C": "Giai đoạn đầu của xã hội chủ nghĩa tư bản",
      "D": "Giai đoạn đầu của xã hội cộng sản nguyên thủy"
     },
-    "answer": "B",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án B (“Giai đoạn cuối của xã hội chiếm hữu nô lệ”) là đáp án phù hợp nhất.",
+    "answer": "A",
+    "explanation": "Cần rà soát: đáp án tham khảo gốc tô B (chiếm hữu nô lệ) là sai; theo giáo trình, xu hướng thứ nhất gắn với cuối phong kiến / đầu thời kỳ CNTB.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 27, tr. 19)",
-    "status": "ref",
-    "note": ""
+    "status": "conflict",
+    "note": "Đáp án tham khảo cũ tô B (chiếm hữu nô lệ) là sai; theo giáo trình, xu hướng thứ nhất gắn với giai đoạn cuối phong kiến / đầu CNTB (câu chữ A và C chưa thật chuẩn nên tạm loại khỏi chấm tự động để rà soát)."
    },
    {
     "id": "hk203_ktl_q28",
@@ -3061,7 +3061,7 @@ window.CNXHKH_EXAMS = [
      "D": "Phương diện quyền lực chính trị"
     },
     "answer": "B",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án B (“Phương diện đấu tranh giai cấp”) là đáp án phù hợp nhất.",
+    "explanation": "Mác – Lênin tiếp cận dân chủ trên phương diện quyền lực, chế độ xã hội và tổ chức quản lý xã hội, không coi “đấu tranh giai cấp” là một phương diện định nghĩa dân chủ.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 28, tr. 19)",
     "status": "ref",
     "note": ""
@@ -3077,7 +3077,7 @@ window.CNXHKH_EXAMS = [
      "D": "Chủ nghĩa xã hội không tưởng – phê phán"
     },
     "answer": "D",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án D (“Chủ nghĩa xã hội không tưởng – phê phán”) là đáp án phù hợp nhất.",
+    "explanation": "Học thuyết sứ mệnh lịch sử GCCN giúp khắc phục hạn chế của CNXH không tưởng – phê phán khi chỉ ra lực lượng xã hội đủ sức xây dựng xã hội mới.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 29, tr. 19)",
     "status": "ref",
     "note": ""
@@ -3093,7 +3093,7 @@ window.CNXHKH_EXAMS = [
      "D": "Kinh tế có vốn đầu tư nước ngoài"
     },
     "answer": "A",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án A (“Kinh tế gia trưởng”) là đáp án phù hợp nhất.",
+    "explanation": "Trong 5 thành phần kinh tế thời kỳ quá độ ở Nga theo Lênin có “kinh tế gia trưởng” (sản xuất tự cung tự cấp), khác với cơ cấu hiện nay ở Việt Nam.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 30, tr. 19)",
     "status": "ref",
     "note": ""
@@ -3109,7 +3109,7 @@ window.CNXHKH_EXAMS = [
      "D": "Nguồn gốc hình thành cộng đồng"
     },
     "answer": "C",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án C (“Số lượng của mỗi cộng đồng”) là đáp án phù hợp nhất.",
+    "explanation": "Trong một quốc gia đa tộc người, căn cứ vào số lượng dân số của mỗi cộng đồng để phân biệt tộc người đa số và tộc người thiểu số.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 31, tr. 19)",
     "status": "ref",
     "note": ""
@@ -3125,7 +3125,7 @@ window.CNXHKH_EXAMS = [
      "D": "Điều kiện sinh hoạt vật chất và tinh thần"
     },
     "answer": "B",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án B (“Về phong tục, tập quán, nếp sống”) là đáp án phù hợp nhất.",
+    "explanation": "Sự khác biệt giữa các cộng đồng dân tộc ở Việt Nam chủ yếu biểu hiện qua phong tục, tập quán, nếp sống và bản sắc văn hóa.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 32, tr. 19)",
     "status": "ref",
     "note": ""
@@ -3133,7 +3133,7 @@ window.CNXHKH_EXAMS = [
    {
     "id": "hk203_ktl_q33",
     "num": 33,
-    "question": "Chính sách quan trọng để tăng cường khói đại đoàn kết dân tộc ở Việt Nam trong giai đoạn hiện nay là:",
+    "question": "Chính sách quan trọng để tăng cường khối đại đoàn kết dân tộc ở Việt Nam trong giai đoạn hiện nay là:",
     "options": {
      "A": "Tăng cường bồi dưỡng, đào tạo cán bộ dân tộc ít người",
      "B": "Tôn trọng lợi ích, truyền thống, phong tục tập quán của các dân tộc",
@@ -3141,7 +3141,7 @@ window.CNXHKH_EXAMS = [
      "D": "Phát huy truyền thống đoàn kết dân tộc"
     },
     "answer": "D",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án D (“Phát huy truyền thống đoàn kết dân tộc”) là đáp án phù hợp nhất.",
+    "explanation": "Phát huy truyền thống đoàn kết dân tộc là chính sách nền tảng để củng cố và tăng cường khối đại đoàn kết toàn dân tộc ở Việt Nam.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 33, tr. 20)",
     "status": "ref",
     "note": ""
@@ -3157,7 +3157,7 @@ window.CNXHKH_EXAMS = [
      "D": "Lý luận của chủ nghĩa Mác-Lênin, phong trào giải phóng dân tộc trên thế giới và thực tiễn cách mạng Tháng 10 Nga"
     },
     "answer": "D",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án D (“Lý luận của chủ nghĩa Mác-Lênin, phong trào giải phóng dân tộc trên thế giới và thực tiễn cách mạng Tháng 10 Nga”) là đáp án phù hợp nhất.",
+    "explanation": "Cương lĩnh dân tộc của Lênin được khái quát từ lý luận Mác – Lênin, thực tiễn phong trào giải phóng dân tộc thế giới và cách mạng Nga.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 34, tr. 20)",
     "status": "ref",
     "note": ""
@@ -3172,11 +3172,11 @@ window.CNXHKH_EXAMS = [
      "C": "Sự thay đổi về lực lượng sản xuất",
      "D": "Sự thay đổi về phương thức sản xuất"
     },
-    "answer": "A",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án A (“Sự thay đổi về số lượng thành viên”) là đáp án phù hợp nhất.",
+    "answer": "D",
+    "explanation": "Theo tài liệu môn học, sự thay đổi của phương thức sản xuất là nguyên nhân quyết định sự biến đổi của cộng đồng dân tộc.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 35, tr. 20)",
-    "status": "ref",
-    "note": ""
+    "status": "verified",
+    "note": "Đáp án tham khảo cũ tô A; đã đính chính thành D theo tài liệu môn học (“Sự biến đổi của phương thức sản xuất là nguyên nhân quyết định sự biến đổi của cộng đồng dân tộc”)."
    },
    {
     "id": "hk203_ktl_q36",
@@ -3185,14 +3185,14 @@ window.CNXHKH_EXAMS = [
     "options": {
      "A": "Nâng cao trình độ dân trí văn hóa cho đồng bào",
      "B": "Chống tư tưởng phân biệt chủng tộc kỳ thị và chia rẽ dân tộc",
-     "C": "Xóa bỏ dần sự chênh lệch về mọi mặt giữa các dân tộc trong do lịch sử để lại",
+     "C": "Xóa bỏ dần sự chênh lệch về mọi mặt giữa các dân tộc do lịch sử để lại",
      "D": "Ban hành hệ thống hiến pháp và pháp luật về bình đẳng giữa các dân tộc"
     },
-    "answer": "B",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án B (“Chống tư tưởng phân biệt chủng tộc kỳ thị và chia rẽ dân tộc”) là đáp án phù hợp nhất.",
+    "answer": "C",
+    "explanation": "Để thực hiện quyền bình đẳng thực sự giữa các dân tộc, nhiệm vụ cơ bản nhất là từng bước xóa bỏ sự chênh lệch về mọi mặt do lịch sử để lại.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 36, tr. 20)",
-    "status": "ref",
-    "note": ""
+    "status": "verified",
+    "note": "Đáp án tham khảo cũ tô B; đã đính chính thành C theo giáo trình (xóa bỏ dần sự chênh lệch về mọi mặt giữa các dân tộc do lịch sử để lại)."
    },
    {
     "id": "hk203_ktl_q37",
@@ -3205,7 +3205,7 @@ window.CNXHKH_EXAMS = [
      "D": "Cơ chế chính trị"
     },
     "answer": "A",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án A (“Trình độ phát triển kinh tế”) là đáp án phù hợp nhất.",
+    "explanation": "Trình độ phát triển kinh tế không phải tiêu chí quan trọng nhất để so sánh bản chất giữa dân chủ XHCN và dân chủ tư sản; do đó A sai.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 37, tr. 20)",
     "status": "ref",
     "note": ""
@@ -3218,10 +3218,10 @@ window.CNXHKH_EXAMS = [
      "A": "Cộng sản chủ nghĩa",
      "B": "Chủ nghĩa xã hội",
      "C": "Chủ nghĩa cộng sản",
-     "D": "Xã hội chủ nghĩa 21"
+     "D": "Xã hội chủ nghĩa"
     },
     "answer": "A",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án A (“Cộng sản chủ nghĩa”) là đáp án phù hợp nhất.",
+    "explanation": "CNXHKH nghiên cứu quy luật chính trị – xã hội của quá trình phát sinh, hình thành và phát triển hình thái KT–XH cộng sản chủ nghĩa.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 38, tr. 20)",
     "status": "ref",
     "note": ""
@@ -3237,7 +3237,7 @@ window.CNXHKH_EXAMS = [
      "D": "Vì họ đã tiên đoán những chân lý mà khoa học ngày nay đã chứng minh"
     },
     "answer": "D",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án D (“Vì họ đã tiên đoán những chân lý mà khoa học ngày nay đã chứng minh”) là đáp án phù hợp nhất.",
+    "explanation": "Lênin đánh giá cao các nhà XHCN không tưởng – phê phán vì họ đã tiên đoán thiên tài nhiều chân lý mà khoa học sau này chứng minh.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 39, tr. 21)",
     "status": "ref",
     "note": ""
@@ -3253,7 +3253,7 @@ window.CNXHKH_EXAMS = [
      "D": "Giai cấp công nhân cùng với nhân dân lao động tiến hành cách mạng chính trị để lật đổ quyền thống trị của giai cấp tư sản"
     },
     "answer": "A",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án A (“Sứ mệnh lịch sử của giai cấp công nhân là thay thế chế độ sở hữu tư nhân này bằng một chế độ sở hữu tư nhân khác”) là đáp án phù hợp nhất.",
+    "explanation": "Sứ mệnh của GCCN là xóa bỏ chế độ tư hữu, không phải thay thế chế độ tư hữu này bằng một chế độ tư hữu khác; do đó A sai.",
     "source": "Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 40, tr. 21)",
     "status": "ref",
     "note": ""
@@ -3281,7 +3281,7 @@ window.CNXHKH_EXAMS = [
      "D": "Thời kỳ quá độ trực tiếp"
     },
     "answer": "C",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án C (“Thời kỳ quá độ gián tiếp”) là đáp án phù hợp nhất.",
+    "explanation": "Ngày nay các nước đi lên CNXH với xuất phát điểm khác nhau (chưa qua CNTB phát triển đầy đủ) đều trải qua thời kỳ quá độ gián tiếp.",
     "source": "CNXHKH_CuoiKi_HK202.pdf (Câu 15, tr. 1)",
     "status": "ref",
     "note": "Nội dung trùng ngân hàng câu với HK203 Ca 13h."
@@ -3297,7 +3297,7 @@ window.CNXHKH_EXAMS = [
      "D": "Phát triển nền kinh tế hàng hóa nhiều thành phần theo định hướng xã hội chủ nghĩa"
     },
     "answer": "A",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án A (“Đẩy mạnh công nghiệp hóa gắn hiện đại hóa, với phát triển kinh tế tri thức và bảo vệ tài nguyên, môi trường”) là đáp án phù hợp nhất.",
+    "explanation": "Trong hội nhập quốc tế hiện nay, sứ mệnh kinh tế của GCCN là đẩy mạnh CNH–HĐH gắn với kinh tế tri thức và bảo vệ tài nguyên, môi trường.",
     "source": "CNXHKH_CuoiKi_HK202.pdf (Câu 16, tr. 1)",
     "status": "ref",
     "note": "Nội dung trùng ngân hàng câu với HK203 Ca 13h."
@@ -3313,7 +3313,7 @@ window.CNXHKH_EXAMS = [
      "D": "Đặc điểm văn hóa và những đặc thù xuất phát điểm của các nước"
     },
     "answer": "D",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án D (“Đặc điểm văn hóa và những đặc thù xuất phát điểm của các nước”) là đáp án phù hợp nhất.",
+    "explanation": "Đặc điểm văn hóa và xuất phát điểm riêng của mỗi quốc gia quy định nội dung, đặc điểm, mục tiêu, nhiệm vụ và độ dài thời kỳ quá độ.",
     "source": "CNXHKH_CuoiKi_HK202.pdf (Câu 17, tr. 1)",
     "status": "ref",
     "note": "Nội dung trùng ngân hàng câu với HK203 Ca 13h."
@@ -3329,7 +3329,7 @@ window.CNXHKH_EXAMS = [
      "D": "Tuyên ngôn nhân quyền"
     },
     "answer": "C",
-    "explanation": "Tác phẩm “Tuyên ngôn của Đảng Cộng sản” (2/1848) đánh dấu sự ra đời của CNXHKH và là cương lĩnh chính trị, kim chỉ nam hành động của phong trào công nhân quốc tế.",
+    "explanation": "“Tuyên ngôn của Đảng Cộng sản” (2/1848) là cương lĩnh chính trị và kim chỉ nam hành động của phong trào cộng sản, công nhân quốc tế.",
     "source": "CNXHKH_CuoiKi_HK202.pdf (Câu 18, tr. 1)",
     "status": "ref",
     "note": "Nội dung trùng ngân hàng câu với HK203 Ca 13h."
@@ -3345,7 +3345,7 @@ window.CNXHKH_EXAMS = [
      "D": "Chênh lệch thấp"
     },
     "answer": "C",
-    "explanation": "Ở các nước công nghiệp phát triển, sự phát triển về số lượng và chất lượng của giai cấp công nhân có quan hệ tỷ lệ thuận với sự phát triển kinh tế.",
+    "explanation": "Ở các nước công nghiệp phát triển, quy mô và chất lượng của giai cấp công nhân phát triển tỷ lệ thuận với sự phát triển kinh tế.",
     "source": "CNXHKH_CuoiKi_HK202.pdf (Câu 19, tr. 2)",
     "status": "ref",
     "note": "Nội dung trùng ngân hàng câu với HK203 Ca 13h."
@@ -3361,7 +3361,7 @@ window.CNXHKH_EXAMS = [
      "D": "Quyết định sự tồn tại và phát triển của xã hội"
     },
     "answer": "C",
-    "explanation": "Đặc trưng tính tổ chức, kỷ luật cao của giai cấp công nhân bắt nguồn trực tiếp từ việc họ gắn liền với nền sản xuất đại công nghiệp.",
+    "explanation": "Chính môi trường sản xuất đại công nghiệp rèn luyện cho giai cấp công nhân tính tổ chức, kỷ luật lao động và tinh thần hợp tác cao.",
     "source": "CNXHKH_CuoiKi_HK202.pdf (Câu 20, tr. 2)",
     "status": "ref",
     "note": "Nội dung trùng ngân hàng câu với HK203 Ca 13h."
@@ -3377,7 +3377,7 @@ window.CNXHKH_EXAMS = [
      "D": "Sau thắng lợi cách mạng Tháng Tám năm 1945"
     },
     "answer": "B",
-    "explanation": "Nền dân chủ vô sản (XHCN) được thiết lập lần đầu tiên trên thế giới sau thắng lợi của Cách mạng Tháng Mười Nga năm 1917.",
+    "explanation": "Nền dân chủ vô sản đầu tiên trên thế giới được thiết lập sau thắng lợi của Cách mạng Tháng Mười Nga năm 1917.",
     "source": "CNXHKH_CuoiKi_HK202.pdf (Câu 21, tr. 2)",
     "status": "ref",
     "note": "Nội dung trùng ngân hàng câu với HK203 Ca 13h."
@@ -3393,7 +3393,7 @@ window.CNXHKH_EXAMS = [
      "D": "Nhiệm vụ của chủ nghĩa xã hội khoa học"
     },
     "answer": "D",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án D (“Nhiệm vụ của chủ nghĩa xã hội khoa học”) là đáp án phù hợp nhất.",
+    "explanation": "Phê phán các trào lưu chống CNXH và bảo vệ sự trong sáng của chủ nghĩa Mác – Lênin là một nhiệm vụ quan trọng của CNXHKH.",
     "source": "CNXHKH_CuoiKi_HK202.pdf (Câu 22, tr. 2)",
     "status": "ref",
     "note": "Nội dung trùng ngân hàng câu với HK203 Ca 13h."
@@ -3409,7 +3409,7 @@ window.CNXHKH_EXAMS = [
      "D": "Phương diện chính trị – văn hóa – xã hội"
     },
     "answer": "C",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án C (“Phương diện kinh tế – xã hội và chính trị – xã hội”) là đáp án phù hợp nhất.",
+    "explanation": "Mác và Ăngghen nghiên cứu giai cấp công nhân trên hai phương diện cơ bản: kinh tế – xã hội và chính trị – xã hội.",
     "source": "CNXHKH_CuoiKi_HK202.pdf (Câu 23, tr. 3)",
     "status": "ref",
     "note": "Nội dung trùng ngân hàng câu với HK203 Ca 13h."
@@ -3425,7 +3425,7 @@ window.CNXHKH_EXAMS = [
      "D": "Ưu tiên giúp đỡ tư liệu sinh hoạt cho đồng bào dân tộc thiểu số"
     },
     "answer": "C",
-    "explanation": "Để các dân tộc thực sự bình đẳng, vấn đề cơ bản là phải từng bước xóa bỏ sự chênh lệch về mọi mặt (kinh tế, văn hóa, xã hội) giữa các dân tộc.",
+    "explanation": "Để quyền bình đẳng dân tộc được thực hiện thực sự, điều cơ bản nhất là từng bước xóa bỏ sự chênh lệch về mọi mặt giữa các dân tộc.",
     "source": "CNXHKH_CuoiKi_HK202.pdf (Câu 24, tr. 3)",
     "status": "ref",
     "note": "Nội dung trùng ngân hàng câu với HK203 Ca 13h."
@@ -3441,7 +3441,7 @@ window.CNXHKH_EXAMS = [
      "D": "Sự phát triển của dân tộc"
     },
     "answer": "C",
-    "explanation": "Lãnh thổ là không gian sinh tồn và chủ quyền tối cao của dân tộc nên xác lập, bảo vệ lãnh thổ là nhiệm vụ quyết định vận mệnh dân tộc.",
+    "explanation": "Lãnh thổ gắn liền với chủ quyền và không gian sinh tồn nên xác lập, bảo vệ lãnh thổ quyết định vận mệnh dân tộc.",
     "source": "CNXHKH_CuoiKi_HK202.pdf (Câu 25, tr. 3)",
     "status": "ref",
     "note": "Nội dung trùng ngân hàng câu với HK203 Ca 13h."
@@ -3457,7 +3457,7 @@ window.CNXHKH_EXAMS = [
      "D": "Tư liệu sản xuất của công nhân"
     },
     "answer": "A",
-    "explanation": "Giá trị thặng dư và sự giàu có của giai cấp tư sản bắt nguồn từ lao động sống (phần lao động không được trả công) của giai cấp công nhân.",
+    "explanation": "Giá trị thặng dư và sự giàu có của giai cấp tư sản bắt nguồn từ lao động sống (phần lao động không công) của công nhân.",
     "source": "CNXHKH_CuoiKi_HK202.pdf (Câu 26, tr. 3)",
     "status": "ref",
     "note": "Nội dung trùng ngân hàng câu với HK203 Ca 13h."
@@ -3473,7 +3473,7 @@ window.CNXHKH_EXAMS = [
      "D": "Tiên phong, triệt để cách mạng nhất; Không có tư liệu sản xuất; Làm thuê kiếm sống"
     },
     "answer": "A",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án A (“Tiên phong, triệt để cách mạng nhất; Ý thức tổ chức, kỷ luật cao; Mang bản chất quốc tế”) là đáp án phù hợp nhất.",
+    "explanation": "Ba đặc điểm chính trị – xã hội của giai cấp công nhân là: tiên phong, triệt để cách mạng nhất; ý thức tổ chức, kỷ luật cao; mang bản chất quốc tế.",
     "source": "CNXHKH_CuoiKi_HK202.pdf (Câu 27, tr. 3)",
     "status": "ref",
     "note": "Nội dung trùng ngân hàng câu với HK203 Ca 13h."
@@ -3489,7 +3489,7 @@ window.CNXHKH_EXAMS = [
      "D": "Xã hội phong kiến"
     },
     "answer": "A",
-    "explanation": "Hình thức dân chủ sơ khai đầu tiên (dân chủ nguyên thủy / dân chủ quân sự) manh nha từ xã hội công xã nguyên thủy.",
+    "explanation": "Hình thức dân chủ sơ khai (dân chủ nguyên thủy / dân chủ quân sự) manh nha từ xã hội công xã nguyên thủy.",
     "source": "CNXHKH_CuoiKi_HK202.pdf (Câu 28, tr. 3)",
     "status": "ref",
     "note": "Nội dung trùng ngân hàng câu với HK203 Ca 13h."
@@ -3505,7 +3505,7 @@ window.CNXHKH_EXAMS = [
      "D": "chủ nghĩa xã hội/xã hội chủ nghĩa"
     },
     "answer": "B",
-    "explanation": "Lênin chỉ ra rằng cách mạng vô sản có thể nổ ra và thắng lợi tại nước nơi chủ nghĩa tư bản chưa phát triển nhất nhưng là khâu yếu nhất trong sợi dây chuyền tư bản chủ nghĩa.",
+    "explanation": "Lênin chỉ ra cách mạng vô sản có thể nổ ra tại nước nơi chủ nghĩa tư bản chưa phát triển nhất nhưng là khâu yếu nhất trong sợi dây chuyền tư bản chủ nghĩa.",
     "source": "CNXHKH_CuoiKi_HK202.pdf (Câu 29, tr. 4)",
     "status": "ref",
     "note": "Nội dung trùng ngân hàng câu với HK203 Ca 13h."
@@ -3521,7 +3521,7 @@ window.CNXHKH_EXAMS = [
      "D": "Cơ sở để nhà nước thực thi dân chủ có hiệu quả hơn"
     },
     "answer": "B",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án B (“Bảo đảm mọi công dân trong xã hội đều có quyền quyết định đối với đời sống kinh tế của mình”) là đáp án phù hợp nhất.",
+    "explanation": "Chế độ công hữu về tư liệu sản xuất chủ yếu bảo đảm mọi công dân có quyền làm chủ, quyết định đối với đời sống kinh tế của mình.",
     "source": "CNXHKH_CuoiKi_HK202.pdf (Câu 30, tr. 4)",
     "status": "ref",
     "note": "Nội dung trùng ngân hàng câu với HK203 Ca 13h."
@@ -3537,7 +3537,7 @@ window.CNXHKH_EXAMS = [
      "D": "Giai cấp công nhân hiện đại là bộ phận tiêu biểu cho công nhân công xưởng"
     },
     "answer": "D",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án D (“Giai cấp công nhân hiện đại là bộ phận tiêu biểu cho công nhân công xưởng”) là đáp án phù hợp nhất.",
+    "explanation": "Giai cấp công nhân hiện đại mở rộng sang nhiều lĩnh vực dịch vụ và công nghệ cao, không chỉ gói gọn ở công nhân công xưởng; do đó D sai.",
     "source": "CNXHKH_CuoiKi_HK202.pdf (Câu 31, tr. 4)",
     "status": "ref",
     "note": "Nội dung trùng ngân hàng câu với HK203 Ca 13h."
@@ -3553,7 +3553,7 @@ window.CNXHKH_EXAMS = [
      "D": "Dân chủ nguyên thủy, dân chủ phong kiến, dân chủ tư sản, dân chủ vô sản"
     },
     "answer": "C",
-    "explanation": "Tiến trình phát triển lịch sử của các hình thức dân chủ từ thấp đến cao là: dân chủ nguyên thủy → dân chủ chủ nô → dân chủ tư sản → dân chủ vô sản (XHCN).",
+    "explanation": "Trình tự phát triển lịch sử của các hình thức dân chủ từ thấp đến cao là: nguyên thủy → chủ nô → tư sản → vô sản.",
     "source": "CNXHKH_CuoiKi_HK202.pdf (Câu 32, tr. 4)",
     "status": "ref",
     "note": "Nội dung trùng ngân hàng câu với HK203 Ca 13h."
@@ -3569,7 +3569,7 @@ window.CNXHKH_EXAMS = [
      "D": "Liên kết tất cả các dân tộc"
     },
     "answer": "B",
-    "explanation": "Liên hiệp công nhân tất cả các dân tộc vừa là nội dung chủ yếu vừa là giải pháp quan trọng nhất để liên kết 3 nội dung Cương lĩnh dân tộc thành một chỉnh thể.",
+    "explanation": "Liên hiệp công nhân tất cả các dân tộc vừa là nội dung chủ yếu vừa là giải pháp liên kết các nội dung Cương lĩnh dân tộc thành một chỉnh thể.",
     "source": "CNXHKH_CuoiKi_HK202.pdf (Câu 33, tr. 4)",
     "status": "ref",
     "note": "Nội dung trùng ngân hàng câu với HK203 Ca 13h."
@@ -3585,7 +3585,7 @@ window.CNXHKH_EXAMS = [
      "D": "Tính chất, phương thức lao động của giai cấp công nhân"
     },
     "answer": "D",
-    "explanation": "Cuộc cách mạng công nghiệp 4.0 đang làm thay đổi sâu sắc tính chất và phương thức lao động (trí tuệ hóa, tự động hóa) của giai cấp công nhân.",
+    "explanation": "Cách mạng công nghiệp lần thứ tư tác động sâu sắc đến tính chất và phương thức lao động (tự động hóa, trí tuệ hóa) của giai cấp công nhân.",
     "source": "CNXHKH_CuoiKi_HK202.pdf (Câu 34, tr. 5)",
     "status": "ref",
     "note": "Nội dung trùng ngân hàng câu với HK203 Ca 13h."
@@ -3601,7 +3601,7 @@ window.CNXHKH_EXAMS = [
      "D": "Nền dân chủ chủ nô"
     },
     "answer": "C",
-    "explanation": "Nền dân chủ xã hội chủ nghĩa kế thừa có chọn lọc giá trị của các nền dân chủ trước đó, trước hết và trực tiếp nhất là nền dân chủ tư sản.",
+    "explanation": "Nền dân chủ XHCN kế thừa có chọn lọc giá trị của các nền dân chủ trước đó, trước hết là nền dân chủ tư sản.",
     "source": "CNXHKH_CuoiKi_HK202.pdf (Câu 35, tr. 5)",
     "status": "ref",
     "note": "Nội dung trùng ngân hàng câu với HK203 Ca 13h."
@@ -3617,7 +3617,7 @@ window.CNXHKH_EXAMS = [
      "D": "Xác lập nền dân chủ dựa trên chế độ tư hữu về tư liệu sản xuất"
     },
     "answer": "D",
-    "explanation": "Nền dân chủ XHCN dựa trên chế độ công hữu về tư liệu sản xuất chủ yếu, không phải chế độ tư hữu; vì vậy phương án này sai.",
+    "explanation": "Dân chủ XHCN dựa trên chế độ công hữu về tư liệu sản xuất chủ yếu, không phải chế độ tư hữu; do đó D sai.",
     "source": "CNXHKH_CuoiKi_HK202.pdf (Câu 36, tr. 5)",
     "status": "ref",
     "note": "Nội dung trùng ngân hàng câu với HK203 Ca 13h."
@@ -3633,7 +3633,7 @@ window.CNXHKH_EXAMS = [
      "D": "Ý thức tự giác tộc người, cộng đồng về văn hóa và tộc danh của dân tộc"
     },
     "answer": "C",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án C (“Ý thức tự giác tộc người, cộng đồng về ngôn ngữ và cộng đồng về văn hóa”) là đáp án phù hợp nhất.",
+    "explanation": "Ba tiêu chí phân định tộc người ở Việt Nam là: ý thức tự giác tộc người, cộng đồng về ngôn ngữ và cộng đồng về văn hóa.",
     "source": "CNXHKH_CuoiKi_HK202.pdf (Câu 37, tr. 5)",
     "status": "ref",
     "note": "Nội dung trùng ngân hàng câu với HK203 Ca 13h."
@@ -3649,7 +3649,7 @@ window.CNXHKH_EXAMS = [
      "D": "Quyền phân lập thành quốc gia độc lập của các tộc người thiểu số trong một quốc gia đa tộc người"
     },
     "answer": "D",
-    "explanation": "Quyền dân tộc tự quyết là quyền của cả một dân tộc (quốc gia dân tộc), không phải quyền tự ý phân lập của từng tộc người thiểu số trong một quốc gia đa tộc người.",
+    "explanation": "Quyền dân tộc tự quyết là quyền của cả một dân tộc, không phải quyền tự ý phân lập của từng tộc người thiểu số trong quốc gia đa tộc người.",
     "source": "CNXHKH_CuoiKi_HK202.pdf (Câu 38, tr. 5)",
     "status": "ref",
     "note": "Nội dung trùng ngân hàng câu với HK203 Ca 13h."
@@ -3665,7 +3665,7 @@ window.CNXHKH_EXAMS = [
      "D": "Kết cấu giai cấp trong xã hội đa dạng và phức tạp"
     },
     "answer": "B",
-    "explanation": "Đặc điểm cơ bản nhất của thời kỳ quá độ là sự tồn tại đan xen giữa những yếu tố của xã hội cũ và nhân tố mới của CNXH trên mọi lĩnh vực.",
+    "explanation": "Đặc điểm nổi bật nhất của thời kỳ quá độ là sự tồn tại đan xen giữa yếu tố xã hội cũ và nhân tố mới của CNXH trên tất cả các lĩnh vực.",
     "source": "CNXHKH_CuoiKi_HK202.pdf (Câu 39, tr. 6)",
     "status": "ref",
     "note": "Nội dung trùng ngân hàng câu với HK203 Ca 13h."
@@ -3681,7 +3681,7 @@ window.CNXHKH_EXAMS = [
      "D": "chủ nghĩa tư bản"
     },
     "answer": "B",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án B (“chủ nghĩa xã hội không tưởng – phê phán”) là đáp án phù hợp nhất.",
+    "explanation": "Học thuyết sứ mệnh lịch sử của giai cấp công nhân (phát kiến thứ ba) khắc phục hạn chế của chủ nghĩa xã hội không tưởng – phê phán.",
     "source": "CNXHKH_CuoiKi_HK202.pdf (Câu 40, tr. 6)",
     "status": "ref",
     "note": "Phương án a bị khuyết chữ trên ảnh gốc."
@@ -3709,7 +3709,7 @@ window.CNXHKH_EXAMS = [
      "D": "Do sự phát triển của lực lượng sản xuất"
     },
     "answer": "C",
-    "explanation": "Quá độ lên CNXH bỏ qua chế độ tư bản chủ nghĩa ở Việt Nam là sự lựa chọn tất yếu, đáp ứng nguyện vọng nhân dân và phản ánh xu thế phát triển của thời đại.",
+    "explanation": "Quá độ lên CNXH bỏ qua chế độ TBCN ở Việt Nam là lựa chọn tất yếu vì đáp ứng nguyện vọng nhân dân và phản ánh xu thế phát triển của thời đại.",
     "source": "BKEL-CNXHKH_HK211.pdf (Câu 1, tr. 1)",
     "status": "verified",
     "note": ""
@@ -3725,7 +3725,7 @@ window.CNXHKH_EXAMS = [
      "D": "xã hội chủ nghĩa"
     },
     "answer": "A",
-    "explanation": "Các nhà kinh điển Mác – Lênin ví thời kỳ quá độ từ CNTB lên CNXH là “những cơn đau đẻ kéo dài” vì tính phức tạp, lâu dài và đan xen cũ – mới.",
+    "explanation": "Lênin và các nhà kinh điển ví thời kỳ quá độ từ CNTB lên CNXH là “những cơn đau đẻ kéo dài” vì tính phức tạp, lâu dài và đan xen cũ – mới.",
     "source": "BKEL-CNXHKH_HK211.pdf (Câu 2, tr. 2)",
     "status": "verified",
     "note": ""
@@ -3757,7 +3757,7 @@ window.CNXHKH_EXAMS = [
      "D": "Việc sự áp dụng các thành tựu của khoa học công nghệ vào sản xuất"
     },
     "answer": "A",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án A (“Bản chất nhân văn, nhân đạo, vì sự nghiệp giải phóng giai cấp, giải phóng xã hội, giải phóng con người”) là đáp án phù hợp nhất.",
+    "explanation": "Điểm khác biệt về chất của hình thái KT–XH cộng sản chủ nghĩa là bản chất nhân văn, nhân đạo vì mục tiêu giải phóng giai cấp, xã hội và con người.",
     "source": "BKEL-CNXHKH_HK211.pdf (Câu 4, tr. 4)",
     "status": "verified",
     "note": ""
@@ -3773,7 +3773,7 @@ window.CNXHKH_EXAMS = [
      "D": "Mâu thuẫn giữa cơ sở hạ tầng và kiến trúc thượng tầng"
     },
     "answer": "A",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án A (“Mâu thuẫn giữa tính chất xã hội hóa của lực lượng sản xuất với chế độ chiếm hữu tư nhân tư bản chủ nghĩa đối với tư liệu sản xuất”) là đáp án phù hợp nhất.",
+    "explanation": "Mâu thuẫn kinh tế cơ bản của CNTB là giữa tính chất xã hội hóa của LLSX với chế độ chiếm hữu tư nhân TBCN đối với tư liệu sản xuất.",
     "source": "BKEL-CNXHKH_HK211.pdf (Câu 5, tr. 5)",
     "status": "verified",
     "note": ""
@@ -3789,7 +3789,7 @@ window.CNXHKH_EXAMS = [
      "D": "Những quy luật và tính quy luật của tự nhiên và tư duy"
     },
     "answer": "A",
-    "explanation": "Đối tượng nghiên cứu của CNXHKH là những quy luật, tính quy luật chính trị – xã hội của quá trình phát sinh, hình thành và phát triển hình thái KT–XH cộng sản chủ nghĩa.",
+    "explanation": "Đối tượng nghiên cứu của CNXHKH là các quy luật, tính quy luật chính trị – xã hội của hình thái KT–XH cộng sản chủ nghĩa.",
     "source": "BKEL-CNXHKH_HK211.pdf (Câu 6, tr. 6)",
     "status": "verified",
     "note": ""
@@ -3805,7 +3805,7 @@ window.CNXHKH_EXAMS = [
      "D": "Kinh tế chính trị học cổ điển Anh"
     },
     "answer": "C",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án C (“Chủ nghĩa xã hội không tưởng – phê phán đầu thế kỷ XIX”) là đáp án phù hợp nhất.",
+    "explanation": "Tiền đề tư tưởng – lý luận trực tiếp nhất cho sự ra đời của CNXHKH là chủ nghĩa xã hội không tưởng – phê phán đầu thế kỷ XIX.",
     "source": "BKEL-CNXHKH_HK211.pdf (Câu 7, tr. 7)",
     "status": "verified",
     "note": ""
@@ -3821,7 +3821,7 @@ window.CNXHKH_EXAMS = [
      "D": "Triết học Đức, kinh tế chính trị học Pháp và chủ nghĩa xã hội Anh"
     },
     "answer": "C",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án C (“Triết học cổ điển Đức, kinh tế chính trị học cổ điển Anh và chủ nghĩa xã hội không tưởng Pháp”) là đáp án phù hợp nhất.",
+    "explanation": "Ba tiền đề lý luận của chủ nghĩa Mác là: Triết học cổ điển Đức, Kinh tế chính trị học cổ điển Anh và CNXH không tưởng Pháp.",
     "source": "BKEL-CNXHKH_HK211.pdf (Câu 8, tr. 8)",
     "status": "verified",
     "note": ""
@@ -3837,7 +3837,7 @@ window.CNXHKH_EXAMS = [
      "D": "Chủ nghĩa xã hội là xã hội do nhân dân lao động làm chủ"
     },
     "answer": "D",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án D (“Chủ nghĩa xã hội là xã hội do nhân dân lao động làm chủ”) là đáp án phù hợp nhất.",
+    "explanation": "Thuộc tính bản chất thể hiện rõ nhất của chủ nghĩa xã hội là xã hội do nhân dân lao động làm chủ.",
     "source": "BKEL-CNXHKH_HK211.pdf (Câu 9, tr. 9)",
     "status": "verified",
     "note": ""
@@ -3853,7 +3853,7 @@ window.CNXHKH_EXAMS = [
      "D": "Tình cảnh giai cấp lao động ở Anh"
     },
     "answer": "A",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án A (“Tuyên ngôn của Đảng cộng sản”) là đáp án phù hợp nhất.",
+    "explanation": "Tác phẩm “Tuyên ngôn của Đảng Cộng sản” (2/1848) đánh dấu sự ra đời chính thức của chủ nghĩa xã hội khoa học.",
     "source": "BKEL-CNXHKH_HK211.pdf (Câu 10, tr. 10)",
     "status": "verified",
     "note": ""
@@ -3869,7 +3869,7 @@ window.CNXHKH_EXAMS = [
      "D": "Gián tiếp vận hành các công cụ sản xuất có tính chất công nghiệp ngày càng hiện đại và xã hội hóa cao"
     },
     "answer": "B",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án B (“Trực tiếp hoặc gián tiếp vận hành các công cụ sản xuất có tính chất công nghiệp ngày càng hiện đại và xã hội hóa cao”) là đáp án phù hợp nhất.",
+    "explanation": "Xét về phương diện kinh tế – xã hội, giai cấp công nhân là những người trực tiếp hoặc gián tiếp vận hành công cụ sản xuất công nghiệp hiện đại.",
     "source": "BKEL-CNXHKH_HK211.pdf (Câu 11, tr. 11)",
     "status": "verified",
     "note": ""
@@ -3885,7 +3885,7 @@ window.CNXHKH_EXAMS = [
      "D": "Là sản phẩm của bản thân nền đại công nghiệp, là chủ thể của quá trình sản xuất vật chất hiện đại"
     },
     "answer": "A",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án A (“Là lao động bằng phương thức công nghiệp với đặc trưng công cụ lao động là máy móc, tạo ra năng suất lao động cao, quá trình lao động mang tính chất xã hội hóa”) là đáp án phù hợp nhất.",
+    "explanation": "Đặc điểm nổi bật về phương thức lao động của GCCN là lao động bằng máy móc, tạo năng suất cao và mang tính xã hội hóa.",
     "source": "BKEL-CNXHKH_HK211.pdf (Câu 12, tr. 12)",
     "status": "verified",
     "note": ""
@@ -3901,7 +3901,7 @@ window.CNXHKH_EXAMS = [
      "D": "Sự phát triển của nền đại công nghiệp tư bản chủ nghĩa, cùng với sự phát triển và trưởng thành của phong trào công nhân"
     },
     "answer": "D",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án D (“Sự phát triển của nền đại công nghiệp tư bản chủ nghĩa, cùng với sự phát triển và trưởng thành của phong trào công nhân”) là đáp án phù hợp nhất.",
+    "explanation": "Tiền đề kinh tế – xã hội của CNXHKH là sự phát triển của nền đại công nghiệp TBCN gắn liền với sự lớn mạnh của phong trào công nhân.",
     "source": "BKEL-CNXHKH_HK211.pdf (Câu 13, tr. 13)",
     "status": "verified",
     "note": ""
@@ -3917,7 +3917,7 @@ window.CNXHKH_EXAMS = [
      "D": "Giai cấp công nhân"
     },
     "answer": "D",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án D (“Giai cấp công nhân”) là đáp án phù hợp nhất.",
+    "explanation": "Về bản chất chính trị, nhà nước xã hội chủ nghĩa mang bản chất của giai cấp công nhân (gắn bó với lợi ích nhân dân lao động).",
     "source": "BKEL-CNXHKH_HK211.pdf (Câu 14, tr. 14)",
     "status": "verified",
     "note": ""
@@ -3933,7 +3933,7 @@ window.CNXHKH_EXAMS = [
      "D": "Sự phát triển của lực lượng sản xuất hiện đại"
     },
     "answer": "B",
-    "explanation": "Nhân tố chủ quan quan trọng nhất quyết định thắng lợi sứ mệnh lịch sử của giai cấp công nhân là sự lãnh đạo của Đảng Cộng sản.",
+    "explanation": "Sự lãnh đạo của Đảng Cộng sản là nhân tố chủ quan quan trọng nhất quyết định thắng lợi sứ mệnh lịch sử của giai cấp công nhân.",
     "source": "BKEL-CNXHKH_HK211.pdf (Câu 15, tr. 15)",
     "status": "verified",
     "note": ""
@@ -3949,7 +3949,7 @@ window.CNXHKH_EXAMS = [
      "D": "Chủ nghĩa duy vật lịch sử và học thuyết giá trị thặng dư"
     },
     "answer": "D",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án D (“Chủ nghĩa duy vật lịch sử và học thuyết giá trị thặng dư”) là đáp án phù hợp nhất.",
+    "explanation": "Ph.Ăngghen chỉ rõ hai phát kiến đưa CNXH thành khoa học là Chủ nghĩa duy vật lịch sử và Học thuyết giá trị thặng dư.",
     "source": "BKEL-CNXHKH_HK211.pdf (Câu 16, tr. 16)",
     "status": "verified",
     "note": ""
@@ -3965,7 +3965,7 @@ window.CNXHKH_EXAMS = [
      "D": "Công nghiệp hóa, hiện đại hóa đất nước nhằm xây dựng cơ sở vật chất"
     },
     "answer": "A",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án A (“Thời kỳ cải biến cách mạng từ xã hội tiền tư bản chủ nghĩa và tư bản chủ nghĩa sang xã hội xã hội chủ nghĩa”) là đáp án phù hợp nhất.",
+    "explanation": "Thực chất thời kỳ quá độ là thời kỳ cải biến cách mạng từ xã hội tiền TBCN và TBCN sang xã hội xã hội chủ nghĩa.",
     "source": "BKEL-CNXHKH_HK211.pdf (Câu 17, tr. 17)",
     "status": "verified",
     "note": ""
@@ -3981,7 +3981,7 @@ window.CNXHKH_EXAMS = [
      "D": "Học thuyết đấu tranh giai cấp"
     },
     "answer": "B",
-    "explanation": "Tác phẩm “Tuyên ngôn của Đảng Cộng sản” (2/1848) đánh dấu sự ra đời của CNXHKH và là cương lĩnh chính trị, kim chỉ nam hành động của phong trào công nhân quốc tế.",
+    "explanation": "Với phong trào công nhân quốc tế, “Tuyên ngôn của Đảng Cộng sản” là cương lĩnh chính trị và kim chỉ nam hành động.",
     "source": "BKEL-CNXHKH_HK211.pdf (Câu 18, tr. 18)",
     "status": "verified",
     "note": ""
@@ -3997,7 +3997,7 @@ window.CNXHKH_EXAMS = [
      "D": "Không ngừng nâng cao chất lượng và bản lĩnh chính trị của mình"
     },
     "answer": "A",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án A (“Đi đầu trong sự nghiệp công nghiệp hóa, hiện đại hóa đất nước”) là đáp án phù hợp nhất.",
+    "explanation": "Nổi bật nhất hiện nay trong thực hiện sứ mệnh lịch sử của GCCN Việt Nam là đi đầu trong sự nghiệp công nghiệp hóa, hiện đại hóa đất nước.",
     "source": "BKEL-CNXHKH_HK211.pdf (Câu 19, tr. 19)",
     "status": "verified",
     "note": ""
@@ -4013,7 +4013,7 @@ window.CNXHKH_EXAMS = [
      "D": "Điều kiện kinh tế – xã hội"
     },
     "answer": "C",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án C (“Địa vị kinh tế và địa vị chính trị – xã hội”) là đáp án phù hợp nhất.",
+    "explanation": "Sứ mệnh lịch sử của GCCN do hai yếu tố khách quan quy định: địa vị kinh tế và địa vị chính trị – xã hội của họ trong nền sản xuất TBCN.",
     "source": "BKEL-CNXHKH_HK211.pdf (Câu 20, tr. 20)",
     "status": "verified",
     "note": ""
@@ -4041,7 +4041,7 @@ window.CNXHKH_EXAMS = [
      "D": "quyền lực thuộc về người lao động"
     },
     "answer": "C",
-    "explanation": "Xét về phương diện quyền lực, theo chủ nghĩa Mác – Lênin, dân chủ là quyền lực thuộc về nhân dân.",
+    "explanation": "Xét về phương diện quyền lực, chủ nghĩa Mác – Lênin định nghĩa dân chủ là quyền lực thuộc về nhân dân.",
     "source": "CNXHKH- TEST 3.pdf (Câu 1, tr. 1)",
     "status": "verified",
     "note": ""
@@ -4057,7 +4057,7 @@ window.CNXHKH_EXAMS = [
      "D": "Vai trò lãnh đạo của Đảng Cộng sản"
     },
     "answer": "A",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án A (“Gắn tăng trưởng kinh tế với phát triển văn hóa, phát triển, xây dựng con người và thực hiện tiến bộ và công bằng xã hội”) là đáp án phù hợp nhất.",
+    "explanation": "Nội dung văn hóa – xã hội của liên minh giai cấp, tầng lớp là gắn tăng trưởng kinh tế với phát triển văn hóa, con người và công bằng xã hội.",
     "source": "CNXHKH- TEST 3.pdf (Câu 2, tr. 2)",
     "status": "verified",
     "note": ""
@@ -4073,7 +4073,7 @@ window.CNXHKH_EXAMS = [
      "D": "Xây dựng chế độ công hữu về tư liệu sản xuất"
     },
     "answer": "B",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án B (“Thực hiện quyền lực của nhân dân”) là đáp án phù hợp nhất.",
+    "explanation": "Đặc trưng cơ bản nhất của nền dân chủ xã hội chủ nghĩa là thực hiện quyền lực của nhân dân.",
     "source": "CNXHKH- TEST 3.pdf (Câu 3, tr. 2)",
     "status": "verified",
     "note": ""
@@ -4089,7 +4089,7 @@ window.CNXHKH_EXAMS = [
      "D": "Lĩnh vực xã hội"
     },
     "answer": "C",
-    "explanation": "Quyền tham gia rộng rãi vào công việc quản lý nhà nước là nội dung cơ bản của dân chủ trên lĩnh vực chính trị.",
+    "explanation": "Quyền tham gia rộng rãi vào công việc quản lý nhà nước thể hiện nội dung dân chủ trên lĩnh vực chính trị.",
     "source": "CNXHKH- TEST 3.pdf (Câu 4, tr. 3)",
     "status": "verified",
     "note": ""
@@ -4105,7 +4105,7 @@ window.CNXHKH_EXAMS = [
      "D": "Cách mạng Tháng Tám"
     },
     "answer": "C",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án C (“Cách mạng Tháng 10 Nga”) là đáp án phù hợp nhất.",
+    "explanation": "Thắng lợi của Cách mạng Tháng Mười Nga năm 1917 lần đầu tiên thiết lập nên nền dân chủ vô sản.",
     "source": "CNXHKH- TEST 3.pdf (Câu 5, tr. 3)",
     "status": "verified",
     "note": ""
@@ -4137,7 +4137,7 @@ window.CNXHKH_EXAMS = [
      "D": "Đội ngũ doanh nhân"
     },
     "answer": "C",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án C (“Đội ngũ trí thức”) là đáp án phù hợp nhất.",
+    "explanation": "Trước yêu cầu phát triển kinh tế tri thức và CMCN 4.0, đội ngũ trí thức giữ vai trò sáng tạo ngày càng quan trọng.",
     "source": "CNXHKH- TEST 3.pdf (Câu 7, tr. 4)",
     "status": "verified",
     "note": ""
@@ -4169,7 +4169,7 @@ window.CNXHKH_EXAMS = [
      "D": "cơ cấu xã hội – dân tộc"
     },
     "answer": "C",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án C (“cơ cấu xã hội – giai cấp”) là đáp án phù hợp nhất.",
+    "explanation": "Dưới góc độ chính trị – xã hội, CNXHKH tập trung nghiên cứu cơ cấu xã hội – giai cấp (vì nó chi phối các cơ cấu khác).",
     "source": "CNXHKH- TEST 3.pdf (Câu 9, tr. 5)",
     "status": "verified",
     "note": ""
@@ -4185,7 +4185,7 @@ window.CNXHKH_EXAMS = [
      "D": "Sự phản kháng chống lại chế độ người bóc lột người trong xã hội có đối kháng về giai cấp"
     },
     "answer": "A",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án A (“Cuộc cách mạng do giai cấp vô sản và nhân dân lao động tiến hành dưới sự lãnh đạo của Đảng Cộng sản”) là đáp án phù hợp nhất.",
+    "explanation": "Nhà nước XHCN ra đời là kết quả của cuộc cách mạng do giai cấp vô sản và nhân dân lao động tiến hành dưới sự lãnh đạo của Đảng Cộng sản.",
     "source": "CNXHKH- TEST 3.pdf (Câu 10, tr. 6)",
     "status": "verified",
     "note": ""
@@ -4201,7 +4201,7 @@ window.CNXHKH_EXAMS = [
      "D": "Đội ngũ lao động"
     },
     "answer": "A",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án A (“Đội ngũ thanh niên”) là đáp án phù hợp nhất.",
+    "explanation": "Trong khối liên minh xã hội, đội ngũ thanh niên được xem là rường cột của nước nhà và chủ nhân tương lai của đất nước.",
     "source": "CNXHKH- TEST 3.pdf (Câu 11, tr. 6)",
     "status": "verified",
     "note": ""
@@ -4217,7 +4217,7 @@ window.CNXHKH_EXAMS = [
      "D": "Dân chủ trực tiếp và dân chủ gián tiếp"
     },
     "answer": "D",
-    "explanation": "Bản chất nền dân chủ XHCN Việt Nam được thực hiện thông qua hai hình thức cơ bản: dân chủ trực tiếp và dân chủ gián tiếp (đại diện).",
+    "explanation": "Bản chất dân chủ XHCN Việt Nam được thực hiện thông qua hai hình thức: dân chủ trực tiếp và dân chủ gián tiếp.",
     "source": "CNXHKH- TEST 3.pdf (Câu 12, tr. 7)",
     "status": "verified",
     "note": ""
@@ -4233,7 +4233,7 @@ window.CNXHKH_EXAMS = [
      "D": "Quan hệ sản xuất phải phù hợp với trình độ phát triển của lực lượng sản xuất"
     },
     "answer": "B",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án B (“Sự biến đổi của cơ cấu xã hội – giai cấp bị chi phối bởi những biến đổi trong cơ cấu kinh tế”) là đáp án phù hợp nhất.",
+    "explanation": "Quy luật vận động của cơ cấu xã hội – giai cấp trong thời kỳ quá độ là sự biến đổi của nó bị chi phối bởi biến đổi trong cơ cấu kinh tế.",
     "source": "CNXHKH- TEST 3.pdf (Câu 13, tr. 7)",
     "status": "verified",
     "note": ""
@@ -4249,7 +4249,7 @@ window.CNXHKH_EXAMS = [
      "D": "Chức năng giai cấp và chức năng xã hội"
     },
     "answer": "D",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án D (“Chức năng giai cấp và chức năng xã hội”) là đáp án phù hợp nhất.",
+    "explanation": "Căn cứ vào tính chất của quyền lực nhà nước, chức năng của nhà nước được chia thành chức năng giai cấp và chức năng xã hội.",
     "source": "CNXHKH- TEST 3.pdf (Câu 14, tr. 8)",
     "status": "verified",
     "note": ""
@@ -4265,7 +4265,7 @@ window.CNXHKH_EXAMS = [
      "D": "Cơ cấu dân tộc"
     },
     "answer": "B",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án B (“Cơ cấu kinh tế”) là đáp án phù hợp nhất.",
+    "explanation": "Sự biến đổi của cơ cấu xã hội – giai cấp luôn gắn liền và bị chi phối trực tiếp bởi những biến đổi trong cơ cấu kinh tế.",
     "source": "CNXHKH- TEST 3.pdf (Câu 15, tr. 8)",
     "status": "verified",
     "note": ""
@@ -4281,7 +4281,7 @@ window.CNXHKH_EXAMS = [
      "D": "Các đoàn thể chính trị xã hội"
     },
     "answer": "C",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án C (“Nhà nước”) là đáp án phù hợp nhất.",
+    "explanation": "Nhà nước là thiết chế có chức năng trực tiếp nhất trong việc thể chế hóa và tổ chức thực hiện quyền dân chủ của nhân dân.",
     "source": "CNXHKH- TEST 3.pdf (Câu 16, tr. 9)",
     "status": "verified",
     "note": ""
@@ -4297,7 +4297,7 @@ window.CNXHKH_EXAMS = [
      "D": "Chăm lo, phát triển con người toàn diện"
     },
     "answer": "B",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án B (“Cải tạo xã hội cũ, xây dựng thành công xã hội mới”) là đáp án phù hợp nhất.",
+    "explanation": "Nội dung chủ yếu và mục đích cuối cùng của nhà nước XHCN là cải tạo xã hội cũ và xây dựng thành công xã hội mới.",
     "source": "CNXHKH- TEST 3.pdf (Câu 17, tr. 9)",
     "status": "verified",
     "note": ""
@@ -4313,7 +4313,7 @@ window.CNXHKH_EXAMS = [
      "D": "Nội dung văn hóa của liên minh"
     },
     "answer": "C",
-    "explanation": "Trong các nội dung liên minh giai cấp, tầng lớp, nội dung kinh tế giữ vai trò quyết định nhất vì tạo cơ sở vật chất – kỹ thuật cho CNXH.",
+    "explanation": "Nội dung kinh tế giữ vai trò quyết định nhất trong các nội dung liên minh giai cấp, tầng lớp vì tạo nền tảng vật chất cho CNXH.",
     "source": "CNXHKH- TEST 3.pdf (Câu 18, tr. 10)",
     "status": "verified",
     "note": ""
@@ -4329,7 +4329,7 @@ window.CNXHKH_EXAMS = [
      "D": "Học thuyết Mác ra đời"
     },
     "answer": "B",
-    "explanation": "Nền dân chủ chủ nô ra đời khi xã hội xuất hiện chế độ tư hữu và sự phân chia giai cấp (gắn với nhà nước chiếm hữu nô lệ).",
+    "explanation": "Nền dân chủ chủ nô ra đời gắn với sự xuất hiện của chế độ tư hữu và sự phân chia giai cấp trong xã hội chiếm hữu nô lệ.",
     "source": "CNXHKH- TEST 3.pdf (Câu 19, tr. 10)",
     "status": "verified",
     "note": ""
@@ -4345,7 +4345,7 @@ window.CNXHKH_EXAMS = [
      "D": "Các đoàn thể chính trị xã hội"
     },
     "answer": "A",
-    "explanation": "Theo tài liệu môn học và đáp án đối chiếu của đề gốc, phương án A (“Nhà nước”) là đáp án phù hợp nhất.",
+    "explanation": "Nhà nước là thiết chế có chức năng trực tiếp nhất trong việc thể chế hóa và tổ chức thực hiện quyền dân chủ của nhân dân (đề gốc lặp câu 16).",
     "source": "CNXHKH- TEST 3.pdf (Câu 20, tr. 11)",
     "status": "verified",
     "note": "Câu 20 trong đề gốc lặp lại nội dung câu 16."

@@ -3294,7 +3294,7 @@ window.CNXHKH_STUDOCU = [
     "id": "studocu2_q93",
     "question": "Tôn giáo hình thành là do:",
     "options": {
-     "A": "Sự yếu kém của trình độ phát triển lực lượng sản xuất, sự bầ",
+     "A": "Sự yếu kém của trình độ phát triển lực lượng sản xuất, sự bầ… (bản PDF gốc bị cụt chữ)",
      "B": "Nhận thức của con người về tự nhiên, xã hội và bản thân mình còn hạn chế",
      "C": "Sự sợ hãi của con người trước những sức mạnh của tự nhiên và xã hội tạo cho con người một “tâm thế khuất phục”",
      "D": "Các phương án trên đều"
@@ -3303,7 +3303,7 @@ window.CNXHKH_STUDOCU = [
     "explanation": "Đáp án tham khảo từ Studocu: phương án D (“Các phương án trên đều”).",
     "source": "Studocu · Trắc Nghiệm CNXH – Ôn Tập Chi Tiết (tr. 24)",
     "status": "ref",
-    "note": "Nguồn Studocu — đáp án chỉ mang tính tham khảo.",
+    "note": "Nguồn Studocu — đáp án tham khảo; phương án A bị cụt chữ trên tệp PDF gốc.",
     "num": 32
    },
    {
@@ -3658,7 +3658,7 @@ window.CNXHKH_STUDOCU = [
     "id": "studocu2_q109",
     "question": "Điều kiện và tiền đề kinh tế - xã hội để xây dựng gia đình trong CNXH là:",
     "options": {
-     "A": "Xóa bỏ chế tư hữu, xác lập chế độ công hữu về tư liệu sản xuất.",
+     "A": "Xóa bỏ chế độ tư hữu, xác lập chế độ công hữu về tư liệu sản xuất.",
      "B": "Phát triển kinh tế - XH",
      "C": "Nhà nước XHCN ban hành và thực hiện luật hôn nhân và nâng cao trình độ văn hóa và dân trí cho mọi người dân",
      "D": "Cả a, b và c"
@@ -3736,7 +3736,7 @@ window.CNXHKH_STUDOCU = [
    },
    {
     "id": "studocu2_q112",
-    "question": "Sự biến đổi của gia đình Việt Nam trong thời trong thời kỳ quá độ lên Chủ nghĩa xã hội:",
+    "question": "Sự biến đổi của gia đình Việt Nam trong thời kỳ quá độ lên Chủ nghĩa xã hội:",
     "options": {
      "A": "Biến đổi quy mô, kết cấu và các chức năng của gia đình",
      "B": "Biến đổi chức năng kinh tế, tổ chức tiêu dùng và Biến đổi quan hệ giữa giá trị chuẩn mực văn hóa của gia đình;",
