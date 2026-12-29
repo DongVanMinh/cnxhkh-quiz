@@ -848,8 +848,8 @@ window.CNXHKH_EXAMS = [
      "C": "hiện đại, bình đẳng, tiến bộ",
      "D": "hiện đại, tiến bộ, hạnh phúc"
     },
-    "answer": "D",
-    "explanation": "Quyết định 629/QĐ-TTg (29/5/2021) phê duyệt Chiến lược phát triển gia đình Việt Nam đến năm 2030 hướng tới xây dựng gia đình no ấm, tiến bộ, hạnh phúc, văn minh (phương án D sát nhất trong đề).",
+    "answer": "B",
+    "explanation": "Quyết định 629/QĐ-TTg (29/5/2021) phê duyệt Chiến lược phát triển gia đình Việt Nam đến năm 2030 hướng tới xây dựng gia đình no ấm, tiến bộ, hạnh phúc, văn minh.",
     "source": "CNXHKH_CuoiKi_HK211_9h.pdf; Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 12, tr. 28)",
     "status": "verified",
     "note": ""
@@ -861,7 +861,7 @@ window.CNXHKH_EXAMS = [
     "options": {
      "A": "Trình độ của lực lượng sản xuất còn thấp",
      "B": "Hậu quả nặng nề do chiến tranh để lại",
-     "C": "Các thế lực thù địch thuyền xuyên chống phá",
+     "C": "Các thế lực thù địch thường xuyên chống phá",
      "D": "Tàn dư thực dân, phong kiến bị xóa bỏ"
     },
     "answer": "D",
@@ -880,7 +880,7 @@ window.CNXHKH_EXAMS = [
      "C": "Liên minh công – trí thức – tư sản",
      "D": "Liên minh công – nông – trí thức"
     },
-    "answer": "B",
+    "answer": "D",
     "explanation": "Liên minh công – nông – trí thức là lực lượng chính trị – xã hội cơ bản, nền tảng của nhà nước pháp quyền xã hội chủ nghĩa Việt Nam.",
     "source": "CNXHKH_CuoiKi_HK211_9h.pdf; Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 14, tr. 29)",
     "status": "verified",
@@ -896,7 +896,7 @@ window.CNXHKH_EXAMS = [
      "C": "Mâu thuẫn xã hội trong lòng chủ nghĩa tư bản không thể nào khắc phục được",
      "D": "Sự phát triển của lực lượng sản xuất và sự trưởng thành của giai cấp công nhân"
     },
-    "answer": "A",
+    "answer": "D",
     "explanation": "Sự phát triển của lực lượng sản xuất và sự trưởng thành của giai cấp công nhân là tiền đề kinh tế – xã hội dẫn đến sự sụp đổ tất yếu của chủ nghĩa tư bản.",
     "source": "CNXHKH_CuoiKi_HK211_9h.pdf; Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 15, tr. 29)",
     "status": "verified",
@@ -912,7 +912,7 @@ window.CNXHKH_EXAMS = [
      "C": "Đảng Cộng sản Việt Nam cầm quyền",
      "D": "Đứng lên chống lại thực dân, đế quốc"
     },
-    "answer": "D",
+    "answer": "A",
     "explanation": "Ý thức chính trị của giai cấp công nhân Việt Nam được thể hiện rõ nét kể từ khi Đảng Cộng sản Việt Nam ra đời (năm 1930).",
     "source": "CNXHKH_CuoiKi_HK211_9h.pdf; Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 16, tr. 29)",
     "status": "verified",
@@ -928,7 +928,7 @@ window.CNXHKH_EXAMS = [
      "C": "xã hội được biểu hiện bằng thủ tục pháp lý trong hôn nhân",
      "D": "dân sự, vấn đề riêng tư của mỗi người trong đời sống xã hội"
     },
-    "answer": "B",
+    "answer": "A",
     "explanation": "Về thực chất, quan hệ hôn nhân, gia đình là quan hệ tình cảm tự nguyện giữa người nam và người nữ, là cơ sở xây dựng gia đình bền vững.",
     "source": "CNXHKH_CuoiKi_HK211_9h.pdf; Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 17, tr. 29)",
     "status": "verified",
@@ -944,7 +944,7 @@ window.CNXHKH_EXAMS = [
      "C": "xuất hiện giai cấp đối kháng",
      "D": "có sự ra đời của công nhân"
     },
-    "answer": "A",
+    "answer": "C",
     "explanation": "Tôn giáo mang tính chất chính trị khi xã hội đã phân chia giai cấp, xuất hiện giai cấp đối kháng và các thế lực lợi dụng tôn giáo vì mục đích chính trị.",
     "source": "CNXHKH_CuoiKi_HK211_9h.pdf; Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 18, tr. 29)",
     "status": "verified",
@@ -976,7 +976,7 @@ window.CNXHKH_EXAMS = [
      "C": "tư nhân",
      "D": "gia đình"
     },
-    "answer": "C",
+    "answer": "A",
     "explanation": "Đội ngũ công nhân Việt Nam hiện nay tiêu biểu và đóng vai trò nòng cốt, chủ đạo nhất trong khu vực kinh tế nhà nước.",
     "source": "CNXHKH_CuoiKi_HK211_9h.pdf; Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 20, tr. 29)",
     "status": "verified",
@@ -989,10 +989,10 @@ window.CNXHKH_EXAMS = [
     "options": {
      "A": "phát triển, thu nhập cao",
      "B": "phát triển trung bình",
-     "C": "phát triển lớn mạng",
+     "C": "phát triển lớn mạnh",
      "D": "phát triển, thu nhập vừa"
     },
-    "answer": "B",
+    "answer": "A",
     "explanation": "Đại hội XIII (2021) xác định mục tiêu đến năm 2045 Việt Nam trở thành nước phát triển, thu nhập cao.",
     "source": "CNXHKH_CuoiKi_HK211_9h.pdf; Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 21, tr. 29)",
     "status": "verified",
@@ -1008,7 +1008,7 @@ window.CNXHKH_EXAMS = [
      "C": "công tác chống lợi dụng tôn giáo",
      "D": "công tác đoàn kết toàn dân tộc"
     },
-    "answer": "A",
+    "answer": "B",
     "explanation": "Chủ trương của Đảng và Nhà nước xác định thực chất công tác tôn giáo là công tác vận động quần chúng.",
     "source": "CNXHKH_CuoiKi_HK211_9h.pdf; Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 22, tr. 29)",
     "status": "verified",
@@ -1024,7 +1024,7 @@ window.CNXHKH_EXAMS = [
      "C": "tỷ lệ nghịch",
      "D": "đối lập nhau"
     },
-    "answer": "C",
+    "answer": "A",
     "explanation": "Nền dân chủ xã hội chủ nghĩa càng phát triển, hoàn thiện thì càng tiến tới tự tiêu vong (tỷ lệ thuận về xu hướng phát triển đến khi không còn giai cấp, nhà nước).",
     "source": "CNXHKH_CuoiKi_HK211_9h.pdf; Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 23, tr. 30)",
     "status": "verified",
@@ -1056,7 +1056,7 @@ window.CNXHKH_EXAMS = [
      "C": "văn hóa – xã hội",
      "D": "kinh tế - xã hội"
     },
-    "answer": "B",
+    "answer": "D",
     "explanation": "Chủ trương xây dựng nông thôn mới thể hiện nội dung liên minh giai cấp, tầng lớp trên lĩnh vực kinh tế – xã hội.",
     "source": "CNXHKH_CuoiKi_HK211_9h.pdf; Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 25, tr. 30)",
     "status": "verified",
@@ -1072,8 +1072,8 @@ window.CNXHKH_EXAMS = [
      "C": "Đẩy mạnh quá trình công nghiệp hóa, hiện đại hóa đất nước, tạo nền tảng xây dựng cơ sở vật chất – kỹ thuật",
      "D": "Phát triển nguồn nhân lực chất lượng cao thích ứng với cuộc cách mạng công nghiệp lần thứ tư"
     },
-    "answer": "D",
-    "explanation": "Tiên đề, nền tảng cho sự biến đổi tích cực của cơ cấu xã hội – giai cấp ở Việt Nam là tăng trưởng và phát triển kinh tế nhanh, bền vững.",
+    "answer": "C",
+    "explanation": "Đẩy mạnh quá trình công nghiệp hóa, hiện đại hóa đất nước, tạo nền tảng xây dựng cơ sở vật chất – kỹ thuật là tiền đề cho sự biến đổi tích cực của cơ cấu xã hội ở nước ta.",
     "source": "CNXHKH_CuoiKi_HK211_9h.pdf; Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 26, tr. 30)",
     "status": "verified",
     "note": ""
@@ -1099,7 +1099,7 @@ window.CNXHKH_EXAMS = [
     "num": 28,
     "question": "Chỉ ra đáp án SAI giải thích tại sao tôn giáo mặc dù là hạnh phúc hư ảo, song người ta vẫn viện dẫn đến nó, vẫn bám víu vào nó",
     "options": {
-     "A": "Giải thích các hiện tưởng thế giới một cách khoa học",
+     "A": "Giải thích các hiện tượng thế giới một cách khoa học",
      "B": "Đáp ứng nhu cầu tinh thần của một bộ phận nhân dân",
      "C": "An ủi khi con người đang gặp rất nhiều khó khăn",
      "D": "Bù đắp những hụt hẫng trong cuộc sống của con người"
