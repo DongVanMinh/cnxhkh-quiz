@@ -2,6 +2,8 @@
   'use strict';
 
   const STORAGE_KEY = 'cnxhkh_quiz_wrong_v1';
+  const PROGRESS_KEY = 'cnxhkh_quiz_progress_v1';
+  const ACTIVE_KEY = 'cnxhkh_quiz_active_v1';
   const EXAMS = Array.isArray(window.CNXHKH_EXAMS) ? window.CNXHKH_EXAMS : [];
 
   const normText = (s) =>
@@ -95,6 +97,83 @@
 
   let wrongStore = loadWrongStore();
 
+  const loadJson = (key, fallback) => {
+    try {
+      const raw = localStorage.getItem(key);
+      if (!raw) return fallback;
+      const parsed = JSON.parse(raw);
+      return parsed && typeof parsed === 'object' ? parsed : fallback;
+    } catch {
+      return fallback;
+    }
+  };
+
+  const saveJson = (key, value) => {
+    try {
+      localStorage.setItem(key, JSON.stringify(value));
+    } catch {
+      // ignore storage quota errors
+    }
+  };
+
+  let progressStore = loadJson(PROGRESS_KEY, {});
+
+  const getSessionProgress = (sessionKey) => {
+    if (!sessionKey) return null;
+    const p = progressStore[sessionKey];
+    if (!p || typeof p !== 'object') return null;
+    return p;
+  };
+
+  const countDone = (p) => {
+    if (!p) return 0;
+    const gradedN = p.graded ? Object.keys(p.graded).length : 0;
+    const confN = p.confirmed ? Object.keys(p.confirmed).length : 0;
+    const selN = p.selected ? Object.keys(p.selected).length : 0;
+    return p.mode === 'exam' ? Math.max(confN, selN) : gradedN;
+  };
+
+  const persistCurrentProgress = () => {
+    if (!state.session || !state.session.key) return;
+    if (state.session.isWrongMode) return; // wrong pool is tracked via wrongStore
+    progressStore[state.session.key] = {
+      mode: state.mode,
+      index: state.index,
+      selected: state.selected,
+      confirmed: state.confirmed,
+      graded: state.graded,
+      view: state.view === 'result' ? 'result' : 'quiz',
+      updatedAt: Date.now(),
+    };
+    saveJson(PROGRESS_KEY, progressStore);
+  };
+
+  const clearSessionProgress = (sessionKey) => {
+    if (!sessionKey || !progressStore[sessionKey]) return;
+    delete progressStore[sessionKey];
+    saveJson(PROGRESS_KEY, progressStore);
+  };
+
+  const persistActiveState = () => {
+    if (state.view === 'quiz' || state.view === 'result') {
+      if (state.session && state.session.key) {
+        saveJson(ACTIVE_KEY, {
+          view: state.view,
+          sessionKey: state.session.key,
+          mode: state.mode,
+        });
+      }
+    } else if (state.view === 'select') {
+      saveJson(ACTIVE_KEY, { view: 'select' });
+    } else {
+      try {
+        localStorage.removeItem(ACTIVE_KEY);
+      } catch {
+        // ignore
+      }
+    }
+  };
+
   const recordAttempt = (q, isCorrect) => {
     if (!isGradable(q)) return;
     const key = normText(q.question);
@@ -157,20 +236,80 @@
     return 'Chưa xác minh — không chấm tự động';
   };
 
+  const getSessionDefByKey = (key) => {
+    if (!key) return null;
+    if (key === 'all') {
+      return {
+        key: 'all',
+        title: 'Làm tất cả',
+        questions: UNIQUE_POOL.map((q, idx) => ({ ...q, num: idx + 1 })),
+        isWrongMode: false,
+      };
+    }
+    if (key === 'wrong') {
+      return {
+        key: 'wrong',
+        title: 'Làm câu sai',
+        questions: getWrongQuestions().map((q, idx) => ({ ...q, num: idx + 1 })),
+        isWrongMode: true,
+      };
+    }
+    const ex = EXAMS.find((x) => x.id === key);
+    if (ex) {
+      return {
+        key: ex.id,
+        title: ex.title,
+        questions: ex.questions.map((q) => ({ ...q })),
+        isWrongMode: false,
+      };
+    }
+    const rx = RANDOM_EXAMS.find((x) => x.id === key);
+    if (rx) {
+      return {
+        key: rx.id,
+        title: rx.title,
+        questions: rx.questions.map((q) => ({ ...q })),
+        isWrongMode: false,
+      };
+    }
+    return null;
+  };
+
   const startSession = (title, questions, options = {}) => {
+    const key = options.key || null;
+    const saved = !options.reset && !options.isWrongMode ? getSessionProgress(key) : null;
+    if (options.reset && key) {
+      clearSessionProgress(key);
+    }
+
     state.session = {
+      key,
       title,
       questions,
       isWrongMode: !!options.isWrongMode,
       allowModeSwitch: !options.isWrongMode,
     };
-    state.mode = options.mode || 'practice';
-    state.index = 0;
-    state.selected = {};
-    state.confirmed = {};
-    state.graded = {};
+
+    if (saved && Array.isArray(questions) && questions.length > 0) {
+      state.mode = saved.mode === 'exam' ? 'exam' : 'practice';
+      const maxIdx = Math.max(0, questions.length - 1);
+      state.index = Math.min(Math.max(0, Number(saved.index) || 0), maxIdx);
+      state.selected = saved.selected && typeof saved.selected === 'object' ? { ...saved.selected } : {};
+      state.confirmed = saved.confirmed && typeof saved.confirmed === 'object' ? { ...saved.confirmed } : {};
+      state.graded = saved.graded && typeof saved.graded === 'object' ? { ...saved.graded } : {};
+      state.view = saved.view === 'result' && !options.preferQuiz ? 'result' : 'quiz';
+    } else {
+      state.mode = options.mode || 'practice';
+      state.index = 0;
+      state.selected = {};
+      state.confirmed = {};
+      state.graded = {};
+      state.view = 'quiz';
+    }
+
     state.wrongDone = false;
-    state.view = 'quiz';
+    persistCurrentProgress();
+    persistActiveState();
     render();
     window.scrollTo({ top: 0, behavior: 'instant' });
   };
@@ -336,43 +475,49 @@
   };
 
   const renderSelect = () => {
-    const oldHtml = EXAMS.map((ex) => {
+    const renderCard = (ex, attrName) => {
       const gradable = ex.questions.filter(isGradable).length;
       const reviewCount = ex.questions.length - gradable;
+      const saved = getSessionProgress(ex.id);
+      const done = countDone(saved);
       const extraBadges = [];
-      if (ex.questions.length < ex.totalOriginal) {
+      if (done > 0) {
+        extraBadges.push(
+          `<span class="pill ok">${saved.view === 'result' ? 'Đã nộp' : `Đang làm: ${done}/${ex.questions.length}`}</span>`
+        );
+      }
+      if (ex.kind === 'exam' && ex.questions.length < ex.totalOriginal) {
         extraBadges.push(`<span class="pill warn">Thiếu câu: ${ex.questions.length}/${ex.totalOriginal}</span>`);
       }
-      if (reviewCount > 0) {
+      if (ex.kind === 'exam' && reviewCount > 0) {
         extraBadges.push(`<span class="pill warn">${reviewCount} câu cần rà soát</span>`);
       }
+      const btnLabel = done > 0 && saved.view !== 'result' ? 'Tiếp tục' : 'Bắt đầu';
+      const resetBtn =
+        done > 0
+          ? `<button class="reset-mini-btn" data-reset-exam="${escapeHtml(ex.id)}">Làm lại</button>`
+          : '';
       return `
         <article class="exam-card">
           <div class="exam-info">
             <h3 class="exam-name">${escapeHtml(ex.title)}</h3>
             <div class="exam-meta">
-              <span class="pill accent">${gradable} câu có thể làm</span>
+              <span class="pill ${ex.kind === 'exam' ? 'accent' : ''}">${
+                ex.kind === 'exam' ? `${gradable} câu có thể làm` : `${ex.questions.length} câu đã xác minh từ đề cũ`
+              }</span>
               ${extraBadges.join('')}
             </div>
           </div>
-          <button class="start-btn" data-start-exam="${escapeHtml(ex.id)}">Bắt đầu</button>
+          <div class="exam-actions">
+            ${resetBtn}
+            <button class="start-btn" ${attrName}="${escapeHtml(ex.id)}">${btnLabel}</button>
+          </div>
         </article>
       `;
-    }).join('');
+    };
 
-    const randHtml = RANDOM_EXAMS.map(
-      (ex) => `
-      <article class="exam-card">
-        <div class="exam-info">
-          <h3 class="exam-name">${escapeHtml(ex.title)}</h3>
-          <div class="exam-meta">
-            <span class="pill">${ex.questions.length} câu đã xác minh từ đề cũ</span>
-          </div>
-        </div>
-        <button class="start-btn" data-start-random="${escapeHtml(ex.id)}">Bắt đầu</button>
-      </article>
-    `
-    ).join('');
+    const oldHtml = EXAMS.map((ex) => renderCard(ex, 'data-start-exam')).join('');
+    const randHtml = RANDOM_EXAMS.map((ex) => renderCard(ex, 'data-start-random')).join('');
 
     app.innerHTML = `
       <header class="topbar">
@@ -647,6 +792,8 @@
   };
 
   const render = () => {
+    persistCurrentProgress();
+    persistActiveState();
     if (state.view === 'home') renderHome();
     else if (state.view === 'select') renderSelect();
     else if (state.view === 'quiz') renderQuiz();
@@ -673,7 +820,7 @@
       startSession(
         'Làm tất cả',
         UNIQUE_POOL.map((q, idx) => ({ ...q, num: idx + 1 })),
-        { mode: 'practice' }
+        { key: 'all', mode: 'practice' }
       );
       return;
     }
@@ -682,7 +829,7 @@
       startSession(
         'Làm câu sai',
         wrongs.map((q, idx) => ({ ...q, num: idx + 1 })),
-        { mode: 'practice', isWrongMode: true }
+        { key: 'wrong', mode: 'practice', isWrongMode: true }
       );
       return;
     }
@@ -706,20 +853,30 @@
     }
     if (action === 'retry' && state.session) {
       startSession(state.session.title, state.session.questions, {
+        key: state.session.key,
         mode: state.mode,
         isWrongMode: state.session.isWrongMode,
+        reset: true,
       });
+      return;
+    }
+
+    if (btn.dataset.resetExam) {
+      const def = getSessionDefByKey(btn.dataset.resetExam);
+      if (def) {
+        startSession(def.title, def.questions, { key: def.key, mode: 'practice', reset: true });
+      }
       return;
     }
 
     if (btn.dataset.startExam) {
       const ex = EXAMS.find((x) => x.id === btn.dataset.startExam);
-      if (ex) startSession(ex.title, ex.questions.map((q) => ({ ...q })), { mode: 'practice' });
+      if (ex) startSession(ex.title, ex.questions.map((q) => ({ ...q })), { key: ex.id, mode: 'practice', preferQuiz: true });
       return;
     }
     if (btn.dataset.startRandom) {
       const ex = RANDOM_EXAMS.find((x) => x.id === btn.dataset.startRandom);
-      if (ex) startSession(ex.title, ex.questions.map((q) => ({ ...q })), { mode: 'practice' });
+      if (ex) startSession(ex.title, ex.questions.map((q) => ({ ...q })), { key: ex.id, mode: 'practice', preferQuiz: true });
       return;
     }
     if (btn.dataset.opt) {
@@ -742,5 +899,23 @@
     }
   });
 
-  render();
+  // Restore exact active view/session on page refresh
+  const active = loadJson(ACTIVE_KEY, null);
+  if (active && active.view === 'select') {
+    state.view = 'select';
+    render();
+  } else if (active && (active.view === 'quiz' || active.view === 'result') && active.sessionKey) {
+    const def = getSessionDefByKey(active.sessionKey);
+    if (def) {
+      startSession(def.title, def.questions, {
+        key: def.key,
+        mode: active.mode === 'exam' ? 'exam' : 'practice',
+        isWrongMode: def.isWrongMode,
+      });
+    } else {
+      render();
+    }
+  } else {
+    render();
+  }
 })();

@@ -249,6 +249,13 @@ button {
   border: 1px solid var(--accent-border);
 }
 
+.exam-actions {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  flex-shrink: 0;
+}
+
 .start-btn {
   border: none;
   background: var(--accent);
@@ -262,6 +269,23 @@ button {
 
 .start-btn:hover {
   background: #1e40af;
+}
+
+.reset-mini-btn {
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text-muted);
+  padding: 9px 12px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.reset-mini-btn:hover {
+  border-color: var(--border-strong);
+  color: var(--text);
+  background: var(--surface-muted);
 }
 
 /* QUIZ */
