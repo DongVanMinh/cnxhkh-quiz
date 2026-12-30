@@ -704,11 +704,11 @@ window.CNXHKH_EXAMS = [
      "C": "Cần phân biệt hai mặt chính trị và tư tưởng của tôn giáo trong quá trình giải quyết vấn đề tôn giáo",
      "D": "Phải nhận thức và quán triệt đúng đắn, sâu sắc quan điểm lịch sử cụ thể trong quá trình giải quyết vấn đề tín ngưỡng, tôn giáo"
     },
-    "answer": "A",
-    "explanation": "Nguyên tắc tôn trọng, bảo đảm quyền tự do tín ngưỡng và không tín ngưỡng của nhân dân khẳng định chủ nghĩa Mác – Lênin không can thiệp vào công việc nội bộ của các tôn giáo.",
+    "answer": "B",
+    "explanation": "Giáo trình CNXHKH (tr. 117) ghi nguyên văn dưới nguyên tắc “Khắc phục dần những ảnh hưởng tiêu cực của tôn giáo phải gắn liền với quá trình cải tạo xã hội cũ, xây dựng xã hội mới”: nguyên tắc này khẳng định chủ nghĩa Mác – Lênin không chủ trương can thiệp vào công việc nội bộ của các tôn giáo.",
     "source": "CNXHKH_CuoiKi_HK211_9h.pdf; Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 3, tr. 27)",
     "status": "verified",
-    "note": ""
+    "note": "Đã đính chính từ A sang B theo nguyên văn Giáo trình CNXHKH (tr. 117)."
    },
    {
     "id": "hk211_9h_q4",
@@ -849,7 +849,7 @@ window.CNXHKH_EXAMS = [
      "D": "hiện đại, tiến bộ, hạnh phúc"
     },
     "answer": "B",
-    "explanation": "Quyết định 629/QĐ-TTg (29/5/2021) phê duyệt Chiến lược phát triển gia đình Việt Nam đến năm 2030 hướng tới xây dựng gia đình no ấm, tiến bộ, hạnh phúc, văn minh.",
+    "explanation": "Quyết định 629/QĐ-TTg của Thủ tướng Chính phủ (ngày 29/5/2012 — đề gốc ghi nhầm năm 2021; xem Giáo trình CNXHKH tr. 144) phê duyệt Chiến lược phát triển gia đình Việt Nam đến năm 2020, tầm nhìn 2030 hướng tới xây dựng gia đình no ấm, tiến bộ, hạnh phúc.",
     "source": "CNXHKH_CuoiKi_HK211_9h.pdf; Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 12, tr. 28)",
     "status": "verified",
     "note": ""
@@ -928,11 +928,11 @@ window.CNXHKH_EXAMS = [
      "C": "xã hội được biểu hiện bằng thủ tục pháp lý trong hôn nhân",
      "D": "dân sự, vấn đề riêng tư của mỗi người trong đời sống xã hội"
     },
-    "answer": "A",
-    "explanation": "Về thực chất, quan hệ hôn nhân, gia đình là quan hệ tình cảm tự nguyện giữa người nam và người nữ, là cơ sở xây dựng gia đình bền vững.",
+    "answer": "C",
+    "explanation": "Giáo trình CNXHKH (tr. 136–137) ghi nguyên văn: “Quan hệ hôn nhân, gia đình thực chất không phải là vấn đề riêng tư của mỗi gia đình mà là quan hệ xã hội… điều đó được biểu hiện bằng thủ tục pháp lý trong hôn nhân.”",
     "source": "CNXHKH_CuoiKi_HK211_9h.pdf; Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 17, tr. 29)",
     "status": "verified",
-    "note": ""
+    "note": "Đã đính chính từ A sang C theo nguyên văn Giáo trình CNXHKH (tr. 136–137)."
    },
    {
     "id": "hk211_9h_q18",
@@ -1072,11 +1072,11 @@ window.CNXHKH_EXAMS = [
      "C": "Đẩy mạnh quá trình công nghiệp hóa, hiện đại hóa đất nước, tạo nền tảng xây dựng cơ sở vật chất – kỹ thuật",
      "D": "Phát triển nguồn nhân lực chất lượng cao thích ứng với cuộc cách mạng công nghiệp lần thứ tư"
     },
-    "answer": "C",
-    "explanation": "Đẩy mạnh quá trình công nghiệp hóa, hiện đại hóa đất nước, tạo nền tảng xây dựng cơ sở vật chất – kỹ thuật là tiền đề cho sự biến đổi tích cực của cơ cấu xã hội ở nước ta.",
+    "answer": "A",
+    "explanation": "Giáo trình CNXHKH (tr. 101) ghi nguyên văn: “Tăng trưởng kinh tế gắn với phát triển văn hóa, đảm bảo tiến bộ, công bằng xã hội và bảo vệ tài nguyên môi trường là cơ sở và điều kiện thuận lợi cho những biến đổi tích cực của cơ cấu xã hội…”",
     "source": "CNXHKH_CuoiKi_HK211_9h.pdf; Đáp án tham khảo CNXHKH - HK203 & HK211.pdf (Câu 26, tr. 30)",
     "status": "verified",
-    "note": ""
+    "note": "Đã đính chính từ C sang A theo nguyên văn Giáo trình CNXHKH (tr. 101)."
    },
    {
     "id": "hk211_9h_q27",
