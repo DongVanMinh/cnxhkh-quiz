@@ -139,14 +139,57 @@
   let wrongStore = loadJson(STORAGE_KEY, {});
   let progressStore = loadJson(PROGRESS_KEY, {});
 
+  // Migrate wrongStore entries whose question text changed after typo fixes (key mismatch vs meta.id)
+  const migrateWrongStore = () => {
+    let changed = false;
+    const migrated = {};
+    for (const [oldKey, meta] of Object.entries(wrongStore)) {
+      if (!meta || typeof meta !== 'object') {
+        changed = true;
+        continue;
+      }
+      const q = (meta.id && BY_ID.get(meta.id)) || UNIQUE_POOL.find((item) => normText(item.question) === oldKey);
+      const canonKey = q ? normText(q.question) : oldKey;
+      if (canonKey !== oldKey) changed = true;
+      const existing = migrated[canonKey];
+      if (!existing || (meta.updatedAt || 0) >= (existing.updatedAt || 0)) {
+        migrated[canonKey] = {
+          ...meta,
+          id: q ? q.id : meta.id,
+        };
+      }
+    }
+    if (changed) {
+      wrongStore = migrated;
+      saveJson(STORAGE_KEY, wrongStore);
+    }
+  };
+  migrateWrongStore();
+
+  const findWrongKey = (q) => {
+    const canonKey = normText(q.question);
+    if (wrongStore[canonKey]) return canonKey;
+    // Fallback: match by question id in case an older typo key still exists
+    if (q.id) {
+      for (const [k, meta] of Object.entries(wrongStore)) {
+        if (meta && meta.id === q.id) return k;
+      }
+    }
+    return canonKey;
+  };
+
   // Wrong-answer tracker: keeps question until 3 consecutive correct answers; 1 wrong resets streak to 0
   // Tracks lastAnswerPos so the next retry ALWAYS moves the correct answer to a different letter
   const recordAttempt = (q, isCorrect) => {
     if (!isGradable(q)) return;
-    const key = normText(q.question);
+    const canonKey = normText(q.question);
+    const existingKey = findWrongKey(q);
     const displayedAns = q.answer;
     if (!isCorrect) {
-      wrongStore[key] = {
+      if (existingKey !== canonKey && wrongStore[existingKey]) {
+        delete wrongStore[existingKey];
+      }
+      wrongStore[canonKey] = {
         id: q.id,
         streak: 0,
         lastAnswerPos: displayedAns,
@@ -155,12 +198,16 @@
       saveJson(STORAGE_KEY, wrongStore);
       return;
     }
-    if (wrongStore[key]) {
-      const next = (wrongStore[key].streak || 0) + 1;
+    const cur = wrongStore[existingKey];
+    if (cur) {
+      const next = (cur.streak || 0) + 1;
+      if (existingKey !== canonKey) {
+        delete wrongStore[existingKey];
+      }
       if (next >= 3) {
-        delete wrongStore[key];
+        delete wrongStore[canonKey];
       } else {
-        wrongStore[key] = {
+        wrongStore[canonKey] = {
           id: q.id,
           streak: next,
           lastAnswerPos: displayedAns,
@@ -466,8 +513,8 @@
     state.graded[i] = { picked, correct };
     recordAttempt(q, correct);
     if (state.session.isWrongMode) {
-      const key = normText(q.question);
-      q.streak = wrongStore[key] ? wrongStore[key].streak : 3;
+      const wk = findWrongKey(q);
+      q.streak = wrongStore[wk] ? wrongStore[wk].streak : 3;
     }
     render();
   };
